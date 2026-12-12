@@ -1,0 +1,18 @@
+{
+  "Version": 1,
+  "Favorites": [],
+  "StartupFolder": null,
+  "ScanOnStartup": false,
+  "ExactAllocation": false,
+  "SizeMetric": "Logical",
+  "Theme": "System",
+  "Language": "en",
+  "SortBy": "Size",
+  "RingLevels": 5,
+  "WindowWidth": 970,
+  "WindowHeight": 700,
+  "IntroductionSeen": false,
+  "ColorScheme": "classic",
+  "CacheLastScan": false,
+  "FontSize": "Medium"
+}

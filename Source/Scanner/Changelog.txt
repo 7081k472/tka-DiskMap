@@ -1,0 +1,47 @@
+tka-DiskMap · V0.9.0 2026-10-15 (legacy: build time/time zone not recorded)
+
+• Englisch als Standardsprache; Deutsch, Spanisch, Portugiesisch und Französisch in den Einstellungen.
+• Sprachwechsel ohne Neustart, Auswahl in der portablen JSON gespeichert.
+• Menüs, Tooltips, Diagrammtexte, Meldungen und Changelog übersetzt.
+
+tka-DiskMap · V0.8.2 2026-10-15 (legacy: build time/time zone not recorded)
+
+• Relative Favoriten und Startordner werden am Programmordner aufgelöst.
+• Pfade innerhalb des portablen Ordners werden relativ in der JSON gespeichert.
+• Mitgeführte Daten und Favoriten bleiben nach Verschieben des Ordners erreichbar.
+• Relative Scanpfade sind unabhängig vom Arbeitsverzeichnis des Aufrufers.
+• Externe Scan-Ziele bleiben fest mit ihrem tatsächlichen Ziel verbunden.
+• Portabilität durch Verschieben einer vollständigen App-Kopie getestet.
+tka-DiskMap · V0.8.1 2026-10-15 (legacy: build time/time zone not recorded)
+
+• Dreistellige Versionsanzeige in der Anwendung.
+• Release-ZIP mit Anwendungsname, Versionsnummer und Datum.
+• Grundverzeichnis auf Portable, Source und die aktuelle Release-ZIP reduziert.
+• Analysegrundlagen und Originale unter Source/Basis zusammengeführt.
+• Entwicklungs- und Reverse-Engineering-Werkzeuge unter Source/Tools erhalten.
+• Künftige Builds schreiben die Version fort.
+tka-DiskMap · V0.8.0 2026-10-15 (legacy: build time/time zone not recorded)
+
+PRECISION CARBON FLAT V2
+• Durchgehende neutrale Carbon-Farben für Hell und Dunkel.
+• Flache Komponenten mit klaren 1-px-Rahmen, ohne Schatten oder Verläufe.
+• Einheitliche Vektorsymbole mit 1,75-px-Linien.
+• Neues App-Logo: Carbon, zweistufiges Blau und ein orangefarbener Fokuspunkt.
+• Monospace-Schrift für Pfade, Größen, Version und technische Daten.
+• Überarbeitete Einstellungen, Tooltips, Menüs, Hinweise und Dialoge.
+• Changelog direkt aus den Einstellungen abrufbar.
+
+WEITERE ÄNDERUNGEN IN VERSION 0.8
+• Kompaktes Startfenster mit 700 × 600 und standardmäßig fünf Ringebenen.
+• Fokus auf dem Ringdiagramm; Navigation und Einstellungen im Diagrammkasten.
+• Vollständiger Ordnerpfad und Größe in der Diagrammmitte.
+• Sofortiges Mouseover-Fenster mit Pfad und Größe.
+• Neuscan des aktuellen Ordners mit Erhalt von Ansicht und Zurück-Verlauf.
+• Deutlich getrennte Favoriten- und Laufwerksbereiche.
+• Konfiguration passend zur EXE: tka-DiskMap.json.
+• Favoriten, Startordner, Farbschema und Explorer-Integration in Einstellungen.
+• Schneller Scanmodus mit exakten Dateigrößen.
+• Gemeinsame portable ZIP mit App und vollständigem Quellcode.
+
+
+

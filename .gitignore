@@ -1,0 +1,13 @@
+/artifacts/
+/Source/Tools/
+**/bin/
+**/obj/
+*.user
+*.log
+*.zip
+*.zip.sha256
+tka-DiskMap.json
+/Source/Scanner/Scanner.ico
+/Source/Scanner/Assets/AppLogo*.svg
+/Source/Scanner/Assets/classic.ico
+/Source/Scanner/Assets/quiet.ico

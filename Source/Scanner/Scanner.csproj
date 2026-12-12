@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>tka-DiskMap</AssemblyName><RootNamespace>Scanner</RootNamespace>
+    <Version>0.11.13.1</Version>
+    <GitHubRepository Condition="'$(GitHubRepository)' == ''">7081k472/tka-DiskMap</GitHubRepository>
+    <BuildTimestamp Condition="'$(BuildTimestamp)' == ''">unreleased</BuildTimestamp>
+    <Product>tka-DiskMap</Product>
+    <Description>Portable disk usage analyzer for Windows</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Scanner.ico</ApplicationIcon>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Scanner.ico"/><Resource Include="Assets\*.ico"/><Resource Include="Assets\AppLogo*.svg"/></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets\FunctionIcons\**\*.svg"/><EmbeddedResource Include="..\ManualFallback\**\*" LogicalName="Manual/%(RecursiveDir)%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Notices\*.txt"/></ItemGroup>
+  <ItemGroup><AssemblyMetadata Include="BuildTimestamp" Value="$(BuildTimestamp)" /><AssemblyMetadata Include="GitHubRepository" Value="$(GitHubRepository)" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Changelog.txt" /><EmbeddedResource Include="..\design\tka\tokens\tka.tokens.json" LogicalName="Scanner.DesignTokens.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets/chart-palette.json" LogicalName="Scanner.ChartPalette.json" /><EmbeddedResource Include="Translations.json" LogicalName="Scanner.Translations.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="..\ReleaseNotes.json" LogicalName="Scanner.ReleaseNotes.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="..\ReleaseHistory.json" LogicalName="Scanner.ReleaseHistory.json" /></ItemGroup>
+  <Target Name="EmbedAlternateWindowsIcon" BeforeTargets="PrepareForBundle" DependsOnTargets="_CreateSingleFileHost" Condition="'$(_UseSingleFileHostForPublish)' == 'true'">
+    <Exec Command="pwsh -NoLogo -NoProfile -File &quot;$(MSBuildProjectDirectory)\..\Release\Embed-AlternateIcon.ps1&quot; -HostPath &quot;$(SingleFileHostIntermediatePath)&quot; -IconPath &quot;$(MSBuildProjectDirectory)\Assets\quiet.ico&quot;" />
+  </Target>
+</Project>
+
+
+
+
+
+
+
+
+

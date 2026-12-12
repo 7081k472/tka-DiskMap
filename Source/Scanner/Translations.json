@@ -1,0 +1,1943 @@
+{
+  "Installierte Apps": [
+    "Installed apps",
+    "Aplicaciones instaladas",
+    "Aplicações instaladas",
+    "Applications installées"
+  ],
+  "Papierkorb leeren": [
+    "Empty recycle bin",
+    "Vaciar papelera",
+    "Esvaziar reciclagem",
+    "Vider la corbeille"
+  ],
+  "Alle verfügbaren Laufwerke untersuchen": [
+    "Scan all available drives",
+    "Analizar todas las unidades disponibles",
+    "Analisar todas as unidades disponíveis",
+    "Analyser tous les lecteurs disponibles"
+  ],
+  "Dieser PC": [
+    "This PC",
+    "Este equipo",
+    "Este PC",
+    "Ce PC"
+  ],
+  "Ordner auswählen": [
+    "Choose folder",
+    "Elegir carpeta",
+    "Escolher pasta",
+    "Choisir un dossier"
+  ],
+  "FAVORITEN": [
+    "FAVORITES",
+    "FAVORITOS",
+    "FAVORITOS",
+    "FAVORIS"
+  ],
+  "Favoritenordner hinzufügen": [
+    "Add favorite folder",
+    "Añadir carpeta favorita",
+    "Adicionar pasta favorita",
+    "Ajouter un dossier favori"
+  ],
+  "Häufig verwendete Ordner hier speichern.": [
+    "Save frequently used folders here.",
+    "Guarda aquí las carpetas frecuentes.",
+    "Guarde aqui as pastas frequentes.",
+    "Enregistrez ici vos dossiers fréquents."
+  ],
+  "LAUFWERKE": [
+    "DRIVES",
+    "UNIDADES",
+    "UNIDADES",
+    "LECTEURS"
+  ],
+  "Zurück (Alt+Links)": [
+    "Back (Alt+Left)",
+    "Atrás (Alt+Izquierda)",
+    "Voltar (Alt+Esquerda)",
+    "Retour (Alt+Gauche)"
+  ],
+  "Zurück": [
+    "Back",
+    "Atrás",
+    "Voltar",
+    "Retour"
+  ],
+  "Übergeordneter Ordner (Alt+Oben)": [
+    "Parent folder (Alt+Up)",
+    "Carpeta superior (Alt+Arriba)",
+    "Pasta superior (Alt+Cima)",
+    "Dossier parent (Alt+Haut)"
+  ],
+  "Übergeordneter Ordner": [
+    "Parent folder",
+    "Carpeta superior",
+    "Pasta superior",
+    "Dossier parent"
+  ],
+  "Aktuellen Ordner neu scannen (F5)": [
+    "Rescan current folder (F5)",
+    "Volver a analizar carpeta actual (F5)",
+    "Voltar a analisar pasta atual (F5)",
+    "Réanalyser le dossier actuel (F5)"
+  ],
+  "Aktuellen Ordner neu scannen": [
+    "Rescan current folder",
+    "Volver a analizar carpeta actual",
+    "Voltar a analisar pasta atual",
+    "Réanalyser le dossier actuel"
+  ],
+  "Aktuellen Ordner als Favorit speichern": [
+    "Save current folder as favorite",
+    "Guardar carpeta actual como favorita",
+    "Guardar pasta atual como favorita",
+    "Enregistrer le dossier actuel comme favori"
+  ],
+  "Scan abbrechen": [
+    "Cancel scan",
+    "Cancelar análisis",
+    "Cancelar análise",
+    "Annuler l’analyse"
+  ],
+  "Einstellungen": [
+    "Settings",
+    "Configuración",
+    "Definições",
+    "Paramètres"
+  ],
+  "Ringdiagramm der Speicherbelegung": [
+    "Disk usage ring chart",
+    "Gráfico circular de uso del disco",
+    "Gráfico circular de utilização do disco",
+    "Diagramme circulaire d’utilisation du disque"
+  ],
+  "Bereit": [
+    "Ready",
+    "Listo",
+    "Pronto",
+    "Prêt"
+  ],
+  "Hinweise": [
+    "Issues",
+    "Avisos",
+    "Avisos",
+    "Avertissements"
+  ],
+  "Startordner beim Öffnen automatisch untersuchen": [
+    "Scan startup folder automatically",
+    "Analizar carpeta inicial automáticamente",
+    "Analisar pasta inicial automaticamente",
+    "Analyser automatiquement le dossier de démarrage"
+  ],
+  "Datenträgerbelegung exakt erfassen (langsamer)": [
+    "Measure exact disk allocation (slower)",
+    "Medir espacio en disco exacto (más lento)",
+    "Medir ocupação exata do disco (mais lento)",
+    "Mesurer l’espace disque exact (plus lent)"
+  ],
+  "Entfernen": [
+    "Remove",
+    "Quitar",
+    "Remover",
+    "Supprimer"
+  ],
+  "tka-DiskMap · Einstellungen": [
+    "tka-DiskMap · Settings",
+    "tka-DiskMap · Configuración",
+    "tka-DiskMap · Definições",
+    "tka-DiskMap · Paramètres"
+  ],
+  "Abbrechen": [
+    "Cancel",
+    "Cancelar",
+    "Cancelar",
+    "Annuler"
+  ],
+  "Speichern": [
+    "Save",
+    "Guardar",
+    "Guardar",
+    "Enregistrer"
+  ],
+  "Alles bleibt in {0} neben dem Programm.": [
+    "Everything stays in {0} beside the application.",
+    "Todo se guarda en {0} junto a la aplicación.",
+    "Tudo fica em {0} junto à aplicação.",
+    "Tout reste dans {0} à côté de l’application."
+  ],
+  "Ordner innerhalb des Programmordners werden relativ gespeichert und wandern beim Verschieben mit. Externe Favoriten behalten ihren Zielpfad.": [
+    "Folders inside the application folder use relative paths and move with it. External favorites keep their target paths.",
+    "Las carpetas dentro de la aplicación usan rutas relativas y se mueven con ella. Los favoritos externos conservan sus rutas.",
+    "As pastas dentro da aplicação usam caminhos relativos e acompanham a mudança. Os favoritos externos mantêm os seus destinos.",
+    "Les dossiers dans le dossier de l’application utilisent des chemins relatifs et la suivent lors d’un déplacement. Les favoris externes conservent leur destination."
+  ],
+  "Favoriten & Startordner": [
+    "Favorites & startup folder",
+    "Favoritos y carpeta inicial",
+    "Favoritos e pasta inicial",
+    "Favoris et dossier de démarrage"
+  ],
+  "Ordner hinzufügen": [
+    "Add folder",
+    "Añadir carpeta",
+    "Adicionar pasta",
+    "Ajouter un dossier"
+  ],
+  "Favoritenordner festlegen": [
+    "Choose favorite folder",
+    "Elegir carpeta favorita",
+    "Escolher pasta favorita",
+    "Choisir un dossier favori"
+  ],
+  "Startordner": [
+    "Startup folder",
+    "Carpeta inicial",
+    "Pasta inicial",
+    "Dossier de démarrage"
+  ],
+  "Scan": [
+    "Scan",
+    "Análisis",
+    "Análise",
+    "Analyse"
+  ],
+  "Schneller Scan: Dateigrößen exakt, normale Dateien ohne zusätzlichen Handle. Datenträgerbelegung wird auf Cluster gerundet und als Schätzung gekennzeichnet. Komprimierte Dateien, Sparse-Dateien und Dateiverknüpfungen werden weiterhin genau abgefragt. Die Auswahl gilt ab dem nächsten Scan.": [
+    "Fast scan: exact file sizes, no extra handle for normal files. Disk allocation is rounded to clusters and marked as estimated. Compressed files, sparse files and file links are still measured precisely. Changes apply to the next scan.",
+    "Análisis rápido: tamaños exactos, sin identificadores adicionales para archivos normales. El espacio en disco se redondea a clústeres y se marca como estimado. Los archivos comprimidos, dispersos y enlaces se miden con precisión. Se aplica al próximo análisis.",
+    "Análise rápida: tamanhos exatos, sem identificadores adicionais para ficheiros normais. A ocupação é arredondada a clusters e indicada como estimativa. Ficheiros comprimidos, dispersos e ligações continuam a ser medidos com precisão. Aplica-se à próxima análise.",
+    "Analyse rapide : tailles exactes, sans ouverture supplémentaire des fichiers ordinaires. L’espace disque est arrondi aux clusters et indiqué comme estimé. Les fichiers compressés, épars et les liens sont mesurés précisément. S’applique à la prochaine analyse."
+  ],
+  "Darstellung": [
+    "Appearance",
+    "Apariencia",
+    "Aparência",
+    "Apparence"
+  ],
+  "Sprache": [
+    "Language",
+    "Idioma",
+    "Idioma",
+    "Langue"
+  ],
+  "Die Sprache wird beim Speichern sofort übernommen.": [
+    "The language changes immediately when you save.",
+    "El idioma cambia al guardar.",
+    "O idioma muda ao guardar.",
+    "La langue change dès l’enregistrement."
+  ],
+  "Größenart im Diagramm": [
+    "Chart size metric",
+    "Medida de tamaño del gráfico",
+    "Medida de tamanho do gráfico",
+    "Mesure de taille du diagramme"
+  ],
+  "Dateigröße": [
+    "File size",
+    "Tamaño del archivo",
+    "Tamanho do ficheiro",
+    "Taille du fichier"
+  ],
+  "Auf Datenträger": [
+    "Size on disk",
+    "Tamaño en disco",
+    "Tamanho no disco",
+    "Taille sur le disque"
+  ],
+  "Sortierung der Segmente": [
+    "Segment order",
+    "Orden de segmentos",
+    "Ordem dos segmentos",
+    "Ordre des segments"
+  ],
+  "Größe": [
+    "Size",
+    "Tamaño",
+    "Tamanho",
+    "Taille"
+  ],
+  "Name": [
+    "Name",
+    "Nombre",
+    "Nome",
+    "Nom"
+  ],
+  "Farbschema": [
+    "Color theme",
+    "Tema de color",
+    "Tema de cores",
+    "Thème de couleurs"
+  ],
+  "Windows-Einstellung": [
+    "Windows setting",
+    "Configuración de Windows",
+    "Definição do Windows",
+    "Paramètre Windows"
+  ],
+  "Hell": [
+    "Light",
+    "Claro",
+    "Claro",
+    "Clair"
+  ],
+  "Dunkel": [
+    "Dark",
+    "Oscuro",
+    "Escuro",
+    "Sombre"
+  ],
+  "Sichtbare Ringebenen": [
+    "Visible ring levels",
+    "Niveles de anillos visibles",
+    "Níveis de anéis visíveis",
+    "Niveaux d’anneaux visibles"
+  ],
+  "{0} Ebenen": [
+    "{0} levels",
+    "{0} niveles",
+    "{0} níveis",
+    "{0} niveaux"
+  ],
+  "Der Scan behält sämtliche erfassten Einträge. Das Diagramm begrenzt nur die sichtbaren Ebenen und sehr kleine Segmente.": [
+    "The scan retains all entries. Only visible levels and very small segments are limited in the chart.",
+    "El análisis conserva todas las entradas. Solo se limitan los niveles visibles y los segmentos muy pequeños del gráfico.",
+    "A análise mantém todas as entradas. Apenas os níveis visíveis e os segmentos muito pequenos são limitados no gráfico.",
+    "L’analyse conserve toutes les entrées. Seuls les niveaux visibles et les très petits segments du diagramme sont limités."
+  ],
+  "Explorer-Integration": [
+    "Explorer integration",
+    "Integración con el Explorador",
+    "Integração com o Explorador",
+    "Intégration à l’Explorateur"
+  ],
+  "„Mit tka-DiskMap untersuchen“ für Ordner, Laufwerke und den Ordnerhintergrund. Nur für deinen Windows-Benutzer, ohne Administratorrechte. Unter Windows 11 erscheint der Eintrag gegebenenfalls unter „Weitere Optionen anzeigen“.": [
+    "“Scan with tka-DiskMap” for folders, drives and folder backgrounds. Only for your Windows user, without administrator rights. On Windows 11 it may appear under “Show more options”.",
+    "«Analizar con tka-DiskMap» para carpetas, unidades y fondos de carpeta. Solo para tu usuario de Windows, sin permisos de administrador. En Windows 11 puede aparecer en «Mostrar más opciones».",
+    "«Analisar com tka-DiskMap» para pastas, unidades e fundos de pasta. Apenas para o seu utilizador Windows, sem direitos de administrador. No Windows 11 pode aparecer em «Mostrar mais opções».",
+    "«Analyser avec tka-DiskMap» pour les dossiers, lecteurs et arrière-plans. Pour votre utilisateur Windows uniquement, sans droits administrateur. Sous Windows 11, l’entrée peut figurer dans «Afficher plus d’options»."
+  ],
+  "Nach Verschieben der EXE die Integration hier aktualisieren. Vor dem Entfernen des Programms den Eintrag wieder entfernen.": [
+    "After moving the EXE, update the integration here. Remove the entry before deleting the application.",
+    "Tras mover el EXE, actualiza aquí la integración. Quita la entrada antes de eliminar la aplicación.",
+    "Após mover o EXE, atualize aqui a integração. Remova a entrada antes de eliminar a aplicação.",
+    "Après avoir déplacé l’EXE, actualisez l’intégration ici. Supprimez l’entrée avant de supprimer l’application."
+  ],
+  "Über tka-DiskMap": [
+    "About tka-DiskMap",
+    "Acerca de tka-DiskMap",
+    "Acerca do tka-DiskMap",
+    "À propos de tka-DiskMap"
+  ],
+  "Dateigröße und Datenträgerbelegung werden getrennt erfasst. Verzeichnisverknüpfungen werden nicht verfolgt. Es gibt keine Telemetrie oder automatischen Updates.": [
+    "File size and disk allocation are measured separately. Directory links are not followed. There is no telemetry or automatic updating.",
+    "El tamaño del archivo y el espacio en disco se miden por separado. No se siguen enlaces de directorios. No hay telemetría ni actualizaciones automáticas.",
+    "O tamanho e a ocupação do disco são medidos separadamente. As ligações de pastas não são seguidas. Não há telemetria nem atualizações automáticas.",
+    "La taille des fichiers et l’espace disque sont mesurés séparément. Les liens de dossiers ne sont pas suivis. Aucune télémétrie ni mise à jour automatique."
+  ],
+  "Lizenzen der eingebetteten Laufzeit": [
+    "Embedded runtime licenses",
+    "Licencias del entorno integrado",
+    "Licenças do ambiente integrado",
+    "Licences de l’environnement intégré"
+  ],
+  "Lizenzen": [
+    "Licenses",
+    "Licencias",
+    "Licenças",
+    "Licences"
+  ],
+  "Changelog anzeigen": [
+    "View changelog",
+    "Ver cambios",
+    "Ver alterações",
+    "Voir les modifications"
+  ],
+  "Changelog": [
+    "Changelog",
+    "Historial de cambios",
+    "Histórico de alterações",
+    "Historique des modifications"
+  ],
+  "Aktiv · verweist auf diese EXE": [
+    "Active · points to this EXE",
+    "Activo · apunta a este EXE",
+    "Ativo · aponta para este EXE",
+    "Actif · pointe vers cet EXE"
+  ],
+  "Aktiv · Programmpfad muss aktualisiert werden": [
+    "Active · application path needs updating",
+    "Activo · hay que actualizar la ruta",
+    "Ativo · o caminho precisa de atualização",
+    "Actif · chemin de l’application à actualiser"
+  ],
+  "Nicht aktiviert": [
+    "Not enabled",
+    "Desactivado",
+    "Desativado",
+    "Désactivé"
+  ],
+  "Programmpfad aktualisieren": [
+    "Update application path",
+    "Actualizar ruta de la aplicación",
+    "Atualizar caminho da aplicação",
+    "Actualiser le chemin de l’application"
+  ],
+  "Aktivieren": [
+    "Enable",
+    "Activar",
+    "Ativar",
+    "Activer"
+  ],
+  "Die Konfiguration konnte nicht gespeichert werden.\n\n": [
+    "The configuration could not be saved.\n\n",
+    "No se pudo guardar la configuración.\n\n",
+    "Não foi possível guardar a configuração.\n\n",
+    "Impossible d’enregistrer la configuration.\n\n"
+  ],
+  "Schließen": [
+    "Close",
+    "Cerrar",
+    "Fechar",
+    "Fermer"
+  ],
+  "Ja": [
+    "Yes",
+    "Sí",
+    "Sim",
+    "Oui"
+  ],
+  "Nein": [
+    "No",
+    "No",
+    "Não",
+    "Non"
+  ],
+  "OK": [
+    "OK",
+    "Aceptar",
+    "OK",
+    "OK"
+  ],
+  "Kein Startordner": [
+    "No startup folder",
+    "Sin carpeta inicial",
+    "Sem pasta inicial",
+    "Aucun dossier de démarrage"
+  ],
+  "{0} frei von {1}": [
+    "{0} free of {1}",
+    "{0} libres de {1}",
+    "{0} livres de {1}",
+    "{0} libres sur {1}"
+  ],
+  "Ordner werden gelesen …": [
+    "Reading folders …",
+    "Leyendo carpetas …",
+    "A ler pastas …",
+    "Lecture des dossiers …"
+  ],
+  "{0:N0} Dateien · {1:N0} Ordner · {2} gelesen": [
+    "{0:N0} files · {1:N0} folders · {2} read",
+    "{0:N0} archivos · {1:N0} carpetas · {2} leídos",
+    "{0:N0} ficheiros · {1:N0} pastas · {2} lidos",
+    "{0:N0} fichiers · {1:N0} dossiers · {2} lus"
+  ],
+  "Abgebrochen · bisherige Ansicht bleibt bestehen": [
+    "Cancelled · previous view retained",
+    "Cancelado · vista anterior conservada",
+    "Cancelado · vista anterior mantida",
+    "Annulé · vue précédente conservée"
+  ],
+  "Abgebrochen · Teilergebnis": [
+    "Cancelled · partial result",
+    "Cancelado · resultado parcial",
+    "Cancelado · resultado parcial",
+    "Annulé · résultat partiel"
+  ],
+  "Scan beendet · unvollständiges Ergebnis": [
+    "Scan finished · incomplete result",
+    "Análisis finalizado · resultado incompleto",
+    "Análise terminada · resultado incompleto",
+    "Analyse terminée · résultat incomplet"
+  ],
+  "Scan abgeschlossen": [
+    "Scan complete",
+    "Análisis completado",
+    "Análise concluída",
+    "Analyse terminée"
+  ],
+  " · {0:N0} Verknüpfungen nicht verfolgt": [
+    " · {0:N0} links not followed",
+    " · {0:N0} enlaces no seguidos",
+    " · {0:N0} ligações não seguidas",
+    " · {0:N0} liens non suivis"
+  ],
+  " · Belegung bei {0:N0} Dateien geschätzt": [
+    " · allocation estimated for {0:N0} files",
+    " · espacio estimado para {0:N0} archivos",
+    " · ocupação estimada para {0:N0} ficheiros",
+    " · espace estimé pour {0:N0} fichiers"
+  ],
+  "Hinweise ({0:N0})": [
+    "Issues ({0:N0})",
+    "Avisos ({0:N0})",
+    "Avisos ({0:N0})",
+    "Avertissements ({0:N0})"
+  ],
+  "Der Ordner konnte nicht untersucht werden.": [
+    "The folder could not be scanned.",
+    "No se pudo analizar la carpeta.",
+    "Não foi possível analisar a pasta.",
+    "Impossible d’analyser le dossier."
+  ],
+  "Ordner untersuchen": [
+    "Scan folder",
+    "Analizar carpeta",
+    "Analisar pasta",
+    "Analyser le dossier"
+  ],
+  "Abbruch wird angefordert …": [
+    "Requesting cancellation …",
+    "Solicitando cancelación …",
+    "A pedir cancelamento …",
+    "Annulation demandée …"
+  ],
+  "Im Diagramm öffnen": [
+    "Open in chart",
+    "Abrir en el gráfico",
+    "Abrir no gráfico",
+    "Ouvrir dans le diagramme"
+  ],
+  "Im Explorer öffnen": [
+    "Open in Explorer",
+    "Abrir en el Explorador",
+    "Abrir no Explorador",
+    "Ouvrir dans l’Explorateur"
+  ],
+  "Datei öffnen": [
+    "Open file",
+    "Abrir archivo",
+    "Abrir ficheiro",
+    "Ouvrir le fichier"
+  ],
+  "Pfad kopieren": [
+    "Copy path",
+    "Copiar ruta",
+    "Copiar caminho",
+    "Copier le chemin"
+  ],
+  "Als Favorit speichern": [
+    "Save as favorite",
+    "Guardar como favorito",
+    "Guardar como favorito",
+    "Enregistrer comme favori"
+  ],
+  "Diesen Ordner neu untersuchen": [
+    "Rescan this folder",
+    "Volver a analizar esta carpeta",
+    "Voltar a analisar esta pasta",
+    "Réanalyser ce dossier"
+  ],
+  "Unterordner wieder einblenden": [
+    "Show subfolders again",
+    "Mostrar subcarpetas de nuevo",
+    "Mostrar subpastas novamente",
+    "Réafficher les sous-dossiers"
+  ],
+  "Unterordner im Diagramm ausblenden": [
+    "Hide subfolders in chart",
+    "Ocultar subcarpetas en el gráfico",
+    "Ocultar subpastas no gráfico",
+    "Masquer les sous-dossiers du diagramme"
+  ],
+  "In den Papierkorb verschieben …": [
+    "Move to recycle bin …",
+    "Mover a la papelera …",
+    "Mover para a reciclagem …",
+    "Déplacer vers la corbeille …"
+  ],
+  "Dauerhaft löschen …": [
+    "Delete permanently …",
+    "Eliminar permanentemente …",
+    "Eliminar permanentemente …",
+    "Supprimer définitivement …"
+  ],
+  "Dauerhaft löschen": [
+    "Delete permanently",
+    "Eliminar permanentemente",
+    "Eliminar permanentemente",
+    "Supprimer définitivement"
+  ],
+  "In den Papierkorb verschieben": [
+    "Move to recycle bin",
+    "Mover a la papelera",
+    "Mover para a reciclagem",
+    "Déplacer vers la corbeille"
+  ],
+  "Dieses Element endgültig löschen?": [
+    "Permanently delete this item?",
+    "¿Eliminar este elemento permanentemente?",
+    "Eliminar este item permanentemente?",
+    "Supprimer définitivement cet élément ?"
+  ],
+  "Dieses Element in den Papierkorb verschieben?": [
+    "Move this item to the recycle bin?",
+    "¿Mover este elemento a la papelera?",
+    "Mover este item para a reciclagem?",
+    "Déplacer cet élément vers la corbeille ?"
+  ],
+  "Aktion abgebrochen.": [
+    "Action cancelled.",
+    "Acción cancelada.",
+    "Ação cancelada.",
+    "Action annulée."
+  ],
+  "Papierkorb auf allen Laufwerken leeren? Die darin enthaltenen Dateien werden endgültig gelöscht.": [
+    "Empty the recycle bin on all drives? These files will be permanently deleted.",
+    "¿Vaciar la papelera de todas las unidades? Los archivos se eliminarán permanentemente.",
+    "Esvaziar a reciclagem de todas as unidades? Os ficheiros serão eliminados permanentemente.",
+    "Vider la corbeille sur tous les lecteurs ? Ces fichiers seront supprimés définitivement."
+  ],
+  "Papierkorb wurde nicht geleert.": [
+    "Recycle bin was not emptied.",
+    "No se vació la papelera.",
+    "A reciclagem não foi esvaziada.",
+    "La corbeille n’a pas été vidée."
+  ],
+  "Favorit gespeichert.": [
+    "Favorite saved.",
+    "Favorito guardado.",
+    "Favorito guardado.",
+    "Favori enregistré."
+  ],
+  "Favorit nur für diese Sitzung hinzugefügt · Konfiguration nicht gespeichert": [
+    "Favorite added for this session only · configuration not saved",
+    "Favorito añadido solo para esta sesión · configuración no guardada",
+    "Favorito adicionado apenas nesta sessão · configuração não guardada",
+    "Favori ajouté pour cette session uniquement · configuration non enregistrée"
+  ],
+  "Favorit entfernen": [
+    "Remove favorite",
+    "Quitar favorito",
+    "Remover favorito",
+    "Supprimer le favori"
+  ],
+  "Als Startordner festlegen": [
+    "Set as startup folder",
+    "Usar como carpeta inicial",
+    "Definir como pasta inicial",
+    "Définir comme dossier de démarrage"
+  ],
+  "Startordner gespeichert.": [
+    "Startup folder saved.",
+    "Carpeta inicial guardada.",
+    "Pasta inicial guardada.",
+    "Dossier de démarrage enregistré."
+  ],
+  "Nicht vollständig lesbare Dateien und Ordner": [
+    "Files and folders that could not be fully read",
+    "Archivos y carpetas que no se pudieron leer por completo",
+    "Ficheiros e pastas que não puderam ser lidos por completo",
+    "Fichiers et dossiers partiellement illisibles"
+  ],
+  "Einstellungen konnten nicht neben der EXE gespeichert werden. Der Programmordner muss beschreibbar sein.\n\n": [
+    "Settings could not be saved beside the EXE. The application folder must be writable.\n\n",
+    "No se pudo guardar junto al EXE. La carpeta de la aplicación debe permitir escritura.\n\n",
+    "Não foi possível guardar junto ao EXE. A pasta da aplicação deve permitir escrita.\n\n",
+    "Impossible d’enregistrer à côté de l’EXE. Le dossier de l’application doit être accessible en écriture.\n\n"
+  ],
+  "Die Konfigurationsdatei konnte nicht gelesen werden. Es gelten zunächst die Standardeinstellungen. Die vorhandene Datei wird erst bei einer Einstellungsänderung ersetzt.\n\n": [
+    "The configuration could not be read. Defaults are used until settings are changed. The existing file is preserved until then.\n\n",
+    "No se pudo leer la configuración. Se usan valores predeterminados hasta cambiar los ajustes. El archivo existente se conserva hasta entonces.\n\n",
+    "Não foi possível ler a configuração. São usadas predefinições até alterar as definições. O ficheiro existente é preservado até lá.\n\n",
+    "Impossible de lire la configuration. Les valeurs par défaut sont utilisées jusqu’à modification des paramètres. Le fichier existant est conservé jusque-là.\n\n"
+  ],
+  "Konfiguration": [
+    "Configuration",
+    "Configuración",
+    "Configuração",
+    "Configuration"
+  ],
+  "Speicher verstehen": [
+    "Explore disk usage",
+    "Explorar uso del disco",
+    "Explorar utilização do disco",
+    "Explorer l’espace disque"
+  ],
+  "Wähle einen Ordner oder ein Laufwerk": [
+    "Choose a folder or drive",
+    "Elige una carpeta o unidad",
+    "Escolha uma pasta ou unidade",
+    "Choisissez un dossier ou un lecteur"
+  ],
+  "Keine Belegung in dieser Ansicht": [
+    "No disk usage in this view",
+    "Sin uso de disco en esta vista",
+    "Sem ocupação nesta vista",
+    "Aucune occupation dans cette vue"
+  ],
+  "{0:N0} Dateien": [
+    "{0:N0} files",
+    "{0:N0} archivos",
+    "{0:N0} ficheiros",
+    "{0:N0} fichiers"
+  ],
+  "Verknüpfung": [
+    "Link",
+    "Enlace",
+    "Ligação",
+    "Lien"
+  ],
+  "Ordner": [
+    "Folder",
+    "Carpeta",
+    "Pasta",
+    "Dossier"
+  ],
+  "Datei": [
+    "File",
+    "Archivo",
+    "Ficheiro",
+    "Fichier"
+  ],
+  "Der Ordner ist nicht verfügbar: ": [
+    "The folder is unavailable: ",
+    "La carpeta no está disponible: ",
+    "A pasta não está disponível: ",
+    "Le dossier est indisponible : "
+  ],
+  "Leere Konfiguration.": [
+    "Empty configuration.",
+    "Configuración vacía.",
+    "Configuração vazia.",
+    "Configuration vide."
+  ],
+  "Ordner gehört nicht zum Scan.": [
+    "Folder does not belong to this scan.",
+    "La carpeta no pertenece al análisis.",
+    "A pasta não pertence à análise.",
+    "Le dossier n’appartient pas à cette analyse."
+  ],
+  "Scanpfad stimmt nicht überein.": [
+    "Scan path does not match.",
+    "La ruta no coincide.",
+    "O caminho não corresponde.",
+    "Le chemin d’analyse ne correspond pas."
+  ],
+  "Ungültiger Programmpfad.": [
+    "Invalid application path.",
+    "Ruta de aplicación no válida.",
+    "Caminho da aplicação inválido.",
+    "Chemin d’application non valide."
+  ],
+  "Programmpfad nicht verfügbar.": [
+    "Application path unavailable.",
+    "Ruta de aplicación no disponible.",
+    "Caminho da aplicação indisponível.",
+    "Chemin d’application indisponible."
+  ],
+  "Mit tka-DiskMap untersuchen": [
+    "Scan with tka-DiskMap",
+    "Analizar con tka-DiskMap",
+    "Analisar com tka-DiskMap",
+    "Analyser avec tka-DiskMap"
+  ],
+  "tka-DiskMap konnte den Vorgang nicht abschließen. Bitte starte die Anwendung erneut.": [
+    "tka-DiskMap could not complete the operation. Please restart the application.",
+    "tka-DiskMap no pudo completar la operación. Reinicia la aplicación.",
+    "O tka-DiskMap não conseguiu concluir a operação. Reinicie a aplicação.",
+    "tka-DiskMap n’a pas pu terminer l’opération. Redémarrez l’application."
+  ],
+  "Scanner läuft bereits. Öffne das vorhandene Fenster erneut.": [
+    "tka-DiskMap is already running. Open the existing window.",
+    "tka-DiskMap ya está en ejecución. Abre la ventana existente.",
+    "O tka-DiskMap já está em execução. Abra a janela existente.",
+    "tka-DiskMap est déjà ouvert. Ouvrez la fenêtre existante."
+  ],
+  "Scanner läuft bereits und startet noch. Bitte erneut versuchen.": [
+    "tka-DiskMap is already starting. Please try again.",
+    "tka-DiskMap se está iniciando. Inténtalo de nuevo.",
+    "O tka-DiskMap está a iniciar. Tente novamente.",
+    "tka-DiskMap est en cours de démarrage. Réessayez."
+  ],
+  "Der eingebettete Changelog fehlt.": [
+    "The embedded changelog is missing.",
+    "Falta el historial integrado.",
+    "O histórico integrado está em falta.",
+    "L’historique intégré est manquant."
+  ],
+  "• Englisch als Standardsprache; Deutsch, Spanisch, Portugiesisch und Französisch in den Einstellungen.": [
+    "• English by default; German, Spanish, Portuguese and French available in settings.",
+    "• Inglés por defecto; alemán, español, portugués y francés en la configuración.",
+    "• Inglês por predefinição; alemão, espanhol, português e francês nas definições.",
+    "• Anglais par défaut ; allemand, espagnol, portugais et français dans les paramètres."
+  ],
+  "• Sprachwechsel ohne Neustart, Auswahl in der portablen JSON gespeichert.": [
+    "• Change language without restarting; selection saved in the portable JSON.",
+    "• Cambio de idioma sin reiniciar; selección guardada en el JSON portátil.",
+    "• Mudança de idioma sem reiniciar; seleção guardada no JSON portátil.",
+    "• Changement de langue sans redémarrage ; choix enregistré dans le JSON portable."
+  ],
+  "• Menüs, Tooltips, Diagrammtexte, Meldungen und Changelog übersetzt.": [
+    "• Translated menus, tooltips, chart text, messages and changelog.",
+    "• Menús, ayudas, textos del gráfico, mensajes e historial traducidos.",
+    "• Menus, dicas, textos do gráfico, mensagens e histórico traduzidos.",
+    "• Menus, infobulles, textes du diagramme, messages et historique traduits."
+  ],
+  "• Relative Favoriten und Startordner werden am Programmordner aufgelöst.": [
+    "• Relative favorites and startup folders resolve from the application folder.",
+    "• Favoritos y carpetas iniciales relativos se resuelven desde la aplicación.",
+    "• Favoritos e pastas iniciais relativos são resolvidos a partir da aplicação.",
+    "• Les favoris et dossiers de démarrage relatifs sont résolus depuis l’application."
+  ],
+  "• Pfade innerhalb des portablen Ordners werden relativ in der JSON gespeichert.": [
+    "• Paths inside the portable folder are stored relatively in JSON.",
+    "• Rutas internas guardadas como relativas en JSON.",
+    "• Caminhos internos guardados como relativos no JSON.",
+    "• Chemins internes enregistrés sous forme relative dans le JSON."
+  ],
+  "• Mitgeführte Daten und Favoriten bleiben nach Verschieben des Ordners erreichbar.": [
+    "• Bundled data and favorites remain accessible after moving the folder.",
+    "• Datos y favoritos incluidos siguen accesibles tras mover la carpeta.",
+    "• Dados e favoritos incluídos continuam acessíveis após mover a pasta.",
+    "• Données et favoris inclus restent accessibles après déplacement du dossier."
+  ],
+  "• Relative Scanpfade sind unabhängig vom Arbeitsverzeichnis des Aufrufers.": [
+    "• Relative scan paths are independent of the caller’s working directory.",
+    "• Rutas de análisis relativas independientes del directorio de trabajo.",
+    "• Caminhos de análise relativos independentes da pasta de trabalho.",
+    "• Chemins d’analyse relatifs indépendants du répertoire de travail."
+  ],
+  "• Externe Scan-Ziele bleiben fest mit ihrem tatsächlichen Ziel verbunden.": [
+    "• External scan targets retain their actual destination.",
+    "• Destinos externos conservan su ubicación real.",
+    "• Destinos externos mantêm a localização real.",
+    "• Cibles externes conservant leur destination réelle."
+  ],
+  "• Portabilität durch Verschieben einer vollständigen App-Kopie getestet.": [
+    "• Portability tested by moving a complete application copy.",
+    "• Portabilidad probada moviendo una copia completa.",
+    "• Portabilidade testada ao mover uma cópia completa.",
+    "• Portabilité testée en déplaçant une copie complète."
+  ],
+  "• Dreistellige Versionsanzeige in der Anwendung.": [
+    "• Three-part version displayed in the application.",
+    "• Versión de tres partes en la aplicación.",
+    "• Versão de três partes na aplicação.",
+    "• Version à trois composants dans l’application."
+  ],
+  "• Release-ZIP mit Anwendungsname, Versionsnummer und Datum.": [
+    "• Release ZIP includes application name, version and date.",
+    "• ZIP con nombre, versión y fecha.",
+    "• ZIP com nome, versão e data.",
+    "• ZIP avec nom, version et date."
+  ],
+  "• Grundverzeichnis auf Portable, Source und die aktuelle Release-ZIP reduziert.": [
+    "• Root contains Portable, Source and the current release ZIP.",
+    "• Directorio raíz con Portable, Source y ZIP actual.",
+    "• Pasta raiz com Portable, Source e ZIP atual.",
+    "• Racine contenant Portable, Source et le ZIP actuel."
+  ],
+  "• Analysegrundlagen und Originale unter Source/Basis zusammengeführt.": [
+    "• Analysis evidence and originals consolidated under Source/Basis.",
+    "• Análisis y originales reunidos en Source/Basis.",
+    "• Análises e originais reunidos em Source/Basis.",
+    "• Analyses et originaux regroupés dans Source/Basis."
+  ],
+  "• Entwicklungs- und Reverse-Engineering-Werkzeuge unter Source/Tools erhalten.": [
+    "• Development and reverse engineering tools preserved under Source/Tools.",
+    "• Herramientas de desarrollo e ingeniería inversa conservadas en Source/Tools.",
+    "• Ferramentas de desenvolvimento e engenharia inversa mantidas em Source/Tools.",
+    "• Outils de développement et de rétro-ingénierie conservés dans Source/Tools."
+  ],
+  "• Build-Pfade und REA-Anbindung auf die neue Struktur angepasst.": [
+    "• Build paths and REA connection adapted to the new structure.",
+    "• Rutas de compilación y conexión REA adaptadas.",
+    "• Caminhos de compilação e ligação REA adaptados.",
+    "• Chemins de compilation et connexion REA adaptés."
+  ],
+  "• Künftige Builds schreiben die Version fort.": [
+    "• Future builds increment the version.",
+    "• Compilaciones futuras incrementan la versión.",
+    "• Compilações futuras incrementam a versão.",
+    "• Les futures compilations incrémentent la version."
+  ],
+  "• Durchgehende neutrale Carbon-Farben für Hell und Dunkel.": [
+    "• Consistent neutral Carbon colors in light and dark modes.",
+    "• Colores Carbon neutros en modos claro y oscuro.",
+    "• Cores Carbon neutras nos modos claro e escuro.",
+    "• Couleurs Carbon neutres en modes clair et sombre."
+  ],
+  "• Flache Komponenten mit klaren 1-px-Rahmen, ohne Schatten oder Verläufe.": [
+    "• Flat components with crisp 1 px borders, no shadows or gradients.",
+    "• Componentes planos con bordes de 1 px, sin sombras ni degradados.",
+    "• Componentes planos com contornos de 1 px, sem sombras nem gradientes.",
+    "• Composants plats, bordures de 1 px, sans ombres ni dégradés."
+  ],
+  "• Einheitliche Vektorsymbole mit 1,75-px-Linien.": [
+    "• Consistent vector icons with 1.75 px strokes.",
+    "• Iconos vectoriales con trazos de 1,75 px.",
+    "• Ícones vetoriais com traços de 1,75 px.",
+    "• Icônes vectorielles avec traits de 1,75 px."
+  ],
+  "• Neues App-Logo: Carbon, zweistufiges Blau und ein orangefarbener Fokuspunkt.": [
+    "• New logo: Carbon, two shades of blue and an orange focus dot.",
+    "• Nuevo logotipo: Carbon, dos azules y punto naranja.",
+    "• Novo logótipo: Carbon, dois azuis e ponto laranja.",
+    "• Nouveau logo : Carbon, deux bleus et point orange."
+  ],
+  "• Monospace-Schrift für Pfade, Größen, Version und technische Daten.": [
+    "• Monospaced type for paths, sizes, versions and technical data.",
+    "• Fuente monoespaciada para rutas, tamaños, versiones y datos técnicos.",
+    "• Tipo monoespaçado para caminhos, tamanhos, versões e dados técnicos.",
+    "• Police à chasse fixe pour chemins, tailles, versions et données techniques."
+  ],
+  "• Überarbeitete Einstellungen, Tooltips, Menüs, Hinweise und Dialoge.": [
+    "• Updated settings, tooltips, menus, messages and dialogs.",
+    "• Configuración, ayudas, menús, avisos y diálogos renovados.",
+    "• Definições, dicas, menus, avisos e diálogos renovados.",
+    "• Paramètres, infobulles, menus, messages et dialogues revus."
+  ],
+  "• Changelog direkt aus den Einstellungen abrufbar.": [
+    "• Changelog accessible directly from settings.",
+    "• Historial accesible desde la configuración.",
+    "• Histórico acessível nas definições.",
+    "• Historique accessible depuis les paramètres."
+  ],
+  "WEITERE ÄNDERUNGEN IN VERSION 0.8": [
+    "OTHER CHANGES IN VERSION 0.8",
+    "OTROS CAMBIOS EN LA VERSIÓN 0.8",
+    "OUTRAS ALTERAÇÕES NA VERSÃO 0.8",
+    "AUTRES MODIFICATIONS DE LA VERSION 0.8"
+  ],
+  "• Kompaktes Startfenster mit 700 × 600 und standardmäßig fünf Ringebenen.": [
+    "• Compact 700 × 600 window with five ring levels by default.",
+    "• Ventana compacta de 700 × 600 y cinco niveles por defecto.",
+    "• Janela compacta de 700 × 600 e cinco níveis por predefinição.",
+    "• Fenêtre compacte de 700 × 600 et cinq niveaux par défaut."
+  ],
+  "• Fokus auf dem Ringdiagramm; Navigation und Einstellungen im Diagrammkasten.": [
+    "• Focus on the ring chart; navigation and settings inside the chart panel.",
+    "• Foco en gráfico circular; navegación y configuración en su panel.",
+    "• Foco no gráfico circular; navegação e definições no respetivo painel.",
+    "• Priorité au diagramme circulaire ; navigation et paramètres dans son panneau."
+  ],
+  "• Vollständiger Ordnerpfad und Größe in der Diagrammmitte.": [
+    "• Full folder path and size at the center of the chart.",
+    "• Ruta completa y tamaño en el centro del gráfico.",
+    "• Caminho completo e tamanho no centro do gráfico.",
+    "• Chemin complet et taille au centre du diagramme."
+  ],
+  "• Sofortiges Mouseover-Fenster mit Pfad und Größe.": [
+    "• Immediate hover popup with path and size.",
+    "• Ventana inmediata al pasar el ratón con ruta y tamaño.",
+    "• Janela imediata ao passar o rato com caminho e tamanho.",
+    "• Infobulle immédiate avec chemin et taille."
+  ],
+  "• Neuscan des aktuellen Ordners mit Erhalt von Ansicht und Zurück-Verlauf.": [
+    "• Rescan current folder while preserving view and back history.",
+    "• Reanalizar carpeta actual conservando vista e historial.",
+    "• Reanalisar pasta atual mantendo vista e histórico.",
+    "• Réanalyse du dossier actuel en conservant vue et historique."
+  ],
+  "• Deutlich getrennte Favoriten- und Laufwerksbereiche.": [
+    "• Clearly separated favorites and drives sections.",
+    "• Secciones de favoritos y unidades claramente separadas.",
+    "• Secções de favoritos e unidades claramente separadas.",
+    "• Sections favoris et lecteurs clairement séparées."
+  ],
+  "• Konfiguration passend zur EXE: tka-DiskMap.json.": [
+    "• Configuration matches the EXE: tka-DiskMap.json.",
+    "• Configuración con el nombre del EXE: tka-DiskMap.json.",
+    "• Configuração com o nome do EXE: tka-DiskMap.json.",
+    "• Configuration portant le nom de l’EXE : tka-DiskMap.json."
+  ],
+  "• Favoriten, Startordner, Farbschema und Explorer-Integration in Einstellungen.": [
+    "• Favorites, startup folder, theme and Explorer integration in settings.",
+    "• Favoritos, carpeta inicial, tema e integración en la configuración.",
+    "• Favoritos, pasta inicial, tema e integração nas definições.",
+    "• Favoris, dossier de démarrage, thème et intégration dans les paramètres."
+  ],
+  "• Schneller Scanmodus mit exakten Dateigrößen.": [
+    "• Fast scan mode with exact file sizes.",
+    "• Análisis rápido con tamaños exactos.",
+    "• Análise rápida com tamanhos exatos.",
+    "• Analyse rapide avec tailles exactes."
+  ],
+  "• Gemeinsame portable ZIP mit App und vollständigem Quellcode.": [
+    "• Single portable ZIP with application and complete source code.",
+    "• Un ZIP portátil con aplicación y código completo.",
+    "• Um ZIP portátil com aplicação e código completo.",
+    "• Un ZIP portable avec application et code source complet."
+  ],
+  "Kurzvorstellung & Anleitung": [
+    "Introduction & manual",
+    "Introducción y manual",
+    "Introdução e manual",
+    "Présentation et manuel"
+  ],
+  "Navigationsverlauf": [
+    "Navigation history",
+    "Historial de navegación",
+    "Histórico de navegação",
+    "Historique de navigation"
+  ],
+  "Anwendung beenden": [
+    "Exit application",
+    "Salir de la aplicación",
+    "Sair da aplicação",
+    "Quitter l’application"
+  ],
+  "Weitere Informationen": [
+    "Further information",
+    "Más información",
+    "Mais informações",
+    "Informations complémentaires"
+  ],
+  "Scan beendet": [
+    "Scan finished",
+    "Análisis terminado",
+    "Análise terminada",
+    "Analyse terminée"
+  ],
+  "Dateien: {0:N0} · Ordner: {1:N0}": [
+    "Files: {0:N0} · Folders: {1:N0}",
+    "Archivos: {0:N0} · Carpetas: {1:N0}",
+    "Ficheiros: {0:N0} · Pastas: {1:N0}",
+    "Fichiers : {0:N0} · Dossiers : {1:N0}"
+  ],
+  "Dauer: {0:N1} s": [
+    "Duration: {0:N1} s",
+    "Duración: {0:N1} s",
+    "Duração: {0:N1} s",
+    "Durée : {0:N1} s"
+  ],
+  "Nicht verfolgte Verknüpfungen: {0:N0}": [
+    "Links not followed: {0:N0}",
+    "Enlaces no seguidos: {0:N0}",
+    "Ligações não seguidas: {0:N0}",
+    "Liens non suivis : {0:N0}"
+  ],
+  "Geschätzte Datenträgerbelegung bei {0:N0} Dateien": [
+    "Disk allocation estimated for {0:N0} files",
+    "Espacio en disco estimado para {0:N0} archivos",
+    "Ocupação estimada para {0:N0} ficheiros",
+    "Espace disque estimé pour {0:N0} fichiers"
+  ],
+  "Spaltenbreite anpassen": [
+    "Adjust column width",
+    "Ajustar ancho de columnas",
+    "Ajustar largura das colunas",
+    "Ajuster la largeur des colonnes"
+  ],
+  "Anleitung öffnen": [
+    "Open manual",
+    "Abrir manual",
+    "Abrir manual",
+    "Ouvrir le manuel"
+  ],
+  "Enter oder Doppelklick zum Öffnen": [
+    "Enter or double-click to open",
+    "Intro o doble clic para abrir",
+    "Enter ou duplo clique para abrir",
+    "Entrée ou double-clic pour ouvrir"
+  ],
+  "A · Orange/Blau": [
+    "A · Orange/Blue",
+    "A · Naranja/Azul",
+    "A · Laranja/Azul",
+    "A · Orange/Bleu"
+  ],
+  "Unterordner": [
+    "Subfolders",
+    "Subcarpetas",
+    "Subpastas",
+    "Sous-dossiers"
+  ],
+  "Größte zuerst": [
+    "Largest first",
+    "Más grandes primero",
+    "Maiores primeiro",
+    "Les plus volumineux en premier"
+  ],
+  "Keine Unterordner": [
+    "No subfolders",
+    "Sin subcarpetas",
+    "Sem subpastas",
+    "Aucun sous-dossier"
+  ],
+  "B · Petrol/Amber (Standard)": [
+    "B · Petrol/Amber (default)",
+    "B · Petróleo/Ámbar (predeterminado)",
+    "B · Petróleo/Âmbar (predefinido)",
+    "B · Pétrole/Ambre (par défaut)"
+  ],
+  "Ordner im Diagramm auswählen": [
+    "Select a folder in the chart",
+    "Selecciona una carpeta en el gráfico",
+    "Selecionar uma pasta no gráfico",
+    "Sélectionner un dossier dans le graphique"
+  ],
+  "Erscheinungsbild": [
+    "Appearance",
+    "Apariencia",
+    "Aparência",
+    "Apparence"
+  ],
+  "Enter oder Doppelklick für Dateiaktionen": [
+    "Enter or double-click for file actions",
+    "Intro o doble clic para acciones de archivo",
+    "Enter ou duplo clique para ações de ficheiro",
+    "Entrée ou double-clic pour les actions du fichier"
+  ],
+  "Dateien direkt im Ordner": [
+    "Files directly in this folder",
+    "Archivos directamente en esta carpeta",
+    "Ficheiros diretamente nesta pasta",
+    "Fichiers directement dans ce dossier"
+  ],
+  "Ordner ist leer": [
+    "Folder is empty",
+    "La carpeta está vacía",
+    "A pasta está vazia",
+    "Le dossier est vide"
+  ],
+  "Dateien": [
+    "Files",
+    "Archivos",
+    "Ficheiros",
+    "Fichiers"
+  ],
+  "Dateien direkt im Ordner: {0}": [
+    "Files directly in this folder: {0}",
+    "Archivos directamente en esta carpeta: {0}",
+    "Ficheiros diretamente nesta pasta: {0}",
+    "Fichiers directement dans ce dossier : {0}"
+  ],
+  "Radaransicht": [
+    "Radar view",
+    "Vista radar",
+    "Vista radar",
+    "Vue radar"
+  ],
+  "Rechteckansicht": [
+    "Treemap view",
+    "Vista de rectángulos",
+    "Vista de retângulos",
+    "Vue rectangulaire"
+  ],
+  "Aufräumsammlung": [
+    "Cleanup collection",
+    "Colección de limpieza",
+    "Coleção de limpeza",
+    "Sélection de nettoyage"
+  ],
+  "Scan speichern": [
+    "Save scan",
+    "Guardar análisis",
+    "Guardar análise",
+    "Enregistrer l’analyse"
+  ],
+  "Scan öffnen": [
+    "Open scan",
+    "Abrir análisis",
+    "Abrir análise",
+    "Ouvrir une analyse"
+  ],
+  "Scans vergleichen": [
+    "Compare scans",
+    "Comparar análisis",
+    "Comparar análises",
+    "Comparer les analyses"
+  ],
+  "Name oder Pfad": [
+    "Name or path",
+    "Nombre o ruta",
+    "Nome ou caminho",
+    "Nom ou chemin"
+  ],
+  "Minimum (MiB)": [
+    "Minimum (MiB)",
+    "Mínimo (MiB)",
+    "Mínimo (MiB)",
+    "Minimum (Mio)"
+  ],
+  "Dateiendung": [
+    "Extension",
+    "Extensión",
+    "Extensão",
+    "Extension"
+  ],
+  "Suche zurücksetzen": [
+    "Reset search",
+    "Restablecer búsqueda",
+    "Repor pesquisa",
+    "Réinitialiser la recherche"
+  ],
+  "Suche & Filter": [
+    "Search & filters",
+    "Búsqueda y filtros",
+    "Pesquisa e filtros",
+    "Recherche et filtres"
+  ],
+  "Suchergebnisse: {0:N0}": [
+    "Search results: {0:N0}",
+    "Resultados: {0:N0}",
+    "Resultados: {0:N0}",
+    "Résultats : {0:N0}"
+  ],
+  "Treffer werden hervorgehoben; Gesamtgrößen bleiben unverändert.": [
+    "Matches are highlighted; total sizes stay unchanged.",
+    "Se resaltan las coincidencias; los tamaños totales no cambian.",
+    "As correspondências são realçadas; os tamanhos totais não mudam.",
+    "Les résultats sont mis en évidence ; les tailles totales restent inchangées."
+  ],
+  "Ausgewählt": [
+    "Selected",
+    "Seleccionado",
+    "Selecionado",
+    "Sélectionné"
+  ],
+  "Übergeordnete Ordner": [
+    "Ancestor folders",
+    "Carpetas superiores",
+    "Pastas superiores",
+    "Dossiers parents"
+  ],
+  "Gespeicherter Scan · {0} · schreibgeschützt bis zum Neuscan": [
+    "Saved scan · {0} · read-only until rescanned",
+    "Análisis guardado · {0} · solo lectura hasta actualizar",
+    "Análise guardada · {0} · só leitura até atualizar",
+    "Analyse enregistrée · {0} · lecture seule avant actualisation"
+  ],
+  "Scan gespeichert": [
+    "Scan saved",
+    "Análisis guardado",
+    "Análise guardada",
+    "Analyse enregistrée"
+  ],
+  "Gespeicherter Scan geladen": [
+    "Saved scan loaded",
+    "Análisis guardado cargado",
+    "Análise guardada carregada",
+    "Analyse enregistrée chargée"
+  ],
+  "Vergleichsscan öffnen": [
+    "Open comparison scan",
+    "Abrir análisis de comparación",
+    "Abrir análise de comparação",
+    "Ouvrir l’analyse de comparaison"
+  ],
+  "Vergleich benötigt denselben Startordner.": [
+    "Comparison requires the same scan root.",
+    "La comparación requiere la misma carpeta raíz.",
+    "A comparação requer a mesma pasta raiz.",
+    "La comparaison nécessite le même dossier racine."
+  ],
+  "Für den Vergleich der Datenträgerbelegung dieselbe Genauigkeit verwenden.": [
+    "Use the same allocation accuracy for disk-space comparisons.",
+    "Use la misma precisión para comparar el espacio en disco.",
+    "Use a mesma precisão para comparar o espaço em disco.",
+    "Utilisez la même précision pour comparer l’espace sur disque."
+  ],
+  "Gespeicherter Scan konnte nicht geladen werden.": [
+    "Could not load saved scan.",
+    "No se pudo cargar el análisis guardado.",
+    "Não foi possível carregar a análise guardada.",
+    "Impossible de charger l’analyse enregistrée."
+  ],
+  "Scan beendet · Schnellstart konnte nicht gespeichert werden.": [
+    "Scan finished · could not save startup cache.",
+    "Análisis terminado · no se pudo guardar la caché.",
+    "Análise concluída · não foi possível guardar a cache.",
+    "Analyse terminée · impossible d’enregistrer le cache."
+  ],
+  "Speicherbilanz (gesamtes Laufwerk)": [
+    "Storage balance (entire drive)",
+    "Balance de espacio (unidad completa)",
+    "Balanço de espaço (unidade inteira)",
+    "Bilan du stockage (lecteur entier)"
+  ],
+  "Belegt: {0} · Erfasst auf Datenträger: {1}": [
+    "Used: {0} · Scanned on disk: {1}",
+    "Usado: {0} · Analizado en disco: {1}",
+    "Usado: {0} · Analisado no disco: {1}",
+    "Utilisé : {0} · Analysé sur disque : {1}"
+  ],
+  "Nicht zugeordnet: {0}": [
+    "Unaccounted: {0}",
+    "Sin asignar: {0}",
+    "Não atribuído: {0}",
+    "Non attribué : {0}"
+  ],
+  "Erfasste Summe über Laufwerksbelegung: {0}": [
+    "Scanned total exceeds drive usage by: {0}",
+    "El total supera el uso de la unidad en: {0}",
+    "O total excede o uso da unidade em: {0}",
+    "Le total dépasse l’occupation du lecteur de : {0}"
+  ],
+  "Differenzen können durch Zugriffsrechte, Dateisystem-Metadaten, Hardlinks, Schattenkopien und Schätzungen entstehen. Dies ist keine Angabe löschbaren Speichers.": [
+    "Differences may come from permissions, filesystem metadata, hard links, shadow copies and estimates. This does not indicate deletable space.",
+    "Las diferencias pueden deberse a permisos, metadatos, enlaces duros, instantáneas y estimaciones. No indican espacio eliminable.",
+    "As diferenças podem dever-se a permissões, metadados, ligações físicas, cópias sombra e estimativas. Não indicam espaço eliminável.",
+    "Les écarts peuvent provenir des droits, métadonnées, liens physiques, clichés et estimations. Ils ne désignent pas un espace supprimable."
+  ],
+  "Aufräumsammlung: {0:N0} Einträge": [
+    "Cleanup collection: {0:N0} items",
+    "Colección: {0:N0} elementos",
+    "Coleção: {0:N0} itens",
+    "Sélection : {0:N0} éléments"
+  ],
+  "Zur Aufräumsammlung hinzugefügt": [
+    "Added to cleanup collection",
+    "Añadido a la colección",
+    "Adicionado à coleção",
+    "Ajouté à la sélection"
+  ],
+  "Dateidetails & Vorschau": [
+    "File details & preview",
+    "Detalles y vista previa",
+    "Detalhes e pré-visualização",
+    "Détails et aperçu"
+  ],
+  "Zur Aufräumsammlung hinzufügen": [
+    "Add to cleanup collection",
+    "Añadir a la colección",
+    "Adicionar à coleção",
+    "Ajouter à la sélection"
+  ],
+  "Unterordner zuklappen": [
+    "Collapse subfolders",
+    "Contraer subcarpetas",
+    "Recolher subpastas",
+    "Replier les sous-dossiers"
+  ],
+  "Unterordner aufklappen": [
+    "Expand subfolders",
+    "Expandir subcarpetas",
+    "Expandir subpastas",
+    "Déplier les sous-dossiers"
+  ],
+  "Scanvergleich": [
+    "Scan comparison",
+    "Comparación de análisis",
+    "Comparação de análises",
+    "Comparaison d’analyses"
+  ],
+  "Ordner einschließlich Unterordnern; Zeilen sind nicht addierbar. Neue und entfernte Ordner sind enthalten.": [
+    "Folders include descendants; rows must not be summed. New and removed folders are included.",
+    "Las carpetas incluyen descendientes; no sume las filas. Se incluyen carpetas nuevas y eliminadas.",
+    "As pastas incluem descendentes; não some as linhas. Inclui pastas novas e removidas.",
+    "Les dossiers incluent leurs descendants ; les lignes ne s’additionnent pas. Dossiers nouveaux et supprimés inclus."
+  ],
+  "Mindestens ein Scan ist unvollständig; Unterschiede können durch fehlende Zugriffe entstehen.": [
+    "At least one scan is incomplete; access failures may cause differences.",
+    "Al menos un análisis está incompleto; los errores de acceso pueden causar diferencias.",
+    "Pelo menos uma análise está incompleta; falhas de acesso podem causar diferenças.",
+    "Au moins une analyse est incomplète ; des accès manquants peuvent expliquer les écarts."
+  ],
+  "Keine Größenänderungen gefunden.": [
+    "No size changes found.",
+    "No se encontraron cambios de tamaño.",
+    "Não foram encontradas alterações de tamanho.",
+    "Aucun changement de taille trouvé."
+  ],
+  "Vorher": [
+    "Before",
+    "Antes",
+    "Antes",
+    "Avant"
+  ],
+  "Nachher": [
+    "After",
+    "Después",
+    "Depois",
+    "Après"
+  ],
+  "Änderung": [
+    "Change",
+    "Cambio",
+    "Alteração",
+    "Variation"
+  ],
+  "Änderung (%)": [
+    "Change (%)",
+    "Cambio (%)",
+    "Alteração (%)",
+    "Variation (%)"
+  ],
+  "Neu": [
+    "New",
+    "Nuevo",
+    "Novo",
+    "Nouveau"
+  ],
+  "Geändert": [
+    "Modified",
+    "Modificado",
+    "Modificado",
+    "Modifié"
+  ],
+  "Dateityp": [
+    "File type",
+    "Tipo de archivo",
+    "Tipo de ficheiro",
+    "Type de fichier"
+  ],
+  "Vorschau nicht verfügbar.": [
+    "Preview unavailable.",
+    "Vista previa no disponible.",
+    "Pré-visualização indisponível.",
+    "Aperçu indisponible."
+  ],
+  "Vorschau gekürzt.": [
+    "Preview truncated.",
+    "Vista previa truncada.",
+    "Pré-visualização truncada.",
+    "Aperçu tronqué."
+  ],
+  "Für diesen Dateityp oder diese Bildgröße ist keine eingebettete Vorschau verfügbar.": [
+    "No embedded preview is available for this file type or image size.",
+    "No hay vista previa integrada para este tipo o tamaño de imagen.",
+    "Não existe pré-visualização integrada para este tipo ou tamanho de imagem.",
+    "Aucun aperçu intégré pour ce type de fichier ou cette taille d’image."
+  ],
+  "Nur vorgemerkt: Dateien bleiben unverändert, bis du die Sammlung ausdrücklich in den Papierkorb verschiebst. Die Summe ist kein garantierter freigebbarer Speicher.": [
+    "Queued only: files stay unchanged until you explicitly send the collection to the Recycle Bin. The total is not guaranteed reclaimable space.",
+    "Solo marcado: los archivos no cambian hasta enviarlos a la papelera. El total no garantiza espacio recuperable.",
+    "Apenas marcado: os ficheiros não mudam até os enviar para a reciclagem. O total não garante espaço recuperável.",
+    "Simple sélection : les fichiers restent intacts avant l’envoi explicite à la Corbeille. Le total ne garantit pas l’espace récupérable."
+  ],
+  "Aus Sammlung entfernen": [
+    "Remove from collection",
+    "Quitar de la colección",
+    "Remover da coleção",
+    "Retirer de la sélection"
+  ],
+  "Sammlung in den Papierkorb verschieben …": [
+    "Send collection to Recycle Bin …",
+    "Enviar colección a la papelera…",
+    "Enviar coleção para a reciclagem…",
+    "Envoyer la sélection à la Corbeille…"
+  ],
+  "{0:N0} vorgemerkte Einträge in den Papierkorb verschieben?": [
+    "Send {0:N0} queued items to the Recycle Bin?",
+    "¿Enviar {0:N0} elementos a la papelera?",
+    "Enviar {0:N0} itens para a reciclagem?",
+    "Envoyer {0:N0} éléments sélectionnés à la Corbeille ?"
+  ],
+  "Einträge auswählen, um sie aus der Sammlung zu entfernen oder anzusehen.": [
+    "Select items to remove them from the collection or inspect them.",
+    "Seleccione elementos para quitarlos o examinarlos.",
+    "Selecione itens para os remover ou examinar.",
+    "Sélectionnez des éléments pour les retirer ou les examiner."
+  ],
+  "{0:N0} Einträge · {1}": [
+    "{0:N0} items · {1}",
+    "{0:N0} elementos · {1}",
+    "{0:N0} itens · {1}",
+    "{0:N0} éléments · {1}"
+  ],
+  "Dieser System- oder Anwendungsordner kann nicht zur Löschung verwendet werden.": [
+    "This system or application folder cannot be deleted here.",
+    "Esta carpeta del sistema o de la aplicación no se puede eliminar aquí.",
+    "Esta pasta do sistema ou da aplicação não pode ser eliminada aqui.",
+    "Ce dossier système ou applicatif ne peut pas être supprimé ici."
+  ],
+  "Eintrag fehlt oder wurde seit dem Scan geändert.": [
+    "Item is missing or has changed since the scan.",
+    "El elemento falta o ha cambiado desde el análisis.",
+    "O item está em falta ou mudou desde a análise.",
+    "L’élément est absent ou a changé depuis l’analyse."
+  ],
+  "Verknüpfte Pfade werden nicht gelöscht.": [
+    "Linked paths are not deleted.",
+    "No se eliminan rutas enlazadas.",
+    "Os caminhos ligados não são eliminados.",
+    "Les chemins liés ne sont pas supprimés."
+  ],
+  "Datei wurde seit dem Scan geändert. Bitte neu scannen.": [
+    "File changed since the scan. Please rescan.",
+    "El archivo cambió desde el análisis. Vuelva a analizar.",
+    "O ficheiro mudou desde a análise. Volte a analisar.",
+    "Le fichier a changé depuis l’analyse. Actualisez l’analyse."
+  ],
+  "Letzten Scan für Schnellstart speichern und beim Start aktualisieren": [
+    "Save last scan for quick startup and refresh on launch",
+    "Guardar el último análisis y actualizar al iniciar",
+    "Guardar a última análise e atualizar ao iniciar",
+    "Enregistrer la dernière analyse et l’actualiser au démarrage"
+  ],
+  "Optionaler Scan-Cache unter Data neben der EXE. Enthält Dateinamen und Größen. Ältere Ergebnisse bleiben bis zur Aktualisierung schreibgeschützt.": [
+    "Optional scan cache in Data beside the EXE. Contains names and sizes. Older results stay read-only until refreshed.",
+    "Caché opcional en Data junto al EXE. Contiene nombres y tamaños. Solo lectura hasta actualizar.",
+    "Cache opcional em Data junto ao EXE. Contém nomes e tamanhos. Só leitura até atualizar.",
+    "Cache facultatif dans Data à côté de l’EXE. Contient noms et tailles. Lecture seule avant actualisation."
+  ],
+  "Einstellungen bleiben in {0} neben dem Programm.": [
+    "Settings stay in {0} beside the application.",
+    "Los ajustes quedan en {0} junto a la aplicación.",
+    "As definições ficam em {0} junto à aplicação.",
+    "Les réglages restent dans {0} à côté de l’application."
+  ],
+  "Schriftgröße für die gesamte App": [
+    "Text size for the whole app",
+    "Tamaño de texto de toda la aplicación",
+    "Tamanho do texto de toda a aplicação",
+    "Taille du texte de toute l’application"
+  ],
+  "Ultrakompakt · sehr klein (80 %)": [
+    "Ultra compact · very small (80%)",
+    "Ultracompacto · muy pequeño (80 %)",
+    "Ultracompacto · muito pequeno (80%)",
+    "Ultra compact · très petit (80 %)"
+  ],
+  "Kompakt · klein (90 %)": [
+    "Compact · small (90%)",
+    "Compacto · pequeño (90 %)",
+    "Compacto · pequeno (90%)",
+    "Compact · petit (90 %)"
+  ],
+  "Medium · Standard (100 %)": [
+    "Medium · default (100%)",
+    "Mediano · predeterminado (100 %)",
+    "Médio · predefinido (100%)",
+    "Moyen · par défaut (100 %)"
+  ],
+  "Groß (120 %)": [
+    "Large (120%)",
+    "Grande (120 %)",
+    "Grande (120%)",
+    "Grand (120 %)"
+  ],
+  "Gilt nach dem Speichern für alle App-Texte, Diagramme, Tooltips und das Handbuch. Die Windows-Textvergrößerung wird zusätzlich berücksichtigt.": [
+    "After saving, applies to all app text, charts, tooltips and the manual. Windows text scaling is applied in addition.",
+    "Al guardar, se aplica a todos los textos, gráficos, ayudas y manual. Se añade el escalado de texto de Windows.",
+    "Após guardar, aplica-se a todo o texto, gráficos, dicas e manual. Soma-se a escala de texto do Windows.",
+    "Après enregistrement, s’applique aux textes, graphiques, infobulles et manuel. L’agrandissement Windows s’ajoute."
+  ],
+  "Kompaktheit der gesamten App": [
+    "App density",
+    "Densidad de la aplicación",
+    "Densidade da aplicação",
+    "Densité de l’application"
+  ],
+  "Passt Schrift, Innenabstände, Zwischenräume und Bedienelemente in der gesamten App an. Windows-Textvergrößerung wirkt zusätzlich auf die Schrift.": [
+    "Adjusts text, padding, spacing and controls throughout the app. Windows text enlargement additionally affects text.",
+    "Ajusta texto, relleno, espacios y controles de toda la aplicación. Windows amplía el texto adicionalmente.",
+    "Ajusta texto, margens internas, espaços e controlos em toda a aplicação. O Windows amplia o texto adicionalmente.",
+    "Adapte texte, marges internes, espacements et commandes dans toute l’application. Windows agrandit le texte en complément."
+  ],
+  "Mehr Informationen": [
+    "More Information",
+    "Más información",
+    "Mais informações",
+    "Plus d’informations"
+  ],
+  "Name, Pfad, Dateiendung": [
+    "Name, path, extension",
+    "Nombre, ruta, extensión",
+    "Nome, caminho, extensão",
+    "Nom, chemin, extension"
+  ],
+  "Mindestgröße (Megabyte)": [
+    "Minimum size (Megabyte)",
+    "Tamaño mínimo (Megabyte)",
+    "Tamanho mínimo (Megabyte)",
+    "Taille minimale (Megabyte)"
+  ],
+  "Dateiliste exportieren": [
+    "Export file list",
+    "Exportar lista de archivos",
+    "Exportar lista de ficheiros",
+    "Exporter la liste de fichiers"
+  ],
+  "Das Exportziel darf keine Datei aus diesem Scan ersetzen.": [
+    "The export must not replace a file from this scan.",
+    "La exportación no debe reemplazar archivos del análisis.",
+    "A exportação não pode substituir ficheiros desta análise.",
+    "L’export ne doit pas remplacer un fichier de cette analyse."
+  ],
+  "Textdatei (UTF-8)": [
+    "Text file (UTF-8)",
+    "Archivo de texto (UTF-8)",
+    "Ficheiro de texto (UTF-8)",
+    "Fichier texte (UTF-8)"
+  ],
+  "Format": [
+    "Format",
+    "Formato",
+    "Formato",
+    "Format"
+  ],
+  "Nur direkte Einträge": [
+    "Direct entries only",
+    "Solo entradas directas",
+    "Apenas entradas diretas",
+    "Entrées directes uniquement"
+  ],
+  "Alle Unterordner": [
+    "All subfolders",
+    "Todas las subcarpetas",
+    "Todas as subpastas",
+    "Tous les sous-dossiers"
+  ],
+  "Begrenzte Tiefe": [
+    "Limited depth",
+    "Profundidad limitada",
+    "Profundidade limitada",
+    "Profondeur limitée"
+  ],
+  "Umfang": [
+    "Scope",
+    "Alcance",
+    "Âmbito",
+    "Étendue"
+  ],
+  "Maximale Tiefe": [
+    "Maximum depth",
+    "Profundidad máxima",
+    "Profundidade máxima",
+    "Profondeur maximale"
+  ],
+  "Basis: Pfad und Größe": [
+    "Basic: path and size",
+    "Básico: ruta y tamaño",
+    "Básico: caminho e tamanho",
+    "Base : chemin et taille"
+  ],
+  "Standard: zusätzlich Endung und Änderungsdatum": [
+    "Standard: also extension and modified date",
+    "Estándar: extensión y fecha de modificación",
+    "Padrão: extensão e data de modificação",
+    "Standard : extension et date de modification"
+  ],
+  "Erweitert: zusätzliche Dateimetadaten": [
+    "Extended: additional file metadata",
+    "Ampliado: metadatos adicionales",
+    "Avançado: metadados adicionais",
+    "Avancé : métadonnées supplémentaires"
+  ],
+  "Informationsumfang": [
+    "Information level",
+    "Nivel de información",
+    "Nível de informação",
+    "Niveau d’information"
+  ],
+  "Vollständige Pfade": [
+    "Full paths",
+    "Rutas completas",
+    "Caminhos completos",
+    "Chemins complets"
+  ],
+  "Erstellt": [
+    "Created",
+    "Creado",
+    "Criado",
+    "Création"
+  ],
+  "Letzter Zugriff": [
+    "Last access",
+    "Último acceso",
+    "Último acesso",
+    "Dernier accès"
+  ],
+  "Dateiattribute": [
+    "File attributes",
+    "Atributos de archivo",
+    "Atributos de ficheiro",
+    "Attributs de fichier"
+  ],
+  "Ordner einschließen": [
+    "Include folders",
+    "Incluir carpetas",
+    "Incluir pastas",
+    "Inclure les dossiers"
+  ],
+  "SHA-256-Prüfsummen": [
+    "SHA-256 checksums",
+    "Sumas SHA-256",
+    "Somas SHA-256",
+    "Empreintes SHA-256"
+  ],
+  "Exportieren …": [
+    "Export…",
+    "Exportar…",
+    "Exportar…",
+    "Exporter…"
+  ],
+  "Größen und Änderungsdatum stammen aus dem Scan. Erweiterte Metadaten werden aktuell gelesen. SHA-256 liest den gesamten Dateiinhalt und kann Cloud-Dateien herunterladen. Links werden nicht verfolgt. Gleiche SHA-256-Werte kennzeichnen identische Inhalte; es wird nichts gelöscht.": [
+    "Sizes and modified dates come from the scan. Extended metadata is read live. SHA-256 reads full file contents and may download cloud files. Links are not followed. Equal SHA-256 values identify identical contents; nothing is deleted.",
+    "Tamaños y fechas proceden del análisis; metadatos adicionales se leen ahora. SHA-256 lee todo el contenido y puede descargar archivos de nube. No sigue enlaces ni elimina archivos. Valores iguales identifican contenido idéntico.",
+    "Tamanhos e datas vêm da análise; metadados adicionais são lidos agora. SHA-256 lê todo o conteúdo e pode transferir ficheiros da nuvem. Não segue ligações nem elimina ficheiros. Valores iguais identificam conteúdo idêntico.",
+    "Tailles et dates proviennent de l’analyse ; les métadonnées supplémentaires sont lues en direct. SHA-256 lit tout le contenu et peut télécharger des fichiers cloud. Aucun lien suivi ni fichier supprimé. Des valeurs égales identifient un contenu identique."
+  ],
+  "Unvollständiger Scan: Nur erfasste Einträge werden exportiert.": [
+    "Incomplete scan: only scanned entries will be exported.",
+    "Análisis incompleto: solo se exportan entradas registradas.",
+    "Análise incompleta: só são exportadas entradas registadas.",
+    "Analyse incomplète : seules les entrées recensées sont exportées."
+  ],
+  "Bitte eine Tiefe zwischen 1 und 1000 eingeben.": [
+    "Enter a depth between 1 and 1000.",
+    "Introduzca una profundidad entre 1 y 1000.",
+    "Introduza uma profundidade entre 1 e 1000.",
+    "Indiquez une profondeur entre 1 et 1000."
+  ],
+  "Dateiliste speichern": [
+    "Save file list",
+    "Guardar lista de archivos",
+    "Guardar lista de ficheiros",
+    "Enregistrer la liste de fichiers"
+  ],
+  "Export: {0:N0} Einträge · {1:N0} Prüfsummen\n{2}": [
+    "Export: {0:N0} entries · {1:N0} checksums\n{2}",
+    "Exportación: {0:N0} entradas · {1:N0} sumas\n{2}",
+    "Exportação: {0:N0} entradas · {1:N0} somas\n{2}",
+    "Export : {0:N0} entrées · {1:N0} empreintes\n{2}"
+  ],
+  "Exportiert: {0:N0} Einträge · {1:N0} Prüfsummen · {2:N0} Hinweise\n{3}": [
+    "Exported: {0:N0} entries · {1:N0} checksums · {2:N0} issues\n{3}",
+    "Exportadas: {0:N0} entradas · {1:N0} sumas · {2:N0} incidencias\n{3}",
+    "Exportadas: {0:N0} entradas · {1:N0} somas · {2:N0} avisos\n{3}",
+    "Exporté : {0:N0} entrées · {1:N0} empreintes · {2:N0} remarques\n{3}"
+  ],
+  "Export abgebrochen. Die Zieldatei wurde nicht verändert.": [
+    "Export cancelled. The destination file was not changed.",
+    "Exportación cancelada. El destino no se ha modificado.",
+    "Exportação cancelada. O destino não foi alterado.",
+    "Export annulé. Le fichier de destination n’a pas été modifié."
+  ],
+  "Export fehlgeschlagen.": [
+    "Export failed.",
+    "Error de exportación.",
+    "Falha na exportação.",
+    "Échec de l’export."
+  ],
+  "Basis: Pfad und Größe · sehr schnell": [
+    "Basic: path and size · fastest",
+    "Básico: ruta y tamaño · muy rápido",
+    "Básico: caminho e tamanho · muito rápido",
+    "Base : chemin et taille · très rapide"
+  ],
+  "Standard: Endung und Änderungsdatum · schnell": [
+    "Standard: extension and modified date · fast",
+    "Estándar: extensión y fecha · rápido",
+    "Padrão: extensão e data · rápido",
+    "Standard : extension et date · rapide"
+  ],
+  "Erweitert: Dateimetadaten · zusätzlicher Dateizugriff": [
+    "Extended: metadata · additional file access",
+    "Ampliado: metadatos · acceso adicional",
+    "Avançado: metadados · acesso adicional",
+    "Avancé : métadonnées · accès supplémentaire"
+  ],
+  "Benutzerdefiniert": [
+    "Custom",
+    "Personalizado",
+    "Personalizado",
+    "Personnalisé"
+  ],
+  "Audio-/Video-Metadaten": [
+    "Audio/video metadata",
+    "Metadatos de audio/vídeo",
+    "Metadados de áudio/vídeo",
+    "Métadonnées audio/vidéo"
+  ],
+  "Erst Begrenzte Tiefe unter Umfang auswählen.": [
+    "Select Limited depth under Scope first.",
+    "Seleccione primero Profundidad limitada.",
+    "Selecione primeiro Profundidade limitada.",
+    "Sélectionnez d’abord Profondeur limitée."
+  ],
+  "Aufwand: hoch. SHA-256 liest den gesamten Dateiinhalt; große Bestände können deutlich länger dauern.": [
+    "Effort: high. SHA-256 reads full file contents; large collections can take substantially longer.",
+    "Trabajo: alto. SHA-256 lee todo el contenido; las colecciones grandes tardan mucho más.",
+    "Esforço: elevado. SHA-256 lê todo o conteúdo; coleções grandes podem demorar muito mais.",
+    "Charge : élevée. SHA-256 lit tout le contenu ; les grandes collections prennent plus de temps."
+  ],
+  "Aufwand: erhöht. Windows liest Medienmetadaten je Audio-/Videodatei; Dauer und Verfügbarkeit hängen vom Format ab.": [
+    "Effort: increased. Windows reads metadata for each media file; time and availability depend on the format.",
+    "Trabajo: mayor. Windows lee metadatos de cada archivo multimedia; tiempo y disponibilidad dependen del formato.",
+    "Esforço: acrescido. O Windows lê metadados de cada ficheiro multimédia; tempo e disponibilidade dependem do formato.",
+    "Charge : accrue. Windows lit les métadonnées de chaque média ; durée et disponibilité dépendent du format."
+  ],
+  "Aufwand: zusätzlich ein Metadatenzugriff pro Eintrag; auf Netzlaufwerken gegebenenfalls langsamer.": [
+    "Effort: an additional metadata lookup per entry; network drives may be slower.",
+    "Trabajo: una lectura adicional por entrada; las unidades de red pueden ser más lentas.",
+    "Esforço: uma leitura adicional por entrada; unidades de rede podem ser mais lentas.",
+    "Charge : lecture supplémentaire par entrée ; les lecteurs réseau peuvent être plus lents."
+  ],
+  "Aufwand: gering. Verwendet vorhandene Scandaten; hauptsächlich Schreibzeit für die Liste.": [
+    "Effort: low. Uses existing scan data; mainly the time needed to write the list.",
+    "Trabajo: bajo. Usa datos del análisis; principalmente el tiempo de escribir la lista.",
+    "Esforço: reduzido. Usa dados da análise; sobretudo o tempo de escrever a lista.",
+    "Charge : faible. Données de l’analyse existante ; surtout le temps d’écrire la liste."
+  ],
+  "Die tatsächliche Dauer hängt von Anzahl, Dateigrößen und Datenträger ab.": [
+    "Actual duration depends on file count, sizes and storage.",
+    "La duración depende del número, tamaño y almacenamiento.",
+    "A duração depende da quantidade, tamanhos e armazenamento.",
+    "La durée dépend du nombre, de la taille des fichiers et du stockage."
+  ],
+  "Verfügbare Windows-Medienmetadaten: Laufzeit, Videoauflösung und Bildrate, Bitraten, Abtastrate, Kanäle und Titelangaben. Formatabhängig; kann Cloud-Dateien herunterladen.": [
+    "Available Windows media metadata: duration, video dimensions and frame rate, bitrates, sample rate, channels and title tags. Format-dependent; may download cloud files.",
+    "Metadatos disponibles en Windows: duración, resolución y fotogramas, tasas, canales y etiquetas. Según formato; puede descargar archivos de nube.",
+    "Metadados disponíveis no Windows: duração, resolução e fotogramas, taxas, canais e etiquetas. Depende do formato; pode transferir ficheiros da nuvem.",
+    "Métadonnées Windows disponibles : durée, résolution et cadence, débits, fréquence, canaux et étiquettes. Selon format ; peut télécharger des fichiers cloud."
+  ],
+  "Integration": [
+    "Integration",
+    "Integración",
+    "Integração",
+    "Intégration"
+  ],
+  "Über": [
+    "About",
+    "Acerca de",
+    "Sobre",
+    "À propos"
+  ],
+  "Exportierte Angaben": [
+    "Export fields",
+    "Campos de exportación",
+    "Campos de exportação",
+    "Champs exportés"
+  ],
+  "SHA-256 liest den gesamten Dateiinhalt und kann Cloud-Dateien herunterladen.": [
+    "SHA-256 reads the entire file contents and may download cloud files.",
+    "SHA-256 lee todo el contenido y puede descargar archivos de nube.",
+    "SHA-256 lê todo o conteúdo e pode transferir ficheiros da nuvem.",
+    "SHA-256 lit tout le contenu et peut télécharger des fichiers cloud."
+  ],
+  "Allgemein": [
+    "General",
+    "General",
+    "Geral",
+    "Général"
+  ],
+  "Anwenden": [
+    "Apply",
+    "Aplicar",
+    "Aplicar",
+    "Appliquer"
+  ],
+  "A · Orange / Blau": [
+    "A · Orange / Blue",
+    "A · Naranja / Azul",
+    "A · Laranja / Azul",
+    "A · Orange / Bleu"
+  ],
+  "B · Petrol / Amber (Standard)": [
+    "B · Petrol / Amber (default)",
+    "B · Petróleo / Ámbar (predeterminado)",
+    "B · Petróleo / Âmbar (predefinição)",
+    "B · Pétrole / Ambre (par défaut)"
+  ],
+  "Windows-Einstellung (Standard)": [
+    "Windows setting (default)",
+    "Ajuste de Windows (predeterminado)",
+    "Definição do Windows (predefinição)",
+    "Réglage Windows (par défaut)"
+  ],
+  "Version und Builddatum – Changelog anzeigen": [
+    "Version and build date – view changelog",
+    "Versión y fecha de compilación – ver cambios",
+    "Versão e data de compilação – ver alterações",
+    "Version et date de compilation – afficher les modifications"
+  ],
+  "Farbschema und Erscheinung werden sofort als Vorschau angezeigt. Anwenden speichert alle Einstellungen.": [
+    "Color scheme and appearance are previewed immediately. Apply saves all settings.",
+    "La vista previa de colores y aspecto es inmediata. Aplicar guarda todos los ajustes.",
+    "O esquema e a aparência são pré-visualizados de imediato. Aplicar guarda todas as definições.",
+    "Le thème et l’apparence sont prévisualisés immédiatement. Appliquer enregistre tous les réglages."
+  ],
+  "A · Orange / Blau (Standard)": ["A · Orange / Blue (default)", "A · Naranja / Azul (predeterminado)", "A · Laranja / Azul (padrão)", "A · Orange / Bleu (par défaut)"],
+  "B · Petrol / Amber": ["B · Petrol / Amber", "B · Azul petróleo / Ámbar", "B · Azul-petróleo / Âmbar", "B · Bleu pétrole / Ambre"],
+  "Abstände": ["Spacing", "Espaciado", "Espaçamento", "Espacement"],
+  "Normal (Standard)": ["Normal (default)", "Normal (predeterminado)", "Normal (padrão)", "Normal (par défaut)"],
+  "Favoriten": ["Favorites", "Favoritos", "Favoritos", "Favoris"],
+  "Laufwerke": ["Drives", "Unidades", "Unidades", "Lecteurs"],
+  "Kompakt": ["Compact", "Compacto", "Compacto", "Compact"],
+  "(Standard)": ["(default)", "(predeterminado)", "(padrão)", "(par défaut)"],
+
+  "Auf Updates checken": [
+    "Check for updates",
+    "Buscar actualizaciones",
+    "Procurar atualizações",
+    "Rechercher des mises à jour"
+  ],
+  "Update verfügbar": [
+    "Update available",
+    "Actualización disponible",
+    "Atualização disponível",
+    "Mise à jour disponible"
+  ],
+  "Update verfügbar · v{0}": [
+    "Update available · v{0}",
+    "Actualización disponible · v{0}",
+    "Atualização disponível · v{0}",
+    "Mise à jour disponible · v{0}"
+  ],
+  "Updates": [
+    "Updates",
+    "Actualizaciones",
+    "Atualizações",
+    "Mises à jour"
+  ],
+  "Für diesen Build ist noch kein GitHub-Repository hinterlegt.": [
+    "This build has no GitHub repository configured.",
+    "Esta compilación no tiene un repositorio de GitHub configurado.",
+    "Esta compilação não tem um repositório GitHub configurado.",
+    "Cette version ne dispose pas de dépôt GitHub configuré."
+  ],
+  "Auf GitHub ist keine neuere stabile Version verfügbar.": [
+    "No newer stable version is available on GitHub.",
+    "No hay una versión estable más reciente en GitHub.",
+    "Não há uma versão estável mais recente no GitHub.",
+    "Aucune version stable plus récente sur GitHub."
+  ],
+  "Die Update-Prüfung ist fehlgeschlagen. Prüfe die Internetverbindung und versuche es erneut.": [
+    "Could not check for updates. Check your internet connection and try again.",
+    "No se pudo buscar actualizaciones. Compruebe la conexión y vuelva a intentarlo.",
+    "Não foi possível procurar atualizações. Verifique a ligação e tente novamente.",
+    "Échec de la recherche de mises à jour. Vérifiez la connexion et réessayez."
+  ],
+  "ZIP herunterladen …": [
+    "Download ZIP…",
+    "Descargar ZIP…",
+    "Descarregar ZIP…",
+    "Télécharger le ZIP…"
+  ],
+  "Die Datei existiert bereits. Wähle einen anderen Namen.": [
+    "This file already exists. Choose a different name.",
+    "El archivo ya existe. Elija otro nombre.",
+    "O ficheiro já existe. Escolha outro nome.",
+    "Le fichier existe déjà. Choisissez un autre nom."
+  ],
+  "Download läuft …": [
+    "Downloading…",
+    "Descargando…",
+    "A descarregar…",
+    "Téléchargement en cours…"
+  ],
+  "ZIP gespeichert und SHA-256 geprüft.": [
+    "ZIP saved and SHA-256 verified.",
+    "ZIP guardado y SHA-256 verificado.",
+    "ZIP guardado e SHA-256 verificado.",
+    "ZIP enregistré et SHA-256 vérifié."
+  ],
+  "Das ZIP stimmt nicht mit der Prüfsumme oder Größe überein.": [
+    "The ZIP did not match its checksum or size.",
+    "El ZIP no coincide con su suma de verificación o tamaño.",
+    "O ZIP não corresponde à soma de verificação ou ao tamanho.",
+    "Le ZIP ne correspond pas à la somme de contrôle ou à la taille."
+  ],
+  "Download fehlgeschlagen. Prüfe Verbindung und Speicherort.": [
+    "Download failed. Check the connection and save location.",
+    "Error de descarga. Compruebe la conexión y el destino.",
+    "Falha na transferência. Verifique a ligação e o destino.",
+    "Téléchargement impossible. Vérifiez la connexion et le dossier de destination."
+  ]
+}

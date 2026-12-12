@@ -1,0 +1,22 @@
+{
+  "de": [
+    "Die Fußzeile prüft auf neue stabile GitHub-Releases und zeigt verfügbare Updates neben der Versionsnummer an.",
+    "Das portable Update-ZIP wird nach SHA-256-Prüfung am gewählten Ort gespeichert."
+  ],
+  "en": [
+    "The footer can check GitHub for newer stable releases and show available updates beside the build label.",
+    "The portable update ZIP is saved to the chosen location after SHA-256 verification."
+  ],
+  "es": [
+    "La barra inferior busca versiones estables nuevas en GitHub y muestra las actualizaciones junto a la versión.",
+    "El ZIP de actualización se guarda tras comprobar su suma SHA-256."
+  ],
+  "pt": [
+    "O rodapé procura versões estáveis no GitHub e mostra atualizações junto à versão.",
+    "O ZIP é guardado após verificar a soma SHA-256."
+  ],
+  "fr": [
+    "Le pied de page recherche les nouvelles versions stables sur GitHub et signale les mises à jour près de la version.",
+    "Le ZIP est enregistré après vérification de son empreinte SHA-256."
+  ]
+}

@@ -1,0 +1,103 @@
+<Window x:Class="Scanner.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:Scanner.Controls" xmlns:design="clr-namespace:Scanner.Design" Title="tka-DiskMap" Icon="Scanner.ico" Width="1092" Height="644" MinWidth="680" MinHeight="500" WindowStartupLocation="CenterScreen" PreviewKeyDown="Window_KeyDown">
+<DockPanel LastChildFill="True">
+  <Border x:Name="AppHeader" DockPanel.Dock="Top" Height="48" Background="{DynamicResource HeaderBrush}" BorderBrush="{DynamicResource HeaderLineBrush}" BorderThickness="0,0,0,1" Padding="8,0,8,1">
+   <Grid>
+    <Button x:Name="LogoButton" Click="Manual_Click" Width="44" Height="44" Style="{StaticResource LogoButton}" HorizontalAlignment="Left" VerticalAlignment="Top" ToolTip="{DynamicResource HelpLabel}" AutomationProperties.Name="{DynamicResource HelpLabel}"><design:AppLogo x:Name="HeaderLogo" Width="44" Height="44"/></Button>
+    <Border x:Name="HeaderTools" Margin="0,0,0,4" Background="{DynamicResource HeaderGroupBrush}" Padding="2" CornerRadius="8" HorizontalAlignment="Right" VerticalAlignment="Bottom"><StackPanel x:Name="GlobalActions" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom">
+     <StackPanel x:Name="ViewToolbar" Orientation="Horizontal"/>
+     <Border Width="1" Height="16" Margin="4,0" Background="{DynamicResource BorderBrush}" VerticalAlignment="Center"/>
+     <Button x:Name="SettingsButton" Click="Settings_Click" Style="{StaticResource HeaderIconButton}" ToolTip="{DynamicResource Ui21}" AutomationProperties.Name="{DynamicResource Ui22}" Margin="0"><design:LineIcon Width="20" Height="20" Kind="settings" Stroke="{DynamicResource HeaderInkBrush}"/></Button>
+    </StackPanel></Border>   </Grid>
+  </Border>
+ <Grid Background="{DynamicResource BackgroundBrush}">
+  <Grid x:Name="WorkspaceGrid" Margin="8">
+   <Grid.ColumnDefinitions><ColumnDefinition x:Name="SidebarColumn" Width="310" MinWidth="180"/><ColumnDefinition Width="12"/><ColumnDefinition x:Name="DiagramColumn" Width="*" MinWidth="220"/></Grid.ColumnDefinitions>
+   <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="12">
+    <DockPanel>
+     <StackPanel x:Name="SidebarActions" DockPanel.Dock="Bottom" Margin="0,12,0,0">
+      <Button Click="InstalledApps_Click" Style="{StaticResource QuietButton}" ToolTip="{DynamicResource Ui1}" AutomationProperties.Name="{DynamicResource Ui1}" Margin="0,0,0,4" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="apps" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui1}"/></StackPanel></Button>
+      <Button Click="EmptyRecycle_Click" Style="{StaticResource QuietButton}" ToolTip="{DynamicResource Ui2}" AutomationProperties.Name="{DynamicResource Ui2}" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="trash" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui2}"/></StackPanel></Button>
+     </StackPanel>
+     <ScrollViewer x:Name="SidebarScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+      <StackPanel>
+       <StackPanel.Style><Style TargetType="StackPanel"><Setter Property="Margin" Value="0"/><Style.Triggers><DataTrigger Binding="{Binding ComputedVerticalScrollBarVisibility, ElementName=SidebarScroll}" Value="Visible"><Setter Property="Margin" Value="0,0,12,0"/></DataTrigger></Style.Triggers></Style></StackPanel.Style>
+       <Button x:Name="BrowseButton" Click="Browse_Click" Style="{StaticResource AccentButton}" ToolTip="{DynamicResource Ui5}" AutomationProperties.Name="{DynamicResource Ui5}" Margin="0,0,0,12" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="folder" Stroke="{DynamicResource OnBrandBrush}" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui5}"/></StackPanel></Button>
+       <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="12" Margin="0,0,0,12">
+        <StackPanel>
+         <Grid Margin="0,0,0,8"><design:SectionHeading Text="{DynamicResource Ui6}" VerticalAlignment="Center"/><Button HorizontalAlignment="Right" Style="{StaticResource IconButton}" Click="AddFavoriteFolder_Click" ToolTip="{DynamicResource Ui7}" AutomationProperties.Name="{DynamicResource Ui8}"><design:LineIcon Kind="addfolder" Width="20" Height="20"/></Button></Grid>
+         <ListBox x:Name="FavoritesList" SelectionChanged="Favorite_Selected">
+          <ListBox.ItemTemplate><DataTemplate><StackPanel><StackPanel.ToolTip><TextBlock Text="{Binding Path}" TextWrapping="Wrap" MaxWidth="400"/></StackPanel.ToolTip><TextBlock Text="{Binding Name}" FontSize="13" FontWeight="Medium" TextTrimming="CharacterEllipsis"/><controls:FavoritePathText Value="{Binding Path}" FontFamily="{StaticResource UiFont}" FontSize="12" Style="{StaticResource MutedText}"/></StackPanel></DataTemplate></ListBox.ItemTemplate>
+         </ListBox>
+         <TextBlock x:Name="FavoritesEmpty" Text="{DynamicResource Ui9}" TextWrapping="Wrap" FontSize="12" Style="{StaticResource MutedText}" Margin="0,4,0,0"/>
+        </StackPanel>
+       </Border>
+       <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="12">
+        <StackPanel>
+         <design:SectionHeading Text="{DynamicResource Ui10}" Margin="0,0,0,8"/>
+         <ListBox x:Name="DrivesList" SelectionChanged="Drive_Selected">
+          <ListBox.ItemTemplate><DataTemplate><StackPanel ToolTip="{Binding Path}"><TextBlock Text="{Binding Name}" FontWeight="Medium"/><ProgressBar Value="{Binding UsedPercent, Mode=OneWay}" Maximum="100" Height="4" Margin="0,8,0,8"/><TextBlock Text="{Binding Description}" FontFamily="{StaticResource UiFont}" FontSize="12" Style="{StaticResource MutedText}" TextWrapping="Wrap"/></StackPanel></DataTemplate></ListBox.ItemTemplate>
+         </ListBox>
+        </StackPanel>
+       </Border>
+      </StackPanel>
+     </ScrollViewer>
+    </DockPanel>
+   </Border>
+   <GridSplitter x:Name="SidebarSplitter" Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Style="{StaticResource TkaSplitter}" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" ShowsPreview="False" Focusable="True" ToolTip="{DynamicResource ResizeColumnsLabel}" AutomationProperties.Name="{DynamicResource ResizeColumnsLabel}"/>
+   <Border x:Name="DiagramFrame" Grid.Column="2" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="10,12">
+    <Grid>
+     <Grid.RowDefinitions><RowDefinition Height="Auto" MinHeight="30"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+     <StackPanel x:Name="ExplorationPanel" Panel.ZIndex="1" HorizontalAlignment="Left" Width="{Binding ActualWidth, ElementName=Chart}">
+      <Grid x:Name="DiagramToolbar"><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+      <Border Background="{DynamicResource ToolGroupBrush}" Padding="2" CornerRadius="8" HorizontalAlignment="Left"><WrapPanel x:Name="NavigationToolbar">
+       <Button x:Name="UpButton" Style="{StaticResource ToolbarIconButton}" Margin="0,0,4,0" Click="Up_Click" IsEnabled="False" ToolTip="{DynamicResource Ui13}" AutomationProperties.Name="{DynamicResource Ui14}"><design:LineIcon Width="20" Height="20" Kind="up"/></Button>
+       <Button x:Name="FavoriteButton" Style="{StaticResource ToolbarIconButton}" Click="FavoriteCurrent_Click" IsEnabled="False" ToolTip="{DynamicResource Ui17}" AutomationProperties.Name="{DynamicResource Ui18}"><design:LineIcon Width="20" Height="20" Kind="star"/></Button>
+       <Button x:Name="CancelButton" Style="{StaticResource ToolbarIconButton}" Margin="4,0,0,0" Click="Cancel_Click" Visibility="Collapsed" ToolTip="{DynamicResource Ui19}" AutomationProperties.Name="{DynamicResource Ui20}"><design:LineIcon Width="20" Height="20" Kind="close"/></Button>
+      </WrapPanel></Border>
+      </Grid>
+     </StackPanel>
+     <Grid x:Name="ChartWorkspace" Grid.RowSpan="2" Margin="0,0,0,12" SizeChanged="ChartWorkspace_SizeChanged">
+      <Grid.ColumnDefinitions><ColumnDefinition x:Name="PlotColumn" Width="*"/><ColumnDefinition x:Name="DetailsDividerColumn" Width="12"/><ColumnDefinition x:Name="DetailsColumn" Width="286"/></Grid.ColumnDefinitions>
+      <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition x:Name="DetailsRow" Height="0"/></Grid.RowDefinitions>
+      <controls:SunburstControl x:Name="Chart" Margin="0,42,0,0" NeutralFill="{DynamicResource DiagramNeutralBrush}" MinHeight="0" AutomationProperties.Name="{DynamicResource Ui23}"/>
+      <GridSplitter x:Name="DetailsSplitter" Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Style="{StaticResource TkaSplitter}" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" Focusable="True" ToolTip="{DynamicResource ResizeColumnsLabel}" AutomationProperties.Name="{DynamicResource ResizeColumnsLabel}"/>
+      <Border x:Name="FolderDetails" Grid.Column="2" Background="{Binding NeutralFill, ElementName=Chart}" BorderThickness="0" CornerRadius="4" Padding="8">
+       <DockPanel>
+        <Border x:Name="DetailsHeader" DockPanel.Dock="Top" Margin="0,0,0,8" Padding="4"><StackPanel>
+         <TextBlock x:Name="DetailsHeading" Text="{DynamicResource SubfoldersLabel}" FontSize="12" FontWeight="SemiBold" Margin="0,0,0,8"/>
+         <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="16"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions><Border x:Name="DetailsColorMarker" Width="8" Height="8" Margin="0,0,8,0" VerticalAlignment="Center" CornerRadius="2"/><TextBlock x:Name="DetailsPath" Grid.Column="1" FontSize="13" FontWeight="Medium" TextWrapping="Wrap" MaxHeight="76" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/></Grid>
+         <TextBlock x:Name="DetailsSize" FontSize="22" FontWeight="SemiBold" Margin="0,4,0,4"/>
+         <TextBlock Text="{DynamicResource LargestFirstLabel}" FontSize="12" Style="{StaticResource MutedText}"/>
+        </StackPanel></Border>
+        <TextBlock x:Name="DirectFilesHint" DockPanel.Dock="Bottom" FontSize="12" Style="{StaticResource MutedText}" TextWrapping="Wrap" Margin="0,8,0,4" Visibility="Collapsed"/>
+        <TextBlock x:Name="DetailsEmpty" DockPanel.Dock="Bottom" Text="{DynamicResource HoverFolderLabel}" FontSize="12" Style="{StaticResource MutedText}" TextWrapping="Wrap"/>
+        <ListBox x:Name="FolderDetailsList" AutomationProperties.Name="{DynamicResource SubfoldersLabel}" PreviewKeyDown="FolderDetails_KeyDown" MouseDoubleClick="FolderDetails_DoubleClick" ScrollViewer.VerticalScrollBarVisibility="Auto" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
+         <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}"><Setter Property="AutomationProperties.Name" Value="{Binding AccessibleName}"/><Setter Property="AutomationProperties.HelpText" Value="{Binding Path}"/><EventSetter Event="MouseEnter" Handler="DetailRow_Enter"/><EventSetter Event="MouseLeave" Handler="DetailRow_Leave"/><EventSetter Event="GotKeyboardFocus" Handler="DetailRow_Focus"/><EventSetter Event="LostKeyboardFocus" Handler="DetailRow_Blur"/></Style></ListBox.ItemContainerStyle>
+         <ListBox.ItemTemplate><DataTemplate><Grid ToolTip="{Binding Tooltip}" Margin="{Binding RowMargin}"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="8"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><Button Click="DetailExpand_Click" Content="{Binding ExpandSymbol}" Visibility="{Binding ExpandVisibility}" ToolTip="{Binding ExpandTooltip}" AutomationProperties.Name="{Binding ExpandTooltip}" Width="30" Height="30" Padding="0" Margin="0,0,2,0" Style="{StaticResource InfoLinkButton}"/><Border Grid.Column="1" Width="8" Height="8" CornerRadius="2" Background="{Binding Fill}" VerticalAlignment="Center"/><TextBlock Grid.Column="2" Text="{Binding DisplayName}" Margin="8,0,0,0" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/><TextBlock Grid.Column="3" Text="{Binding Size}" FontWeight="SemiBold" Margin="8,0,0,0" VerticalAlignment="Center"/><ProgressBar Grid.Row="1" Grid.ColumnSpan="4" Value="{Binding SharePercent,Mode=OneWay}" Maximum="100" Height="3" Margin="0,5,0,0" Foreground="{Binding Fill}" AutomationProperties.Name="{Binding AccessibleName}"/></Grid></DataTemplate></ListBox.ItemTemplate>
+        </ListBox>
+       </DockPanel>
+      </Border>
+     </Grid>
+     <StackPanel x:Name="ScanFooter" Grid.Row="2">
+      <Grid x:Name="FooterRow" MinHeight="24"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+       <StackPanel x:Name="StatusInfoGroup" Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center" ClipToBounds="True" Margin="0,0,8,0">
+        <Ellipse Width="8" Height="8" VerticalAlignment="Center"><Ellipse.Style><Style TargetType="Ellipse"><Setter Property="Fill" Value="{DynamicResource MutedBrush}"/><Style.Triggers><DataTrigger Binding="{Binding Visibility, ElementName=ScanProgressBar}" Value="Visible"><Setter Property="Fill" Value="{DynamicResource AccentBrush}"/></DataTrigger></Style.Triggers></Style></Ellipse.Style></Ellipse>
+        <TextBlock x:Name="ScanStatus" Text="{DynamicResource Ui24}" FontFamily="{StaticResource UiFont}" FontSize="12" Style="{StaticResource MutedText}" VerticalAlignment="Center" Margin="8,0,0,0" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/>
+        <Button x:Name="IssuesButton" Margin="8,0,0,0" FontWeight="Normal" Padding="0" ToolTip="{DynamicResource FurtherInfoLabel}" AutomationProperties.Name="{DynamicResource FurtherInfoLabel}" Click="Issues_Click" Visibility="Collapsed" Style="{StaticResource InfoLinkButton}"><TextBlock x:Name="InformationLabel" Text="{DynamicResource FurtherInfoLabel}" TextTrimming="CharacterEllipsis"/></Button>
+       </StackPanel>
+       <WrapPanel x:Name="UpdateFooterTools" Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Center">
+        <Button x:Name="CheckUpdatesButton" Click="CheckUpdates_Click" Style="{StaticResource BuildLinkButton}" Content="{DynamicResource CheckUpdatesLabel}" ToolTip="{DynamicResource CheckUpdatesLabel}" AutomationProperties.Name="{DynamicResource CheckUpdatesLabel}" FontWeight="Normal" VerticalAlignment="Center"/>
+        <Button x:Name="UpdateAvailableButton" Click="UpdateAvailable_Click" Style="{StaticResource BuildLinkButton}" Content="{DynamicResource UpdateAvailableLabel}" Foreground="{DynamicResource AccentTextBrush}" Visibility="Collapsed" VerticalAlignment="Center"/>
+       <Button x:Name="VersionButton" Click="Changelog_Click" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource BuildLinkButton}" ToolTip="{DynamicResource ChangelogLabel}" AutomationProperties.Name="{DynamicResource BuildChangelogLabel}" Padding="0" FontWeight="Normal"><TextBlock x:Name="VersionLabel" FontFamily="{StaticResource UiFont}" FontSize="12" TextTrimming="CharacterEllipsis"/></Button>
+       </WrapPanel>
+      </Grid>
+     </StackPanel>
+    </Grid>
+   </Border>
+  </Grid>
+  <ProgressBar x:Name="ScanProgressBar" VerticalAlignment="Bottom" Height="4" IsIndeterminate="True" Visibility="Collapsed"/>
+ </Grid>
+ </DockPanel>
+</Window>
+
+

@@ -1,0 +1,46 @@
+{
+  "classic-light": {
+    "chart-1": "#12265E",
+    "chart-2": "#4169B1",
+    "chart-3": "#7AB6DD",
+    "chart-4": "#424242",
+    "chart-5": "#808080",
+    "chart-6": "#BDBDBD",
+    "chart-7": "#9A3412",
+    "chart-8": "#D56A22",
+    "chart-9": "#F4B872"
+  },
+  "classic-dark": {
+    "chart-1": "#245080",
+    "chart-2": "#4784B9",
+    "chart-3": "#9ACAE5",
+    "chart-4": "#606060",
+    "chart-5": "#969696",
+    "chart-6": "#D0D0D0",
+    "chart-7": "#B6531C",
+    "chart-8": "#EB8C3D",
+    "chart-9": "#F7C48D"
+  },
+  "quiet-light": {
+    "chart-1": "#284F50",
+    "chart-2": "#5F9698",
+    "chart-3": "#A1CCCC",
+    "chart-4": "#424242",
+    "chart-5": "#808080",
+    "chart-6": "#BDBDBD",
+    "chart-7": "#92601F",
+    "chart-8": "#C49552",
+    "chart-9": "#E6C998"
+  },
+  "quiet-dark": {
+    "chart-1": "#386768",
+    "chart-2": "#669E9F",
+    "chart-3": "#A1CCCC",
+    "chart-4": "#606060",
+    "chart-5": "#969696",
+    "chart-6": "#D0D0D0",
+    "chart-7": "#996930",
+    "chart-8": "#D5AC70",
+    "chart-9": "#F0CF99"
+  }
+}

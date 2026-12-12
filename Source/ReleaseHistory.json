@@ -1,0 +1,985 @@
+[
+  {
+    "Version": "0.11.12.2",
+    "BuildTime": "2026-12-12 10:47 CET",
+    "Notes": {
+      "de": [
+        "Erste für GitHub vorbereitete portable Fassung mit Build-Anleitung und fiktiven Handbuchbeispielen."
+      ],
+      "en": [
+        "First portable build prepared for GitHub, with build instructions and fictional examples in the manual."
+      ],
+      "es": [
+        "Primera versión portátil preparada para GitHub, con instrucciones de compilación y ejemplos ficticios."
+      ],
+      "pt": [
+        "Primeira versão portátil preparada para o GitHub, com instruções de compilação e exemplos fictícios."
+      ],
+      "fr": [
+        "Première version portable préparée pour GitHub, avec des instructions de compilation et des exemples fictifs."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.12.1",
+    "BuildTime": "2026-12-12 09:11 CET",
+    "Notes": {
+      "de": [
+        "Radar- und Treemap-Umschalter stehen neben den Einstellungen. Die Detailspalte reicht weiter nach oben.",
+        "Diagramm und Detailspalte verwenden denselben etwas dunkleren Grauton. Das Handbuch scrollt mit dem Mausrad schneller."
+      ],
+      "en": [
+        "Radar and Treemap switches sit beside Settings. The details pane reaches higher.",
+        "The chart and details pane share a slightly darker gray. The manual scrolls faster with the mouse wheel."
+      ],
+      "es": [
+        "Los botones de radar y mapa de árbol están junto a Ajustes. El panel de detalles gana altura.",
+        "El gráfico y los detalles usan el mismo gris, algo más oscuro. La rueda desplaza el manual más rápido."
+      ],
+      "pt": [
+        "Os botões de radar e mapa em árvore estão junto às Definições. O painel de detalhes ganha altura.",
+        "O gráfico e os detalhes usam o mesmo cinzento ligeiramente mais escuro. A roda percorre o manual mais depressa."
+      ],
+      "fr": [
+        "Le radar et la carte arborescente se sélectionnent à côté des paramètres. Le panneau de détails gagne en hauteur.",
+        "Le graphique et les détails partagent un gris un peu plus sombre. La molette fait défiler le manuel plus vite."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.12.0",
+    "BuildTime": "2026-12-12 08:52 CET",
+    "Notes": {
+      "de": [
+        "Design 1.6.22: kompakter Header, neue Funktionsicons und einheitliche Segoe-UI-Schrift.",
+        "Normaler und kompakter Abstand mit Live-Vorschau. Handbuch und Changelog in allen fünf App-Sprachen."
+      ],
+      "en": [
+        "Design 1.6.22: compact header, new action icons, and consistent Segoe UI typography.",
+        "Normal and compact spacing with live preview. Manual and changelog in all five app languages."
+      ],
+      "es": [
+        "Diseño 1.6.22: cabecera compacta, iconos nuevos y tipografía Segoe UI.",
+        "Espaciado normal y compacto con vista previa. Manual e historial en los cinco idiomas."
+      ],
+      "pt": [
+        "Design 1.6.22: cabeçalho compacto, novos ícones e tipografia Segoe UI.",
+        "Espaçamento normal ou compacto com pré-visualização. Manual e histórico nos cinco idiomas."
+      ],
+      "fr": [
+        "Design 1.6.22 : en-tête compact, nouvelles icônes et typographie Segoe UI.",
+        "Espacement normal ou compact avec aperçu. Manuel et historique dans les cinq langues."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.11.1",
+    "BuildTime": "2026-12-08 16:17 CET",
+    "Notes": {
+      "de": [
+        "Neues rundes Viertelring-Logo nach Entwurf 1. Die Designspezifikation 1.6.9 hält die Form fest.",
+        "Windows: Blau–Orange bleibt Standardsymbol, Petrol–Amber ist als zweites Symbol in derselben EXE verfügbar."
+      ],
+      "en": [
+        "New circular ring logo with a separate quarter segment, based on design 1 and documented in Design Spec 1.6.9.",
+        "Windows keeps Blue–Orange as the default icon and offers Petrol–Amber as a second choice in the same EXE."
+      ],
+      "es": [
+        "Nuevo logotipo anular con un cuarto separado, según el diseño 1 y la especificación 1.6.9.",
+        "La misma EXE ofrece el icono azul y naranja por defecto y el azul petróleo y ámbar como alternativa."
+      ],
+      "pt": [
+        "Novo logótipo circular com um quarto separado, segundo o desenho 1 e a especificação 1.6.9.",
+        "O mesmo EXE oferece o ícone azul e laranja por predefinição e o azul-petróleo e âmbar como alternativa."
+      ],
+      "fr": [
+        "Nouveau logo circulaire avec un quart séparé, selon la proposition 1 et la spécification 1.6.9.",
+        "Le même EXE contient les icônes bleu-orange par défaut et bleu pétrole-ambre en second choix."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.11.0",
+    "BuildTime": "2026-12-07 18:26 CET",
+    "Notes": {
+      "de": [
+        "Design: tka-Designspezifikation 1.6.7 mit transparentem Radarlogo und neutralen Werkzeugleisten.",
+        "Windows-Icons: Blau-Orange als Standard, Petrol-Amber als zweites Symbol direkt aus der EXE."
+      ],
+      "en": [
+        "Design: tka Design Spec 1.6.7 with a transparent radar logo and neutral toolbars.",
+        "Windows icons: Blue/Orange by default, Petrol/Amber as a second choice directly from the EXE."
+      ],
+      "es": [
+        "Diseño: especificación 1.6.7 con logotipo de radar transparente y barras neutras.",
+        "Iconos de Windows: azul y naranja por defecto, azul petróleo y ámbar como segunda opción en el EXE."
+      ],
+      "pt": [
+        "Design: especificação 1.6.7 com logótipo de radar transparente e barras neutras.",
+        "Ícones do Windows: azul e laranja por predefinição, azul-petróleo e âmbar como segunda opção no EXE."
+      ],
+      "fr": [
+        "Design : spécification 1.6.7 avec logo radar transparent et barres neutres.",
+        "Icônes Windows : bleu-orange par défaut et bleu pétrole-ambre comme second choix dans le fichier EXE."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.10.1",
+    "BuildTime": "2026-12-07 06:58 CET",
+    "Notes": {
+      "de": [
+        "Farben: tka-Design 1.4.1 mit gemeinsamer Grundfarbe für Logo, Programmicon und Primäraktionen",
+        "Bedienung: 30 DIP Basishöhe und getönte Auswahllisten",
+        "Fenster: Startgröße und Spalten aus der Screenshot-Referenz, dünne verschiebbare Trennlinien"
+      ],
+      "en": [
+        "Colors: tka Design 1.4.1 aligns logos, app icons and primary actions",
+        "Controls: 30 DIP baseline and tinted dropdowns",
+        "Window: screenshot-based size and pane widths with slimmer dividers"
+      ],
+      "es": [
+        "Diseño: Colores tka 1.4.1 y listas tintadas",
+        "Ventana: Nuevo tamaño y separadores más finos"
+      ],
+      "pt": [
+        "Design: Cores tka 1.4.1 e listas com fundo tonalizado",
+        "Janela: Novo tamanho e separadores mais finos"
+      ],
+      "fr": [
+        "Design : Couleurs tka 1.4.1 et listes teintées",
+        "Fenêtre : Nouvelles dimensions et séparateurs plus fins"
+      ]
+    }
+  },
+  {
+    "Version": "0.11.10.0",
+    "BuildTime": "2026-12-06 18:44 CET",
+    "Notes": {
+      "de": [
+        "Design: tka-Designspezifikation 1.4.0 mit neuen Werkzeuggruppen, Eingabefeldern und nativen Fensterfarben",
+        "Einstellungen: Seitennavigation und direkte Vorschau für Schema und Erscheinung",
+        "Changelog: Lesbare Versionsabschnitte und fester Zugang in den Einstellungen"
+      ],
+      "en": [
+        "Design: tka Design Spec 1.4.0 with tinted tool groups, inputs and native window colors",
+        "Settings: Sidebar navigation and live color previews",
+        "Changelog: Structured release entries and a persistent settings shortcut"
+      ],
+      "es": [
+        "Diseño: Especificación tka 1.4.0 para controles y ventanas",
+        "Ajustes: Navegación lateral y vista previa del tema"
+      ],
+      "pt": [
+        "Design: Especificação tka 1.4.0 para controlos e janelas",
+        "Definições: Navegação lateral e pré-visualização do tema"
+      ],
+      "fr": [
+        "Design : Spécification tka 1.4.0 pour les commandes et fenêtres",
+        "Réglages : Navigation latérale et aperçu du thème"
+      ]
+    }
+  },
+  {
+    "Version": "0.11.9.1",
+    "BuildTime": "2026-12-06 17:36 CET",
+    "Notes": {
+      "en": [
+        "The startup window follows the reference proportions and fits the monitor work area. The details pane is about ten percent narrower and has a draggable divider."
+      ],
+      "de": [
+        "Das Startfenster orientiert sich am Screenshot und passt in den verfügbaren Bildschirmbereich. Die Detailspalte ist rund zehn Prozent schmaler und hat eine verschiebbare Trennlinie."
+      ],
+      "es": [
+        "La ventana inicial se ajusta al área de trabajo. El panel de detalles es un diez por ciento más estrecho y tiene un separador ajustable."
+      ],
+      "pt": [
+        "A janela inicial ajusta-se à área de trabalho. O painel de detalhes é cerca de dez por cento mais estreito e tem um separador ajustável."
+      ],
+      "fr": [
+        "La fenêtre de démarrage tient dans la zone de travail. Le volet de détails est environ dix pour cent plus étroit et dispose d’un séparateur réglable."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.9.0",
+    "BuildTime": "2026-12-06 09:43 CET",
+    "Notes": {
+      "de": [
+        "Breiterer Startbereich: weißer Arbeitsbereich 1260 statt 1080 tatsächliche Pixel. Die zusätzlichen 180 Pixel gehen an die graue Detailspalte; links und Höhe bleiben unverändert.",
+        "Einstellungen in fünf kompakte Bereiche gegliedert, Darstellungsfelder in Zeilen statt langer Scrollseite. Alle Optionen bleiben erhalten und werden gemeinsam gespeichert.",
+        "Exportdialog kompakter: zweispaltige Feldauswahl, gekürzter Pfad mit vollständigem Tooltip, aufklappbare Hinweise und Scrollleisten nur bei Platzbedarf."
+      ],
+      "en": [
+        "Wider startup workspace: 1260 instead of 1080 physical pixels. The extra 180 pixels go to the gray details list; sidebar and height are unchanged.",
+        "Settings now use five compact pages and aligned rows. All options remain available and save together.",
+        "More compact export dialog: two-column fields, shortened path with full tooltip, collapsible notes and scrolling only when needed."
+      ],
+      "es": [
+        "Área inicial de 1260 en vez de 1080 píxeles físicos; 180 píxeles adicionales para la lista gris.",
+        "Ajustes organizados en cinco páginas compactas; se guardan juntos.",
+        "Exportación con campos en dos columnas, ruta abreviada y notas desplegables."
+      ],
+      "pt": [
+        "Área inicial de 1260 em vez de 1080 píxeis físicos; 180 píxeis extra para a lista cinzenta.",
+        "Definições em cinco páginas compactas, guardadas em conjunto.",
+        "Exportação com campos em duas colunas, caminho abreviado e notas expansíveis."
+      ],
+      "fr": [
+        "Zone initiale de 1260 au lieu de 1080 pixels physiques ; 180 pixels supplémentaires pour la liste grise.",
+        "Réglages répartis en cinq pages compactes, enregistrés ensemble.",
+        "Export avec champs sur deux colonnes, chemin abrégé et notes repliables."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.8.0",
+    "BuildTime": "2026-12-06 09:14 CET",
+    "Notes": {
+      "de": [
+        "Maximale Exporttiefe ist linksbündig und nur bei begrenzter Tiefe aktiv; ansonsten ausgegraut und nicht fokussierbar.",
+        "Vorlagen zeigen Aufwandshinweise. Manuelle Feldänderungen werden als Benutzerdefiniert markiert; erneute Vorlagenwahl setzt die Felder zurück.",
+        "Optionaler Export von Windows-Audio-/Video-Metadaten: Laufzeit, Auflösung, Bildrate, Bitraten, Abtastrate, Kanäle und Titelangaben; formatabhängig, ohne zusätzliche Laufzeitdateien."
+      ],
+      "en": [
+        "Maximum export depth is left-aligned and enabled only for Limited depth; otherwise dimmed and non-focusable.",
+        "Presets include effort hints. Manual field edits are marked Custom; choosing a preset again resets its fields.",
+        "Optional export of Windows audio/video metadata: duration, dimensions, frame rate, bitrates, sample rate, channels and title tags; format-dependent with no extra runtime files."
+      ],
+      "es": [
+        "Profundidad máxima alineada a la izquierda y activa solo para profundidad limitada.",
+        "Plantillas con indicación de esfuerzo; ajustes manuales muestran Personalizado.",
+        "Exportación opcional de metadatos de audio/vídeo de Windows, según formato y sin archivos adicionales."
+      ],
+      "pt": [
+        "Profundidade máxima alinhada à esquerda e ativa só para profundidade limitada.",
+        "Modelos com indicação de esforço; alterações manuais mostram Personalizado.",
+        "Exportação opcional de metadados de áudio/vídeo do Windows, conforme formato e sem ficheiros adicionais."
+      ],
+      "fr": [
+        "Profondeur maximale alignée à gauche, active uniquement en profondeur limitée.",
+        "Modèles avec indication de charge ; modifications manuelles marquées Personnalisé.",
+        "Export facultatif de métadonnées audio/vidéo Windows, selon format et sans fichiers supplémentaires."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.7.0",
+    "BuildTime": "2026-12-06 08:55 CET",
+    "Notes": {
+      "de": [
+        "Mehrere unabhängige App-Instanzen für unterschiedliche Ordner; gemeinsame Einstellungen und Favoriten werden bei parallelen Änderungen zusammengeführt.",
+        "Neue Startaufteilung: links 540 und rechts 1080 tatsächliche Bildschirmpixel, Höhe unverändert; Trenner bleibt verschiebbar.",
+        "Dateilisten per Rechtsklick als UTF-8-CSV oder Text exportieren: Umfang/Tiefe, einzelne Informationsfelder, aktuelle Metadaten und optional SHA-256; Fortschritt, Abbruch und Dateinamen mit Datum/Pfad bis 60 Zeichen."
+      ],
+      "en": [
+        "Multiple independent instances scan different folders, while shared settings and favorites merge concurrent changes.",
+        "Startup panels use 540/1080 physical screen pixels at unchanged height; the splitter remains adjustable.",
+        "Export UTF-8 CSV/text lists from chart context menus: depth/scope, selectable metadata, optional SHA-256, progress/cancellation and dated path-based names up to 60 characters."
+      ],
+      "es": [
+        "Varias instancias independientes con ajustes compartidos combinados.",
+        "Paneles iniciales de 540/1080 píxeles físicos, misma altura y separador ajustable.",
+        "Exportar listas CSV/texto con profundidad, metadatos y SHA-256 opcional; progreso, cancelación y nombres de hasta 60 caracteres."
+      ],
+      "pt": [
+        "Várias instâncias independentes com definições partilhadas combinadas.",
+        "Painéis iniciais de 540/1080 píxeis físicos, mesma altura e separador ajustável.",
+        "Exportar listas CSV/texto com profundidade, metadados e SHA-256 opcional; progresso, cancelamento e nomes até 60 caracteres."
+      ],
+      "fr": [
+        "Plusieurs instances indépendantes avec fusion des réglages partagés.",
+        "Panneaux initiaux de 540/1080 pixels physiques, hauteur conservée et séparateur réglable.",
+        "Exporter des listes CSV/texte avec profondeur, métadonnées et SHA-256 facultatif ; progression, annulation et noms limités à 60 caractères."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.6.1",
+    "BuildTime": "2026-11-22 09:01 CET",
+    "Notes": {
+      "de": [
+        "Laufwerke zeigen zuerst den Buchstaben und danach den Namen, etwa C: (Windows).",
+        "Offline-Anleitung im Stil von tka-Scribe ohne Verpackungsbild: klare Einführung, echte Screenshots sowie formatierte Tabellen, Listen und anklickbare Kapitel im nativen Fenster."
+      ],
+      "en": [
+        "Drives show their letter first and volume label afterwards, for example C: (Windows).",
+        "Offline manual follows the tka-Scribe style without packaging artwork, with real screenshots, formatted tables and lists, and clickable chapters in the native window."
+      ],
+      "es": [
+        "Unidades con letra primero: C: (Windows).",
+        "Manual al estilo de tka-Scribe sin imagen de caja, con tablas, listas y capítulos accesibles."
+      ],
+      "pt": [
+        "Unidades com a letra primeiro: C: (Windows).",
+        "Manual ao estilo de tka-Scribe sem imagem de caixa, com tabelas, listas e capítulos acessíveis."
+      ],
+      "fr": [
+        "Lecteurs avec lettre en premier : C: (Windows).",
+        "Manuel dans le style de tka-Scribe sans boîte illustrée, avec tableaux, listes et chapitres accessibles."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.5.1",
+    "BuildTime": "2026-11-21 23:18 CET",
+    "Notes": {
+      "de": [
+        "Die Detailspalte verwendet direkt dieselbe graue Füllung wie die neutralen Dateiflächen im Radar und in der Treemap, einschließlich Themewechsel.",
+        "Aufräumsammlung steht als beschriftete Schaltfläche unten links bei Installierte Apps und Papierkorb leeren."
+      ],
+      "en": [
+        "The details column directly shares the neutral file-area fill of radar and treemap, including theme changes.",
+        "Cleanup collection is now a labeled button at the bottom left beside Installed apps and Empty recycle bin."
+      ],
+      "es": [
+        "El panel de detalles comparte el gris de las áreas de archivos del gráfico.",
+        "Colección de limpieza se encuentra abajo a la izquierda, junto a las acciones del sistema."
+      ],
+      "pt": [
+        "O painel de detalhes partilha o cinzento das áreas de ficheiros do gráfico.",
+        "Coleção de limpeza está em baixo à esquerda, junto às ações do sistema."
+      ],
+      "fr": [
+        "Le panneau de détails partage le gris des zones de fichiers du graphique.",
+        "La sélection de nettoyage se trouve en bas à gauche, avec les actions système."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.5.0",
+    "BuildTime": "2026-11-21 23:02 CET",
+    "Notes": {
+      "de": [
+        "Startgröße 970 × 700 logische Pixel: Das Radar nutzt bereits beim Öffnen die maximal verfügbare Höhe. Die linke Spalte bleibt 200 Pixel breit.",
+        "Suche, Mindestgröße in Megabyte und Zurücksetzen stehen direkt neben der Lupe in derselben Zeile. Ein Feld durchsucht Namen, Pfade und Endungen, auch mit mehreren Begriffen und *.zip."
+      ],
+      "en": [
+        "Startup is 970 × 700 logical pixels so the radar uses the available height immediately; the sidebar remains 200 pixels wide.",
+        "Unified name/path/extension search, minimum size in Megabyte and reset now appear beside the magnifier in one toolbar row. Multiple terms and *.zip are supported."
+      ],
+      "es": [
+        "Inicio de 970 × 700 píxeles lógicos; barra lateral de 200 píxeles.",
+        "Búsqueda unificada, tamaño mínimo en Megabyte y restablecer junto a la lupa, en una fila."
+      ],
+      "pt": [
+        "Início de 970 × 700 píxeis lógicos; barra lateral de 200 píxeis.",
+        "Pesquisa unificada, tamanho mínimo em Megabyte e repor junto à lupa, numa linha."
+      ],
+      "fr": [
+        "Démarrage à 970 × 700 pixels logiques ; barre latérale de 200 pixels.",
+        "Recherche unifiée, taille minimale en Megabyte et réinitialisation à côté de la loupe sur une ligne."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.4.0",
+    "BuildTime": "2026-11-21 22:37 CET",
+    "Notes": {
+      "de": [
+        "Startansicht 920 × 700 logische Pixel mit 200 Pixel breiter linker Spalte, angelehnt an die Screenshot-Proportionen. Lange Favoritenpfade zeigen Anfang und Ende auf zwei Zeilen; der Tooltip zeigt den kompletten Pfad.",
+        "Status, Mehr Informationen und Version stehen in einer gemeinsamen Fußzeile. Die zusätzliche Pfadzeile über dem Diagramm entfällt und gibt mehr Platz für Radar und Detailspalte frei.",
+        "Der dezente Treemap-Refresh steht direkt hinter dem Treemap-Symbol und wird nur in dieser Ansicht eingeblendet."
+      ],
+      "en": [
+        "Startup is now 920 × 700 logical pixels with a 200-pixel sidebar, matching the reference proportions. Long favorite paths show their beginning and ending on two lines, with full-path tooltips.",
+        "Status, More Information and version share one footer row. Removed the extra path row above the chart to give the chart and details more space.",
+        "The muted Treemap refresh button appears immediately after the Treemap icon, only in that view."
+      ],
+      "es": [
+        "Inicio de 920 × 700 píxeles lógicos con barra lateral de 200 píxeles. Rutas largas en dos líneas, principio y final, con ruta completa en la ayuda.",
+        "Estado, Más información y versión en una sola fila. Eliminada la ruta adicional sobre el gráfico.",
+        "Actualizar aparece discretamente junto al icono Treemap solo en esa vista."
+      ],
+      "pt": [
+        "Início de 920 × 700 píxeis lógicos com barra lateral de 200 píxeis. Caminhos longos em duas linhas com início, fim e dica completa.",
+        "Estado, Mais informações e versão numa linha. Removido o caminho adicional sobre o gráfico.",
+        "Atualizar aparece discretamente após o ícone Treemap apenas nessa vista."
+      ],
+      "fr": [
+        "Démarrage à 920 × 700 pixels logiques et colonne gauche de 200 pixels. Chemins longs sur deux lignes, début et fin, avec infobulle complète.",
+        "État, Plus d’informations et version sur une seule ligne. Ligne de chemin supplémentaire supprimée.",
+        "Actualiser apparaît discrètement juste après l’icône Treemap dans cette vue uniquement."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.3.0",
+    "BuildTime": "2026-11-21 22:19 CET",
+    "Notes": {
+      "de": [
+        "Die komplette rechte Detailspalte ist grau hinterlegt und benötigt keine Trennlinie mehr; die Fläche folgt Hell-/Dunkelmodus und Kompaktheitswahl.",
+        "Links über dem Diagramm stehen Parent Folder, Favorit und die Lupe. Ein Klick oder Strg+F blendet die Filter ein; erneuter Klick oder Esc schließt sie. Aktive Filter bleiben am Symbol erkennbar.",
+        "Radar und Treemap stehen rechts in derselben Leiste. Die Aufräumsammlung ist neben den Einstellungen erreichbar. Manuelles Speichern, Öffnen und Vergleichen von Scans wurde entfernt; der optionale Schnellstart-Cache bleibt erhalten."
+      ],
+      "en": [
+        "The entire details column now uses a gray surface without a divider line, respecting appearance and density settings.",
+        "Parent Folder, Favorite and Search sit on the left. Click Search or press Ctrl+F to reveal filters; click again or press Esc to close them. Active filters remain indicated on the icon.",
+        "Radar and Treemap are aligned right. Cleanup collection is beside Settings. Removed manual scan save/open/compare actions; the optional startup cache remains."
+      ],
+      "es": [
+        "Columna de detalles gris sin línea divisoria, adaptada al tema y la densidad.",
+        "Carpeta superior, favorito y lupa a la izquierda; la lupa o Ctrl+F abre filtros, otro clic o Esc los cierra.",
+        "Radar y Treemap a la derecha; colección junto a ajustes. Eliminadas acciones manuales de guardar, abrir y comparar análisis; se mantiene la caché opcional."
+      ],
+      "pt": [
+        "Coluna de detalhes cinzenta sem linha divisória, adaptada ao tema e densidade.",
+        "Pasta superior, favorito e lupa à esquerda; lupa ou Ctrl+F abre filtros, novo clique ou Esc fecha.",
+        "Radar e Treemap à direita; coleção junto às definições. Removidas ações manuais de guardar, abrir e comparar análises; cache opcional mantida."
+      ],
+      "fr": [
+        "Colonne de détails grise sans séparateur, adaptée au thème et à la densité.",
+        "Dossier parent, favori et loupe à gauche ; loupe ou Ctrl+F ouvre les filtres, un autre clic ou Échap ferme.",
+        "Radar et Treemap à droite ; sélection près des paramètres. Actions manuelles enregistrer/ouvrir/comparer supprimées ; cache facultatif conservé."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.2.0",
+    "BuildTime": "2026-11-20 01:01 CET",
+    "Notes": {
+      "de": [
+        "Die bisherige Schriftgrößenwahl ist jetzt eine vollständige Kompaktheitswahl: Schrift, Innenabstände, Zwischenräume, Icons, Knopf- und Feldgrößen sowie Rundungen folgen Ultrakompakt, Kompakt, Medium oder Groß.",
+        "Medium behält das bisherige Layout. Fenstergröße und Sidebar bleiben erhalten; Tooltips, Dialoge, Listen und Handbuch verwenden dieselbe Dichte. Wiederholte Wechsel vervielfachen Abstände nicht."
+      ],
+      "en": [
+        "App density now controls text, padding, spacing, icons, buttons, fields and corner radii across Ultra compact, Compact, Medium and Large.",
+        "Medium preserves the existing layout. Window size and sidebar remain unchanged; tooltips, dialogs, lists and the manual share the density. Repeated switching does not compound spacing."
+      ],
+      "es": [
+        "La densidad ajusta texto, relleno, espacios, iconos, botones, campos y esquinas en cuatro niveles.",
+        "Mediano conserva el diseño anterior. Ventana y barra lateral mantienen su tamaño; diálogos, listas y manual comparten la densidad."
+      ],
+      "pt": [
+        "A densidade ajusta texto, margens internas, espaços, ícones, botões, campos e cantos em quatro níveis.",
+        "Médio mantém o desenho anterior. Janela e barra lateral mantêm o tamanho; diálogos, listas e manual partilham a densidade."
+      ],
+      "fr": [
+        "La densité adapte texte, marges internes, espaces, icônes, boutons, champs et arrondis sur quatre niveaux.",
+        "Moyen conserve la disposition actuelle. Fenêtre et colonne latérale restent identiques ; dialogues, listes et manuel partagent la densité."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.1.0",
+    "BuildTime": "2026-11-20 00:11 CET",
+    "Notes": {
+      "de": [
+        "Vier anwendungsweite Schriftgrößen: Ultrakompakt, Kompakt, Medium (Standard) und Groß. Wirkt nach dem Speichern auch auf Diagramme, Tooltips, Dialoge und das native Handbuch; Windows-Textvergrößerung wirkt zusätzlich.",
+        "Ruhige Typografie mit einer Segoe-UI-Familie und vier klaren Schriftrollen.",
+        "Englisches und deutsches Offline-Handbuch nach Aufgaben gegliedert: Einstieg, Arbeitsabläufe, Beispiele, Fensterübersicht, Optionen und Problemlösungen."
+      ],
+      "en": [
+        "Four app-wide text sizes: Ultra compact, Compact, Medium (default) and Large. Applies after saving to charts, tooltips, dialogs and the native manual; Windows text enlargement is applied additionally.",
+        "Consistent typography with one Segoe UI family and four clear text roles.",
+        "Reworked English and German offline manuals organized around quick start, workflows, examples, window guide, settings and troubleshooting."
+      ],
+      "es": [
+        "Cuatro tamaños globales: ultracompacto, compacto, mediano (predeterminado) y grande; también para gráficos, ayudas, diálogos y manual.",
+        "Tipografía uniforme con una familia Segoe UI y cuatro funciones de texto.",
+        "Manuales sin conexión en inglés y alemán con pasos, ejemplos y soluciones."
+      ],
+      "pt": [
+        "Quatro tamanhos globais: ultracompacto, compacto, médio (predefinido) e grande; também para gráficos, dicas, diálogos e manual.",
+        "Tipografia uniforme com uma família Segoe UI e quatro funções de texto.",
+        "Manuais offline em inglês e alemão com passos, exemplos e soluções."
+      ],
+      "fr": [
+        "Quatre tailles globales : ultra compact, compact, moyen (par défaut) et grand ; graphiques, infobulles, dialogues et manuel inclus.",
+        "Typographie uniforme avec une famille Segoe UI et quatre rôles de texte.",
+        "Manuels hors ligne en anglais et allemand, avec étapes, exemples et dépannage."
+      ]
+    }
+  },
+  {
+    "Version": "0.11.0.0",
+    "BuildTime": "2026-11-19 23:45 CET",
+    "Notes": {
+      "de": [
+        "Umbenennung zu tka-DiskMap; EXE, JSON, Handbuch, Produktbild und neue Pakete verwenden den neuen Namen. Persönliche Einstellungen werden übernommen; bestehende Archive bleiben unverändert.",
+        "Zusätzliche Treemap, klickbare Pfadnavigation, aufklappbare Ordnerliste und Suche mit Größen- und Dateitypfilter. Radar bleibt Standard.",
+        "Komprimierte Scans speichern/öffnen, Ordnergrößen vergleichen, optionaler portabler Schnellstart-Cache mit sichtbarem Alter und Schreibschutz.",
+        "Aufräumsammlung mit Prüfung und bestätigter Papierkorbaktion, lokale Text-/Bildvorschau und ergänzende Laufwerks-Speicherbilanz."
+      ],
+      "en": [
+        "Renamed to tka-DiskMap across the executable, configuration, manual, product artwork and new packages. Personal settings migrate; existing archives remain unchanged.",
+        "Added Treemap, clickable breadcrumbs, expandable folder list and metadata search with size/extension filters. Radar remains the default.",
+        "Save/open compressed scans, compare folder sizes and optionally use a portable startup cache with timestamp and read-only state.",
+        "Added a reviewable cleanup collection with confirmed Recycle Bin action, local text/image preview and drive-space reconciliation."
+      ],
+      "es": [
+        "Nuevo nombre tka-DiskMap en la aplicación, configuración, manual y paquetes. Se conservan ajustes y archivos anteriores.",
+        "Treemap, rutas navegables, lista expandible y búsqueda por tamaño/extensión. Radar sigue siendo predeterminado.",
+        "Guardar, abrir y comparar análisis; caché portátil opcional con fecha y modo de solo lectura.",
+        "Colección de limpieza con confirmación, vistas previas locales y balance del espacio."
+      ],
+      "pt": [
+        "Novo nome tka-DiskMap na aplicação, configuração, manual e pacotes. Definições e arquivos anteriores preservados.",
+        "Treemap, caminhos navegáveis, lista expansível e pesquisa por tamanho/extensão. Radar mantém-se predefinido.",
+        "Guardar, abrir e comparar análises; cache portátil opcional com data e modo só de leitura.",
+        "Coleção de limpeza com confirmação, pré-visualizações locais e balanço do espaço."
+      ],
+      "fr": [
+        "Nouveau nom tka-DiskMap dans l’application, la configuration, le manuel et les paquets. Réglages et archives antérieurs préservés.",
+        "Treemap, chemin navigable, liste dépliable et recherche par taille/extension. Radar reste la vue par défaut.",
+        "Enregistrement, ouverture et comparaison d’analyses ; cache portable facultatif daté et en lecture seule.",
+        "Sélection de nettoyage avec confirmation, aperçus locaux et bilan du stockage."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.7.1",
+    "BuildTime": "2026-11-19 13:32 CET",
+    "Notes": {
+      "de": [
+        "Ruhige, feste Farbfolge im Uhrzeigersinn: Dunkel/Mittel/Hellpetrol beziehungsweise Blau, danach Dunkel/Mittel/Hellgrau und Dunkel/Mittel/Hellorange.",
+        "Alle Kinderordner übernehmen wieder exakt die Farbe ihres jeweiligen Hauptsegments. Liste und Diagramm behalten identische Farbmarker; Zentrierung, Größenbalken und Hover-Verknüpfung bleiben erhalten."
+      ],
+      "en": [
+        "Calm clockwise color sequence: dark/medium/light petrol or blue, followed by dark/medium/light gray and dark/medium/light orange.",
+        "All descendants inherit the exact color of their top-level branch. Matching list markers, centered chart, size bars and linked hover are retained."
+      ],
+      "es": [
+        "Secuencia ordenada: petróleo o azul oscuro/medio/claro, después gris oscuro/medio/claro y naranja oscuro/medio/claro.",
+        "Los descendientes heredan exactamente el color de su rama principal. Se mantienen marcadores, centrado, barras y resaltado vinculado."
+      ],
+      "pt": [
+        "Sequência ordenada: petróleo ou azul escuro/médio/claro, depois cinzento escuro/médio/claro e laranja escuro/médio/claro.",
+        "Os descendentes herdam exatamente a cor do ramo principal. Mantêm-se marcadores, centragem, barras e realce ligado."
+      ],
+      "fr": [
+        "Ordre harmonieux : pétrole ou bleu foncé/moyen/clair, puis gris foncé/moyen/clair et orange foncé/moyen/clair.",
+        "Les descendants héritent exactement de la couleur de leur branche principale. Repères, centrage, barres et survol lié conservés."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.7.0",
+    "BuildTime": "2026-11-19 13:16 CET",
+    "Notes": {
+      "de": [
+        "Diagramm auch bei breiten Fenstern mittig im verfügbaren Diagrammbereich. This PC sowie die sichtbaren Knöpfe Zurück und Rescan entfernt; Parent Folder, Kreismitte und F5 bleiben.",
+        "Zwölf Diagrammfarben je Schema. Benachbarte Ordner werden je Ringebene zwischen kühlen, neutralen und warmen Tönen unterschieden, statt die Elternfarbe zu erben.",
+        "Farbmarker und maßstabsgetreue Größenbalken verbinden Liste und Diagramm; Listen-Mouseover hebt das Segment hervor, Diagramm-Mouseover den Ordnerkontext in der Liste.",
+        "Direkt enthaltene Dateien werden zusätzlich als dezente Summe erläutert. Neue Buildkennungen zeigen die Zeitzone ohne eckige Klammern."
+      ],
+      "en": [
+        "Chart stays centered in its available area as the window widens. Removed This PC and visible Back/Rescan buttons; Parent Folder, center refresh and F5 remain.",
+        "Twelve chart colors per scheme. Each ring alternates cool, neutral and warm folder tones instead of inheriting the parent color.",
+        "Matching color markers and proportional size bars link list and chart. List hover highlights the segment; chart hover highlights the list folder context.",
+        "A subtle direct-file total explains neutral areas. New build labels show the timezone without square brackets."
+      ],
+      "es": [
+        "Diagrama centrado al ampliar la ventana. Eliminados Este equipo y botones Atrás/Volver a escanear; se mantienen Carpeta superior, centro y F5.",
+        "Doce colores por esquema, alternando tonos fríos, neutros y cálidos en cada anillo, sin heredar el color del padre.",
+        "Marcadores y barras proporcionales enlazan lista y diagrama con resaltado al pasar el cursor.",
+        "Suma discreta de archivos directos para explicar áreas neutras. Zona horaria sin corchetes."
+      ],
+      "pt": [
+        "Diagrama centrado ao alargar a janela. Removidos Este PC e botões Voltar/Atualizar; mantêm-se Pasta superior, centro e F5.",
+        "Doze cores por esquema, alternando tons frios, neutros e quentes em cada anel, sem herdar a cor da pasta-mãe.",
+        "Marcadores e barras proporcionais ligam lista e diagrama com realce ao passar o rato.",
+        "Total discreto de ficheiros diretos explica áreas neutras. Fuso horário sem parênteses retos."
+      ],
+      "fr": [
+        "Diagramme centré pour une fenêtre élargie. Suppression de Ce PC et des boutons Retour/Rescanner ; Dossier parent, centre et F5 conservés.",
+        "Douze couleurs par schéma, alternant tons froids, neutres et chauds sur chaque anneau sans héritage du parent.",
+        "Repères colorés et barres proportionnelles relient liste et diagramme avec surbrillance au survol.",
+        "Total discret des fichiers directs pour expliquer les zones neutres. Fuseau horaire sans crochets."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.6.0",
+    "BuildTime": "2026-11-06 17:24 [CET]",
+    "Notes": {
+      "de": [
+        "Startbreite auf 1048 Pixel abgestimmt; Höhe 700 und linke Spalte 300 Pixel bleiben erhalten. Die Diagrammgröße wird bei dieser Breite durch die Fensterhöhe begrenzt.",
+        "Das Ringdiagramm zeigt ausschließlich Ordner. Direkt enthaltene Dateien bleiben als maßstabsgetreue neutrale Restfläche sichtbar, ohne eigene Dateisegmente oder zusätzliche Dateiringe.",
+        "Die rechte Liste zeigt Unterordner; erst ohne Unterordner wechselt sie zu den einzelnen Dateien. Überschrift und Sortierung nach Größe passen sich an.",
+        "Dateiaktionen sind per Enter, Doppelklick oder Kontextmenütaste erreichbar; das Scandatenmodell behält alle Dateien."
+      ],
+      "en": [
+        "Startup width tuned to 1048 pixels; height remains 700 and sidebar 300 pixels. Chart size reaches its height-limited maximum at this width.",
+        "The ring chart shows folders only. Direct files retain a proportional neutral area without individual file segments or extra file rings.",
+        "The right list shows subfolders, switching to individual files only when no subfolders exist. Heading and descending size order follow the content.",
+        "File actions are available via Enter, double-click or the context-menu key; all files remain in the scan data."
+      ],
+      "es": [
+        "Ancho inicial de 1048 píxeles; altura de 700 y columna izquierda de 300. Diagrama limitado por altura.",
+        "El diagrama muestra solo carpetas. Los archivos directos conservan un área neutra proporcional, sin segmentos ni anillos individuales.",
+        "La lista muestra subcarpetas y solo pasa a archivos cuando no hay subcarpetas, con título y orden por tamaño adecuados.",
+        "Acciones de archivo con Intro, doble clic o menú contextual; se conservan todos los datos del escaneo."
+      ],
+      "pt": [
+        "Largura inicial de 1048 píxeis; altura de 700 e coluna esquerda de 300. Diagrama limitado pela altura.",
+        "O diagrama mostra apenas pastas. Ficheiros diretos mantêm área neutra proporcional, sem segmentos ou anéis individuais.",
+        "A lista mostra subpastas e muda para ficheiros apenas quando não existem subpastas, com título e ordem por tamanho.",
+        "Ações de ficheiro por Enter, duplo clique ou menu de contexto; todos os dados são mantidos."
+      ],
+      "fr": [
+        "Largeur initiale de 1048 pixels ; hauteur de 700 et colonne gauche de 300. Diagramme limité par la hauteur.",
+        "Le diagramme affiche uniquement les dossiers. Les fichiers directs gardent une surface neutre proportionnelle sans segments ni anneaux individuels.",
+        "La liste affiche les sous-dossiers et ne passe aux fichiers que sans sous-dossiers, avec titre et tri par taille adaptés.",
+        "Actions de fichier par Entrée, double-clic ou menu contextuel ; toutes les données sont conservées."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.5.0",
+    "BuildTime": "2026-11-06 16:53 [CET]",
+    "Notes": {
+      "de": [
+        "Design-System tka 1.3.0 integriert: wählbare Schemata Orange/Blau und Petrol/Amber (Standard), unabhängig von Hell/Dunkel/System.",
+        "944 × 700 Pixel Startgröße; linke Spalte weiterhin 300 Pixel. Diagramm links ausgerichtet, rechts dynamische Unterordnerliste nach Größe.",
+        "Mouseover zeigt die größten direkten Unterordner mit Namen und Größe, ohne zusätzlichen Scan. Enter/Doppelklick öffnet einen Ordner; Pfeiltasten erkunden Diagrammsegmente.",
+        "Lesbare Controlgrenzen, Headericons, Fokusmarken und Buildkennung; Logos und Fenstersymbole folgen dem Schema."
+      ],
+      "en": [
+        "Integrated tka Design System 1.3.0: selectable Orange/Blue and Petrol/Amber (default), independent of Light/Dark/System.",
+        "944 × 700 startup size with the 300-pixel sidebar retained. Left-aligned chart with a live subfolder list on the right.",
+        "Hover lists immediate subfolders by descending size without rescanning. Enter/double-click opens folders; arrow keys explore chart segments.",
+        "Improved control borders, header icons, focus indicators and build label; logos and window icons follow the scheme."
+      ],
+      "es": [
+        "Diseño tka 1.3.0 con esquemas Naranja/Azul y Petróleo/Ámbar (predeterminado), independientes del modo claro/oscuro/sistema.",
+        "Inicio a 944 × 700; barra izquierda de 300. Diagrama a la izquierda y subcarpetas ordenadas por tamaño a la derecha.",
+        "La lista sigue el cursor sin escanear de nuevo. Intro/doble clic abre carpetas; flechas exploran segmentos.",
+        "Mejor contraste, foco y versión; logos e iconos de ventana siguen el esquema."
+      ],
+      "pt": [
+        "Design tka 1.3.0 com Laranja/Azul e Petróleo/Âmbar (predefinido), independentes de claro/escuro/sistema.",
+        "Início de 944 × 700; coluna esquerda de 300. Diagrama à esquerda e subpastas por tamanho à direita.",
+        "Lista acompanha o rato sem novo scan. Enter/duplo clique abre pastas; setas exploram segmentos.",
+        "Melhor contraste, foco e versão; logótipos e ícones de janela seguem o esquema."
+      ],
+      "fr": [
+        "Design tka 1.3.0 : Orange/Bleu et Pétrole/Ambre (par défaut), indépendants de clair/sombre/système.",
+        "Ouverture à 944 × 700 ; colonne gauche de 300. Diagramme à gauche et sous-dossiers triés par taille à droite.",
+        "Liste suivant le survol sans nouveau scan. Entrée/double-clic ouvre les dossiers ; flèches explorent les segments.",
+        "Contraste, focus et version améliorés ; logos et icônes de fenêtre suivent le schéma."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.4.5",
+    "BuildTime": "2026-10-22 15:44 [CEST]",
+    "Notes": {
+      "de": [
+        "Diagrammpalette um Orange, Goldorange und mittleres Blau erweitert, jeweils für Hell- und Dunkelmodus. Die vier bisherigen Farben und die Farbzuordnung innerhalb der Ordnerzweige bleiben erhalten."
+      ],
+      "en": [
+        "Chart palette extended with orange, golden orange and medium blue, with light and dark variants. The four existing colors and inherited branch colors are retained."
+      ],
+      "es": [
+        "Paleta ampliada con naranja, naranja dorado y azul medio, con variantes claras y oscuras. Se conservan los cuatro colores anteriores y la herencia por rama."
+      ],
+      "pt": [
+        "Paleta alargada com laranja, laranja dourado e azul médio, com variantes claras e escuras. Os quatro tons anteriores e a herança por ramo mantêm-se."
+      ],
+      "fr": [
+        "Palette enrichie en orange, orange doré et bleu moyen, avec variantes claires et sombres. Les quatre couleurs existantes et leur héritage par branche sont conservés."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.4.4",
+    "BuildTime": "2026-10-21 14:18 [CEST]",
+    "Notes": {
+      "de": [
+        "12 Pixel Abstand zwischen dem sichtbaren Scrollbalken der linken Spalte und ihren Schaltflächen sowie Bereichen. Ohne Scrollbalken bleibt die volle Inhaltsbreite erhalten."
+      ],
+      "en": [
+        "Added a 12-pixel gap between the visible sidebar scrollbar and its buttons and panels. Full content width is retained when no scrollbar is needed."
+      ],
+      "es": [
+        "Separación de 12 píxeles entre la barra de desplazamiento lateral y los botones y paneles. Sin barra se conserva todo el ancho."
+      ],
+      "pt": [
+        "Espaço de 12 píxeis entre a barra lateral de deslocamento e os botões e painéis. Sem barra mantém-se toda a largura."
+      ],
+      "fr": [
+        "Espacement de 12 pixels entre la barre de défilement latérale et les boutons et panneaux. Sans barre, toute la largeur est conservée."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.4.3",
+    "BuildTime": "2026-10-21 13:20 [CEST]",
+    "Notes": {
+      "de": [
+        "Startgröße bei jedem Öffnen auf 820 × 700 Pixel angepasst; linke Spalte weiterhin 300 Pixel."
+      ],
+      "en": [
+        "Startup size set to 820 × 700 pixels on every launch; sidebar remains 300 pixels."
+      ],
+      "es": [
+        "Tamaño inicial de 820 × 700 píxeles en cada inicio; columna izquierda de 300 píxeles."
+      ],
+      "pt": [
+        "Tamanho inicial de 820 × 700 píxeis em cada arranque; coluna esquerda de 300 píxeis."
+      ],
+      "fr": [
+        "Taille initiale de 820 × 700 pixels à chaque lancement ; colonne gauche de 300 pixels."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.4.2",
+    "BuildTime": "2026-10-21 13:14 [CEST]",
+    "Notes": {
+      "de": [
+        "Startgröße bei jedem Öffnen auf 800 × 700 Pixel angepasst; linke Spalte weiterhin 300 Pixel."
+      ],
+      "en": [
+        "Startup size set to 800 × 700 pixels on every launch; sidebar remains 300 pixels."
+      ],
+      "es": [
+        "Tamaño inicial de 800 × 700 píxeles en cada inicio; columna izquierda de 300 píxeles."
+      ],
+      "pt": [
+        "Tamanho inicial de 800 × 700 píxeis em cada arranque; coluna esquerda de 300 píxeis."
+      ],
+      "fr": [
+        "Taille initiale de 800 × 700 pixels à chaque lancement ; colonne gauche de 300 pixels."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.4.1",
+    "BuildTime": "2026-10-21 13:01 [CEST]",
+    "Notes": {
+      "de": [
+        "Startgröße auf 780 × 700 Pixel mit 300 Pixel breiter linker Spalte korrigiert; diese Vorgaben gelten bei jedem Start.",
+        "Weitere Informationen steht bei Verfügbarkeit links in derselben Zeile wie die Versionsnummer. Der Spaltentrenner bleibt verschiebbar."
+      ],
+      "en": [
+        "Startup size corrected to 780 × 700 pixels with a 300-pixel sidebar, reset on every launch.",
+        "Further information appears on the left of the version row when available. The column separator remains draggable."
+      ],
+      "es": [
+        "Tamaño inicial corregido a 780 × 700 píxeles con columna izquierda de 300; se restablece al iniciar.",
+        "Más información aparece a la izquierda en la fila de la versión cuando está disponible. El separador sigue ajustable."
+      ],
+      "pt": [
+        "Tamanho inicial corrigido para 780 × 700 píxeis com coluna esquerda de 300; reposto ao iniciar.",
+        "Mais informações surge à esquerda na linha da versão quando disponível. O separador continua ajustável."
+      ],
+      "fr": [
+        "Taille initiale corrigée à 780 × 700 pixels avec colonne gauche de 300 ; réinitialisée au démarrage.",
+        "Informations complémentaires à gauche sur la ligne de version si disponible. Le séparateur reste réglable."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.4.0",
+    "BuildTime": "2026-10-21 12:29 [CEST]",
+    "Notes": {
+      "de": [
+        "Startbreite 1200 Pixel und linke Spalte 400 Pixel; die bisherige Fensterhöhe bleibt erhalten.",
+        "Verschiebbarer Spaltentrenner; Fenstergrößenänderungen betreffen nur die Diagrammbreite. Beim Neustart werden die Startbreiten wiederhergestellt.",
+        "Weitere Informationen links unter dem Scanstatus, in normaler Schrift.",
+        "Klick auf die Versionsanzeige öffnet den Changelog; Versionspräfix durchgehend klein v."
+      ],
+      "en": [
+        "Startup width 1200 pixels and sidebar 400 pixels; existing window height behavior retained.",
+        "Draggable column separator; window resizing changes only chart width. Startup widths reset on every launch.",
+        "Further information aligned left below scan status in regular text.",
+        "Click the version to open the changelog; lowercase v prefix."
+      ],
+      "es": [
+        "Ancho inicial de 1200 píxeles y columna izquierda de 400; se conserva la altura.",
+        "Separador ajustable; al redimensionar solo cambia el diagrama. Los anchos se restablecen al iniciar.",
+        "Más información a la izquierda bajo el estado del escaneo, sin negrita.",
+        "Clic en la versión abre el historial; prefijo v minúsculo."
+      ],
+      "pt": [
+        "Largura inicial de 1200 píxeis e coluna esquerda de 400; altura preservada.",
+        "Separador ajustável; redimensionar altera apenas o diagrama. As larguras são repostas ao iniciar.",
+        "Mais informações à esquerda sob o estado, sem negrito.",
+        "Clicar na versão abre o histórico; prefixo v minúsculo."
+      ],
+      "fr": [
+        "Largeur initiale de 1200 pixels et colonne gauche de 400 ; hauteur conservée.",
+        "Séparateur réglable ; seul le diagramme change lors du redimensionnement. Largeurs réinitialisées au démarrage.",
+        "Informations complémentaires à gauche sous le statut, sans gras.",
+        "Cliquer sur la version ouvre le journal ; préfixe v minuscule."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.3.0",
+    "BuildTime": "2026-10-18 22:57 [CEST]",
+    "Notes": {
+      "de": [
+        "Blasses Reload-Zeichen in der Kreismitte (80 %); Klick oder Tastatur aktualisiert wie F5.",
+        "Kopfleiste auf Einstellungen reduziert; Zurück/Nach oben und native Fensterknöpfe bleiben.",
+        "Scan-Hinweise, unvollständige Ergebnisse und Link-Zähler dezent unter Weitere Informationen.",
+        "Funktionsicons auf 20 × 20 vergrößert; Kästchen unverändert, Rahmen 2 Pixel."
+      ],
+      "en": [
+        "Subtle 80% reload watermark in the chart center; click or keyboard refreshes just like F5.",
+        "Header reduced to settings; back/up navigation and native window buttons remain.",
+        "Scan warnings, incomplete results and link counts grouped under Further information.",
+        "Function icons increased to 20 × 20; button boxes unchanged, borders 2 pixels."
+      ],
+      "es": [
+        "Marca de recarga tenue al 80 % en el centro; clic o teclado actualiza como F5.",
+        "Cabecera solo con configuración; navegación y botones de ventana conservados.",
+        "Avisos, resultados incompletos y enlaces en Más información.",
+        "Iconos de 20 × 20; botones del mismo tamaño y bordes de 2 píxeles."
+      ],
+      "pt": [
+        "Símbolo de atualização discreto a 80 % no centro; clique ou teclado atualiza como F5.",
+        "Cabeçalho apenas com definições; navegação e botões da janela mantidos.",
+        "Avisos, resultados incompletos e ligações em Mais informações.",
+        "Ícones de 20 × 20; botões do mesmo tamanho e contornos de 2 píxeis."
+      ],
+      "fr": [
+        "Symbole de rechargement discret à 80 % au centre ; clic ou clavier actualise comme F5.",
+        "En-tête limité aux paramètres ; navigation et boutons natifs conservés.",
+        "Avertissements, résultats incomplets et liens sous Informations complémentaires.",
+        "Icônes de 20 × 20 ; boutons inchangés et bordures de 2 pixels."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.2.1",
+    "BuildTime": "2026-10-18 12:50 [CEST]",
+    "Notes": {
+      "fr": [
+        "Icônes remplacées par la nouvelle palette SVG fournie.",
+        "Le cadre commun de 24×24 conserve les proportions et marges originales."
+      ],
+      "pt": [
+        "Ícones substituídos pela nova paleta SVG fornecida.",
+        "A grelha comum de 24×24 preserva proporções e margens originais."
+      ],
+      "es": [
+        "Iconos sustituidos por la nueva paleta SVG proporcionada.",
+        "El marco común de 24×24 conserva proporciones y márgenes originales."
+      ],
+      "de": [
+        "Neue bereitgestellte SVG-Iconpalette unverändert übernommen.",
+        "Einheitliches 24×24-Raster erhält originale Proportionen und Innenabstände."
+      ],
+      "en": [
+        "Replaced icons with the newly supplied SVG palette without altering its artwork.",
+        "Shared 24×24 canvas preserves original proportions and padding."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.2.0",
+    "BuildTime": "2026-10-18 12:20 [CEST]",
+    "Notes": {
+      "de": [
+        "Feste orange Titel- und Kopfleisten in beiden Themes; kompakte 28-Pixel-Icon-Schaltflächen.",
+        "Mitgelieferte SVG-Palette für passende Aktionen, Tooltips und sichtbare Zustände.",
+        "App-Logo öffnet das vollständige native Offline-Handbuch mit Produktbild und echten Screenshots.",
+        "Gemeinsame HTML-Inhaltsquelle und eingebetteter Fallback für einen allein kopierten Portable-Ordner.",
+        "Navigationsverlauf, Einstellungen und Beenden rechts; bestehende Funktionen bleiben erhalten."
+      ],
+      "en": [
+        "Fixed orange title and header colors in both themes; compact 28-pixel icon buttons.",
+        "Supplied SVG palette for matching actions, tooltips and visible interaction states.",
+        "The app logo opens the complete native offline manual with product art and actual screenshots.",
+        "Shared HTML content source and embedded fallback for a standalone Portable folder.",
+        "Navigation history, settings and exit on the right; existing functions preserved."
+      ],
+      "es": [
+        "Colores naranjas fijos en ambos temas; botones de iconos de 28 píxeles.",
+        "Paleta SVG proporcionada, ayudas y estados visibles.",
+        "El logotipo abre el manual nativo sin conexión con ilustración y capturas reales.",
+        "Fuente HTML compartida y alternativa integrada para la carpeta Portable independiente.",
+        "Historial, configuración y salir a la derecha; funciones existentes conservadas."
+      ],
+      "pt": [
+        "Cores laranja fixas nos dois temas; botões de ícones de 28 píxeis.",
+        "Paleta SVG fornecida, dicas e estados visíveis.",
+        "O logótipo abre o manual nativo offline com ilustração e capturas reais.",
+        "Fonte HTML partilhada e alternativa incorporada para a pasta Portable independente.",
+        "Histórico, definições e sair à direita; funções existentes preservadas."
+      ],
+      "fr": [
+        "Couleurs orange fixes dans les deux thèmes ; boutons d’icônes de 28 pixels.",
+        "Palette SVG fournie, infobulles et états visibles.",
+        "Le logo ouvre le manuel natif hors ligne avec illustration et captures réelles.",
+        "Source HTML commune et solution intégrée pour le dossier Portable seul.",
+        "Historique, paramètres et quitter à droite ; fonctions existantes conservées."
+      ]
+    }
+  },
+  {
+    "Version": "0.10.1.0",
+    "BuildTime": "2026-10-18 03:50 [CEST]",
+    "Notes": {
+      "en": [
+        "First-start introduction with language selector, operation and system requirements; remembered in JSON.",
+        "Unknown configuration fields are preserved; unreadable settings are backed up before replacement.",
+        "Local instance requests have time and length limits; scan options are captured per scan.",
+        "Existing ZIP archives are preserved; publication refuses name collisions."
+      ],
+      "de": [
+        "Einführung beim ersten Start mit Sprachauswahl, Bedienung und Voraussetzungen; in JSON gespeichert.",
+        "Unbekannte Einstellungsfelder bleiben erhalten; unlesbare Einstellungen werden vor Ersetzen gesichert.",
+        "Lokale Instanzanfragen haben Zeit- und Längenlimits; Scanoptionen werden pro Scan festgehalten.",
+        "Vorhandene ZIP-Archive bleiben erhalten; Veröffentlichung lehnt Namenskollisionen ab."
+      ],
+      "es": [
+        "Introducción inicial con idioma, uso y requisitos; guardada en JSON.",
+        "Se conservan campos desconocidos y se respaldan ajustes ilegibles antes de sustituirlos.",
+        "Límites de tiempo y longitud para solicitudes locales; opciones fijadas por análisis.",
+        "Los ZIP existentes se conservan; se rechazan nombres duplicados."
+      ],
+      "pt": [
+        "Introdução inicial com idioma, utilização e requisitos; guardada em JSON.",
+        "Campos desconhecidos preservados e cópia dos ajustes ilegíveis antes da substituição.",
+        "Limites de tempo e tamanho nas mensagens locais; opções fixas por análise.",
+        "ZIP existentes preservados; nomes duplicados recusados."
+      ],
+      "fr": [
+        "Introduction au premier démarrage avec langue, utilisation et configuration ; mémorisée en JSON.",
+        "Champs inconnus conservés et sauvegarde des paramètres illisibles avant remplacement.",
+        "Limites de durée et longueur des requêtes locales ; options fixées par analyse.",
+        "ZIP existants conservés ; publication refusée en cas de nom identique."
+      ]
+    }
+  },
+  {
+    "Notes": {
+      "de": [
+        "Orange Titel- und Kopfleiste, 48-Pixel-Vektorlogo und globale Aktionen rechts.",
+        "Vierteilige Versionsnummer und gemeinsamer Buildzeitpunkt in Europe/Berlin.",
+        "Offline-Anleitung mit echten Oberflächenaufnahmen und gekennzeichneter Produktillustration.",
+        "Geprüftes Release-Paar mit Prüfsummen; private Entwicklungshistorie separat."
+      ],
+      "en": [
+        "Orange title and header bars, a 48-pixel vector logo and global actions on the right.",
+        "Four-part version and consistent Europe/Berlin build timestamp.",
+        "Offline manual with actual interface captures and a labeled product illustration.",
+        "Release archives verified with checksums."
+      ],
+      "es": [
+        "Barras de título y cabecera naranjas, logotipo vectorial de 48 píxeles y acciones globales a la derecha.",
+        "Versión de cuatro partes y fecha de compilación coherente en Europe/Berlin.",
+        "Manual sin conexión con capturas reales e ilustración de producto identificada.",
+        "Dos archivos verificados con sumas de comprobación; historial privado separado."
+      ],
+      "pt": [
+        "Barras de título e cabeçalho laranja, logótipo vetorial de 48 píxeis e ações globais à direita.",
+        "Versão de quatro partes e data de compilação coerente em Europe/Berlin.",
+        "Manual offline com capturas reais e ilustração de produto identificada.",
+        "Dois arquivos verificados com somas de verificação; histórico privado separado."
+      ],
+      "fr": [
+        "Barres de titre et d’en-tête orange, logo vectoriel de 48 pixels et actions globales à droite.",
+        "Version à quatre composants et date de compilation cohérente en Europe/Berlin.",
+        "Manuel hors ligne avec captures réelles et illustration de produit identifiée.",
+        "Deux archives vérifiées avec sommes de contrôle ; historique privé séparé."
+      ]
+    },
+    "Version": "0.10.0.0",
+    "BuildTime": "2026-10-18 03:07 [CEST]"
+  }
+]
