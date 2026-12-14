@@ -50,6 +50,20 @@ Always review changes in the clean public checkout before pushing. Run `git conf
 
 Use Inno Setup 7.1.1 to build the installer from a verified `Build.ps1` output. Run `pwsh -NoProfile -File ./Source/Release/Build-Installer.ps1 -AppDirectory <build-dir> -CompilerPath <ISCC.exe> -OutputDirectory <dir>`.
 
+## Privacy
+
+Scans and settings stay on the device. Checking for updates contacts GitHub for public release information. The update request does not include scanned paths or files.
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+Code signing for tka-DiskMap has been applied for with SignPath Foundation; until it is approved, the downloads are not code-signed. Once it is, only the installer and the program files built from this repository by GitHub Actions are signed, and every release signing is approved manually.
+
+- **Committers and reviewers:** [7081k472](https://github.com/7081k472)
+- **Approvers:** [7081k472](https://github.com/7081k472) (owner)
+- **Privacy:** tka-DiskMap transfers no information to other networked systems except as described under [Privacy](#privacy).
+
 ## License
 
 See [LICENSE](LICENSE) for DiskMap and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for bundled components.
