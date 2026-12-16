@@ -18,7 +18,7 @@ internal sealed class GitHubUpdates(HttpClient client,string repository)
         Regex.IsMatch(value,@"\A[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9][A-Za-z0-9_.-]{0,99}\z")
         && !value.EndsWith(".git",StringComparison.OrdinalIgnoreCase);
 
-    internal async Task<DiskMapRelease?> CheckAsync(Version current,CancellationToken cancel)
+    internal async Task<DiskMapRelease?> CheckAsync(Version current,CancellationToken cancel, bool installed = false)
     {
         if(!IsRepository(repository))throw new InvalidOperationException("GitHub repository is not configured.");
         using var request=new HttpRequestMessage(HttpMethod.Get,$"https://api.github.com/repos/{repository}/releases/latest");
@@ -37,15 +37,21 @@ internal sealed class GitHubUpdates(HttpClient client,string repository)
             throw new InvalidDataException("The release tag must contain four version components.");
         if(version<=current)return null;
 
-        var zipPattern=$@"\Atka-DiskMap-{Regex.Escape(tag)}-[0-9]{{8}}-[0-9]{{4}}-CE(?:S)?T-win-x64\.zip\z";
-        var assets=(release.Assets??[]).Where(asset=>asset.Name is not null && Regex.IsMatch(asset.Name,zipPattern)).ToArray();
-        if(assets.Length!=1)throw new InvalidDataException("Expected one portable Windows x64 ZIP.");
+        string standardName = $"tka-DiskMap-{tag}-{(installed ? "Setup-x64.exe" : "Portable-x64.zip")}";
+        var files = release.Assets ?? [];
+        var assets = files.Where(asset => asset.Name == standardName).ToArray();
+        if (assets.Length == 0 && !installed)
+        {
+            var legacy = $@"\Atka-DiskMap-{Regex.Escape(tag)}-[0-9]{{8}}-[0-9]{{4}}-CE(?:S)?T-win-x64\.zip\z";
+            assets = files.Where(asset => Regex.IsMatch(asset.Name ?? "", legacy)).ToArray();
+        }
+        if (assets.Length != 1) throw new InvalidDataException("Expected one Windows x64 release asset.");
         var file=assets[0];
         if(file.Size<=0||file.Size>MaxZipBytes||!Regex.IsMatch(file.Digest??"", @"\Asha256:[0-9a-fA-F]{64}\z")
             || !Uri.TryCreate(file.Url,UriKind.Absolute,out var url) || !IsHttps(url,"github.com")
             || !url.AbsolutePath.Equals($"/{repository}/releases/download/{tag}/{file.Name}",StringComparison.OrdinalIgnoreCase)
             || url.Query.Length!=0 || url.Fragment.Length!=0)
-            throw new InvalidDataException("The portable ZIP has invalid GitHub metadata.");
+            throw new InvalidDataException("The release file has invalid GitHub metadata.");
 
         string notes=release.Body??"";
         return new(version,notes.Length<=12000?notes:notes[..12000],file.Name!,url,file.Size,Convert.FromHexString(file.Digest![7..]));
@@ -59,7 +65,7 @@ internal sealed class GitHubUpdates(HttpClient client,string repository)
         {
             using var response=await GetDownloadAsync(release.DownloadUri,cancel);
             if(response.Content.Headers.ContentLength is long length && length!=release.Length)
-                throw new InvalidDataException("Unexpected ZIP length.");
+                throw new InvalidDataException("Unexpected download length.");
             using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
             await using(var content=await response.Content.ReadAsStreamAsync(cancel))
             await using(var output=new FileStream(temporary,FileMode.CreateNew,FileAccess.Write,FileShare.None,65536,true))
@@ -70,7 +76,7 @@ internal sealed class GitHubUpdates(HttpClient client,string repository)
                 while((read=await content.ReadAsync(buffer,cancel))!=0)
                 {
                     total+=read;
-                    if(total>release.Length)throw new InvalidDataException("Unexpected ZIP length.");
+                    if(total>release.Length)throw new InvalidDataException("Unexpected download length.");
                     hash.AppendData(buffer.AsSpan(0,read));
                     await output.WriteAsync(buffer.AsMemory(0,read),cancel);
                 }

@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>tka-DiskMap</AssemblyName><RootNamespace>Scanner</RootNamespace>
-    <Version>0.11.13.1</Version>
+    <Version>0.11.15.0</Version>
     <GitHubRepository Condition="'$(GitHubRepository)' == ''">7081k472/tka-DiskMap</GitHubRepository>
     <BuildTimestamp Condition="'$(BuildTimestamp)' == ''">unreleased</BuildTimestamp>
     <Product>tka-DiskMap</Product>
@@ -25,7 +25,7 @@
   <ItemGroup><EmbeddedResource Include="Assets\FunctionIcons\**\*.svg"/><EmbeddedResource Include="..\ManualFallback\**\*" LogicalName="Manual/%(RecursiveDir)%(Filename)%(Extension)" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="Notices\*.txt"/></ItemGroup>
   <ItemGroup><AssemblyMetadata Include="BuildTimestamp" Value="$(BuildTimestamp)" /><AssemblyMetadata Include="GitHubRepository" Value="$(GitHubRepository)" /></ItemGroup>
-  <ItemGroup><EmbeddedResource Include="Changelog.txt" /><EmbeddedResource Include="..\design\tka\tokens\tka.tokens.json" LogicalName="Scanner.DesignTokens.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="..\design\tka\tokens\tka.tokens.json" LogicalName="Scanner.DesignTokens.json" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="Assets/chart-palette.json" LogicalName="Scanner.ChartPalette.json" /><EmbeddedResource Include="Translations.json" LogicalName="Scanner.Translations.json" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="..\ReleaseNotes.json" LogicalName="Scanner.ReleaseNotes.json" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="..\ReleaseHistory.json" LogicalName="Scanner.ReleaseHistory.json" /></ItemGroup>

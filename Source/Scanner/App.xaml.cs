@@ -11,15 +11,44 @@ public partial class App : Application
 {
 
 
+    private Mutex? installerMutex;
+
     public ConfigStore Store { get; private set; } = null!;
     public bool IsTest { get; private set; }
+    internal bool DemoScreenshots { get; private set; }
+
+    internal static string DisplayPath(string path)
+    {
+        if (Current is not App { DemoScreenshots: true } app || !Path.IsPathFullyQualified(path)) return path;
+        string relative = Path.GetRelativePath(app.Store.BaseDirectory, path);
+        return relative == ".." || relative.StartsWith(@"..\", StringComparison.Ordinal) || Path.IsPathFullyQualified(relative)
+            ? path : Path.Combine(@"C:\DiskMap examples\Project library and sample documents\Archive and reference material", relative);
+    }
 
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
+        if (e.Args.FirstOrDefault() == "--apply-update")
+        {
+            try { ApplyUpdate.Run(e.Args); }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or ArgumentException or FormatException or InvalidOperationException or System.ComponentModel.Win32Exception or System.Text.Json.JsonException)
+            {
+                if (e.Args.Length == 9) UiLocalization.Apply(e.Args[8]);
+                MessageBox.Show(Texts.T("Das Update konnte nicht installiert werden.") + "\n\n" + ex.Message,
+                    "tka-DiskMap", MessageBoxButton.OK, MessageBoxImage.Warning);
+                Shutdown(1);
+                return;
+            }
+            Shutdown();
+            return;
+        }
+        bool installed = ApplyUpdate.IsInstalled(AppContext.BaseDirectory);
+        if (installed) installerMutex = new Mutex(false, ApplyUpdate.AppMutex);
         EventManager.RegisterClassHandler(typeof(FrameworkElement),FrameworkElement.LoadedEvent,new RoutedEventHandler((sender,_)=>TextScaling.ApplyElement((DependencyObject)sender)));
         KeyboardTooltips.Register();
         IsTest = e.Args.Contains("--ui-test");
+        if (!IsTest) ApplyUpdate.RemoveFinishedHelpers();
+        DemoScreenshots = IsTest && e.Args.Contains("--demo-screenshots");
         DispatcherUnhandledException += (_, error) =>
         {
             if(IsTest)
@@ -36,7 +65,8 @@ public partial class App : Application
         };
         var testDirectoryIndex = Array.IndexOf(e.Args, "--test-config-dir");
         var configDirectory = IsTest && testDirectoryIndex >= 0 && testDirectoryIndex + 1 < e.Args.Length
-            ? e.Args[testDirectoryIndex + 1] : AppContext.BaseDirectory;
+            ? e.Args[testDirectoryIndex + 1]             : installed ? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "tka-DiskMap")
+                        : AppContext.BaseDirectory;
         Store = new(configDirectory, Path.GetFileNameWithoutExtension(Environment.ProcessPath!)); Store.Load();
         TextScaling.Profile=Store.Config.FontSize;
         UiLocalization.Apply(Store.Config.Language);
@@ -71,6 +101,12 @@ public partial class App : Application
             else if (Store.Config.ScanOnStartup && Store.Config.StartupFolder is { } startup) _ = window.StartWithCacheAsync(startup);
             else if(Store.Config.CacheLastScan) _=window.RestoreLastScanAsync();
         }
+    }
+
+    protected override void OnExit(ExitEventArgs e)
+    {
+        installerMutex?.Dispose();
+        base.OnExit(e);
     }
 
     private async Task RunInstanceProbeAsync(string[] args,MainWindow window)

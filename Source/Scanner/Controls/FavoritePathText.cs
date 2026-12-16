@@ -19,7 +19,7 @@ public sealed class FavoritePathText:TextBlock
  private void UpdatePath()
  {
   if(!IsInitialized)return;
-  string path=Value??"";fullPathTip.Text=path;ToolTip=fullPathTip;AutomationProperties.SetName(this,path);
+  string path=App.DisplayPath(Value??"");fullPathTip.Text=path;ToolTip=fullPathTip;AutomationProperties.SetName(this,path);
   double width=ActualWidth;
   if(width<=1||path.Length==0){if(Text!=path)Text=path;return;}
   double Measure(string text)=>new FormattedText(text,CultureInfo.CurrentCulture,FlowDirection.LeftToRight,new Typeface(FontFamily,FontStyle,FontWeight,FontStretch),Math.Max(1,FontSize),Brushes.Black,VisualTreeHelper.GetDpi(this).PixelsPerDip).WidthIncludingTrailingWhitespace;

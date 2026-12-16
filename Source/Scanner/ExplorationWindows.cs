@@ -26,7 +26,7 @@ internal sealed class FileDetailsWindow:Window
     internal FileDetailsWindow(Window owner,ScanNode node)
     {
         var panel=FeatureWindow.Setup(this,owner,"Dateidetails & Vorschau");
-        var info=node.FullPath+"\n"+Texts.T("Dateigröße")+": "+SizeText.Format(node.LogicalBytes)+"\n"+Texts.T("Auf Datenträger")+": "+SizeText.Format(node.AllocatedBytes)+"\n"+Texts.T("Geändert")+": "+(node.ModifiedUtc?.ToLocalTime().ToString("yyyy-MM-dd HH:mm")??"—")+"\n"+Texts.T("Dateityp")+": "+Path.GetExtension(node.Name);
+        var info=App.DisplayPath(node.FullPath)+"\n"+Texts.T("Dateigröße")+": "+SizeText.Format(node.LogicalBytes)+"\n"+Texts.T("Auf Datenträger")+": "+SizeText.Format(node.AllocatedBytes)+"\n"+Texts.T("Geändert")+": "+(node.ModifiedUtc?.ToLocalTime().ToString("yyyy-MM-dd HH:mm")??"—")+"\n"+Texts.T("Dateityp")+": "+Path.GetExtension(node.Name);
         FeatureWindow.Note(panel,info);
         var host=new ScrollViewer{VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled};panel.Children.Add(host);
         try
@@ -50,12 +50,12 @@ internal sealed class FileDetailsWindow:Window
 
 internal sealed class CollectionWindow:Window
 {
-    private readonly List<ScanNode> entries;
+    private readonly System.Collections.ObjectModel.ObservableCollection<ScanNode> entries;
     private readonly ListBox list=new(){SelectionMode=SelectionMode.Extended};
     private readonly TextBlock summary;
     private readonly SizeMetric metric;
     private readonly Button delete;
-    internal CollectionWindow(Window owner,List<ScanNode> collection,SizeMetric mode,Func<Task> refresh)
+    internal CollectionWindow(Window owner,System.Collections.ObjectModel.ObservableCollection<ScanNode> collection,SizeMetric mode,Func<Task> refresh)
     {
         entries=collection;metric=mode;var panel=FeatureWindow.Setup(this,owner,"Aufräumsammlung",760);
         FeatureWindow.Note(panel,Texts.T("Nur vorgemerkt: Dateien bleiben unverändert, bis du die Sammlung ausdrücklich in den Papierkorb verschiebst. Die Summe ist kein garantierter freigebbarer Speicher."));
@@ -85,7 +85,7 @@ internal sealed class CollectionWindow:Window
         };
         list.ItemTemplate=(DataTemplate)System.Windows.Markup.XamlReader.Parse("""<DataTemplate xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"><StackPanel ToolTip="{Binding Label}" Margin="0,0,8,4"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="{Binding Node.Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/><TextBlock Grid.Column="1" Text="{Binding Size}" FontWeight="SemiBold" Margin="8,0,0,0"/></Grid><TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" FontSize="12"/></StackPanel></DataTemplate>""");list.ToolTip=Texts.T("Einträge auswählen, um sie aus der Sammlung zu entfernen oder anzusehen.");panel.Children.Add(list);Update();
     }
-    private void Update(){list.ItemsSource=entries.Select(n=>new CollectionRow(n,n.FullPath,SizeText.Format(n.Bytes(metric)))).ToArray();summary.Text=Texts.F("{0:N0} Einträge · {1}",entries.Count,SizeText.Format(entries.Aggregate(0L,(sum,n)=>ScanNode.Add(sum,n.Bytes(metric)))));delete.IsEnabled=entries.Count>0;}
+    private void Update(){list.ItemsSource=entries.Select(n=>new CollectionRow(n,App.DisplayPath(n.FullPath),SizeText.Format(n.Bytes(metric)))).ToArray();summary.Text=Texts.F("{0:N0} Einträge · {1}",entries.Count,SizeText.Format(entries.Aggregate(0L,(sum,n)=>ScanNode.Add(sum,n.Bytes(metric)))));delete.IsEnabled=entries.Count>0;}
     internal static void Validate(ScanNode node)
     {
         string full=Path.GetFullPath(node.FullPath),root=Path.GetPathRoot(full)!;

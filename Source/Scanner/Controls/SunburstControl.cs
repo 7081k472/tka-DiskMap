@@ -102,7 +102,7 @@ public sealed partial class SunburstControl : FrameworkElement
         LineIcon.DrawPaletteIcon(dc,"refresh",CenterReloadBounds,Brush("TextBrush"));
         dc.Pop();dc.Pop();
         dc.PushClip(new EllipseGeometry(center,inner-2,inner-2));
-        DrawCenterPath(dc, string.IsNullOrEmpty(root.FullPath) ? Scanner.Core.Texts.T("Dieser PC") : root.FullPath, inner);
+        DrawCenterPath(dc, string.IsNullOrEmpty(root.FullPath) ? Scanner.Core.Texts.T("Dieser PC") : App.DisplayPath(root.FullPath), inner);
         Text(dc, SizeText.Format(root.Bytes(metric)), 24, Brush("TextBrush"), center.Y, inner*1.9, FontWeights.SemiBold);
         Text(dc, Texts.F("{0:N0} Dateien", root.FileCount), 12, Brush("MutedBrush"), center.Y+TextScaling.Size(24)+InterfaceDensity.Space(8), inner*1.8);
         dc.Pop();

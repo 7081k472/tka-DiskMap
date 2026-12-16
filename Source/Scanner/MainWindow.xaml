@@ -11,26 +11,23 @@
   </Border>
  <Grid Background="{DynamicResource BackgroundBrush}">
   <Grid x:Name="WorkspaceGrid" Margin="8">
+   <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
    <Grid.ColumnDefinitions><ColumnDefinition x:Name="SidebarColumn" Width="310" MinWidth="180"/><ColumnDefinition Width="12"/><ColumnDefinition x:Name="DiagramColumn" Width="*" MinWidth="220"/></Grid.ColumnDefinitions>
    <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="12">
     <DockPanel>
-     <StackPanel x:Name="SidebarActions" DockPanel.Dock="Bottom" Margin="0,12,0,0">
-      <Button Click="InstalledApps_Click" Style="{StaticResource QuietButton}" ToolTip="{DynamicResource Ui1}" AutomationProperties.Name="{DynamicResource Ui1}" Margin="0,0,0,4" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="apps" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui1}"/></StackPanel></Button>
-      <Button Click="EmptyRecycle_Click" Style="{StaticResource QuietButton}" ToolTip="{DynamicResource Ui2}" AutomationProperties.Name="{DynamicResource Ui2}" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="trash" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui2}"/></StackPanel></Button>
-     </StackPanel>
      <ScrollViewer x:Name="SidebarScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
       <StackPanel>
        <StackPanel.Style><Style TargetType="StackPanel"><Setter Property="Margin" Value="0"/><Style.Triggers><DataTrigger Binding="{Binding ComputedVerticalScrollBarVisibility, ElementName=SidebarScroll}" Value="Visible"><Setter Property="Margin" Value="0,0,12,0"/></DataTrigger></Style.Triggers></Style></StackPanel.Style>
-       <Button x:Name="BrowseButton" Click="Browse_Click" Style="{StaticResource AccentButton}" ToolTip="{DynamicResource Ui5}" AutomationProperties.Name="{DynamicResource Ui5}" Margin="0,0,0,12" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="folder" Stroke="{DynamicResource OnBrandBrush}" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui5}"/></StackPanel></Button>
        <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="12" Margin="0,0,0,12">
         <StackPanel>
-         <Grid Margin="0,0,0,8"><design:SectionHeading Text="{DynamicResource Ui6}" VerticalAlignment="Center"/><Button HorizontalAlignment="Right" Style="{StaticResource IconButton}" Click="AddFavoriteFolder_Click" ToolTip="{DynamicResource Ui7}" AutomationProperties.Name="{DynamicResource Ui8}"><design:LineIcon Kind="addfolder" Width="20" Height="20"/></Button></Grid>
+         <Grid Margin="0,0,0,8"><design:SectionHeading Text="{DynamicResource Ui6}" VerticalAlignment="Center"/><Button HorizontalAlignment="Right" Style="{StaticResource IconButton}" Click="AddFavoriteFolder_Click" ToolTip="{DynamicResource Ui7}" AutomationProperties.Name="{DynamicResource Ui8}"><design:LineIcon Kind="starplus" Width="20" Height="20"/></Button></Grid>
          <ListBox x:Name="FavoritesList" SelectionChanged="Favorite_Selected">
           <ListBox.ItemTemplate><DataTemplate><StackPanel><StackPanel.ToolTip><TextBlock Text="{Binding Path}" TextWrapping="Wrap" MaxWidth="400"/></StackPanel.ToolTip><TextBlock Text="{Binding Name}" FontSize="13" FontWeight="Medium" TextTrimming="CharacterEllipsis"/><controls:FavoritePathText Value="{Binding Path}" FontFamily="{StaticResource UiFont}" FontSize="12" Style="{StaticResource MutedText}"/></StackPanel></DataTemplate></ListBox.ItemTemplate>
          </ListBox>
          <TextBlock x:Name="FavoritesEmpty" Text="{DynamicResource Ui9}" TextWrapping="Wrap" FontSize="12" Style="{StaticResource MutedText}" Margin="0,4,0,0"/>
         </StackPanel>
        </Border>
+       <Button x:Name="BrowseButton" Click="Browse_Click" Style="{StaticResource AccentButton}" ToolTip="{DynamicResource Ui5}" AutomationProperties.Name="{DynamicResource Ui5}" Margin="0,0,0,12" MinHeight="30"><StackPanel Orientation="Horizontal"><design:LineIcon Kind="folder" Stroke="{DynamicResource OnBrandBrush}" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Ui5}"/></StackPanel></Button>
        <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="12">
         <StackPanel>
          <design:SectionHeading Text="{DynamicResource Ui10}" Margin="0,0,0,8"/>
@@ -44,9 +41,9 @@
     </DockPanel>
    </Border>
    <GridSplitter x:Name="SidebarSplitter" Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Style="{StaticResource TkaSplitter}" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" ShowsPreview="False" Focusable="True" ToolTip="{DynamicResource ResizeColumnsLabel}" AutomationProperties.Name="{DynamicResource ResizeColumnsLabel}"/>
-   <Border x:Name="DiagramFrame" Grid.Column="2" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="10,12">
+   <Border x:Name="DiagramFrame" Grid.Column="2" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="10">
     <Grid>
-     <Grid.RowDefinitions><RowDefinition Height="Auto" MinHeight="30"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+     <Grid.RowDefinitions><RowDefinition Height="Auto" MinHeight="30"/><RowDefinition Height="*"/></Grid.RowDefinitions>
      <StackPanel x:Name="ExplorationPanel" Panel.ZIndex="1" HorizontalAlignment="Left" Width="{Binding ActualWidth, ElementName=Chart}">
       <Grid x:Name="DiagramToolbar"><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
       <Border Background="{DynamicResource ToolGroupBrush}" Padding="2" CornerRadius="8" HorizontalAlignment="Left"><WrapPanel x:Name="NavigationToolbar">
@@ -56,12 +53,12 @@
       </WrapPanel></Border>
       </Grid>
      </StackPanel>
-     <Grid x:Name="ChartWorkspace" Grid.RowSpan="2" Margin="0,0,0,12" SizeChanged="ChartWorkspace_SizeChanged">
+     <Grid x:Name="ChartWorkspace" Grid.RowSpan="2" SizeChanged="ChartWorkspace_SizeChanged">
       <Grid.ColumnDefinitions><ColumnDefinition x:Name="PlotColumn" Width="*"/><ColumnDefinition x:Name="DetailsDividerColumn" Width="12"/><ColumnDefinition x:Name="DetailsColumn" Width="286"/></Grid.ColumnDefinitions>
       <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition x:Name="DetailsRow" Height="0"/></Grid.RowDefinitions>
-      <controls:SunburstControl x:Name="Chart" Margin="0,42,0,0" NeutralFill="{DynamicResource DiagramNeutralBrush}" MinHeight="0" AutomationProperties.Name="{DynamicResource Ui23}"/>
+      <controls:SunburstControl x:Name="Chart" Margin="0,44,0,14" NeutralFill="{DynamicResource DiagramNeutralBrush}" MinHeight="0" AutomationProperties.Name="{DynamicResource Ui23}"/>
       <GridSplitter x:Name="DetailsSplitter" Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Style="{StaticResource TkaSplitter}" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" Focusable="True" ToolTip="{DynamicResource ResizeColumnsLabel}" AutomationProperties.Name="{DynamicResource ResizeColumnsLabel}"/>
-      <Border x:Name="FolderDetails" Grid.Column="2" Background="{Binding NeutralFill, ElementName=Chart}" BorderThickness="0" CornerRadius="4" Padding="8">
+      <Border x:Name="FolderDetails" Grid.Column="2" Background="{DynamicResource FolderDetailsBrush}" BorderThickness="0" CornerRadius="4" Padding="8">
        <DockPanel>
         <Border x:Name="DetailsHeader" DockPanel.Dock="Top" Margin="0,0,0,8" Padding="4"><StackPanel>
          <TextBlock x:Name="DetailsHeading" Text="{DynamicResource SubfoldersLabel}" FontSize="12" FontWeight="SemiBold" Margin="0,0,0,8"/>
@@ -78,22 +75,36 @@
        </DockPanel>
       </Border>
      </Grid>
-     <StackPanel x:Name="ScanFooter" Grid.Row="2">
-      <Grid x:Name="FooterRow" MinHeight="24"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-       <StackPanel x:Name="StatusInfoGroup" Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center" ClipToBounds="True" Margin="0,0,8,0">
+    </Grid>
+   </Border>
+     <StackPanel x:Name="ScanFooter" Grid.Row="1" Grid.ColumnSpan="3" Margin="0,6,0,0">
+      <Grid x:Name="FooterRow" MinHeight="24"><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition x:Name="FooterStatusColumn" Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+       <StackPanel x:Name="FooterActions" Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,12,0">
+        <Button x:Name="InstalledAppsButton" Click="InstalledApps_Click" Style="{StaticResource IconButton}" ToolTip="{DynamicResource Ui1}" AutomationProperties.Name="{DynamicResource Ui1}" Margin="0,0,4,0"><design:LineIcon Kind="apps" Width="20" Height="20"/></Button>
+        <Button x:Name="EmptyRecycleButton" Click="EmptyRecycle_Click" Style="{StaticResource IconButton}" ToolTip="{DynamicResource Ui2}" AutomationProperties.Name="{DynamicResource Ui2}" Margin="0,0,4,0"><design:LineIcon Kind="trash" Width="20" Height="20"/></Button>
+        <Button x:Name="CollectionButton" Click="Collection_Click" IsEnabled="False" ToolTipService.ShowOnDisabled="True">
+         <Button.Style>
+          <Style TargetType="Button" BasedOn="{StaticResource IconButton}">
+           <Style.Triggers>
+            <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.5"/></Trigger>
+           </Style.Triggers>
+          </Style>
+         </Button.Style>
+         <design:LineIcon Kind="collection" Width="20" Height="20"/>
+        </Button>
+       </StackPanel>
+       <StackPanel x:Name="StatusInfoGroup" Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" ClipToBounds="True" Margin="0,0,8,0">
         <Ellipse Width="8" Height="8" VerticalAlignment="Center"><Ellipse.Style><Style TargetType="Ellipse"><Setter Property="Fill" Value="{DynamicResource MutedBrush}"/><Style.Triggers><DataTrigger Binding="{Binding Visibility, ElementName=ScanProgressBar}" Value="Visible"><Setter Property="Fill" Value="{DynamicResource AccentBrush}"/></DataTrigger></Style.Triggers></Style></Ellipse.Style></Ellipse>
         <TextBlock x:Name="ScanStatus" Text="{DynamicResource Ui24}" FontFamily="{StaticResource UiFont}" FontSize="12" Style="{StaticResource MutedText}" VerticalAlignment="Center" Margin="8,0,0,0" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/>
         <Button x:Name="IssuesButton" Margin="8,0,0,0" FontWeight="Normal" Padding="0" ToolTip="{DynamicResource FurtherInfoLabel}" AutomationProperties.Name="{DynamicResource FurtherInfoLabel}" Click="Issues_Click" Visibility="Collapsed" Style="{StaticResource InfoLinkButton}"><TextBlock x:Name="InformationLabel" Text="{DynamicResource FurtherInfoLabel}" TextTrimming="CharacterEllipsis"/></Button>
        </StackPanel>
-       <WrapPanel x:Name="UpdateFooterTools" Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Center">
+       <WrapPanel x:Name="UpdateFooterTools" Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center">
         <Button x:Name="CheckUpdatesButton" Click="CheckUpdates_Click" Style="{StaticResource BuildLinkButton}" Content="{DynamicResource CheckUpdatesLabel}" ToolTip="{DynamicResource CheckUpdatesLabel}" AutomationProperties.Name="{DynamicResource CheckUpdatesLabel}" FontWeight="Normal" VerticalAlignment="Center"/>
         <Button x:Name="UpdateAvailableButton" Click="UpdateAvailable_Click" Style="{StaticResource BuildLinkButton}" Content="{DynamicResource UpdateAvailableLabel}" Foreground="{DynamicResource AccentTextBrush}" Visibility="Collapsed" VerticalAlignment="Center"/>
        <Button x:Name="VersionButton" Click="Changelog_Click" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource BuildLinkButton}" ToolTip="{DynamicResource ChangelogLabel}" AutomationProperties.Name="{DynamicResource BuildChangelogLabel}" Padding="0" FontWeight="Normal"><TextBlock x:Name="VersionLabel" FontFamily="{StaticResource UiFont}" FontSize="12" TextTrimming="CharacterEllipsis"/></Button>
        </WrapPanel>
       </Grid>
      </StackPanel>
-    </Grid>
-   </Border>
   </Grid>
   <ProgressBar x:Name="ScanProgressBar" VerticalAlignment="Bottom" Height="4" IsIndeterminate="True" Visibility="Collapsed"/>
  </Grid>

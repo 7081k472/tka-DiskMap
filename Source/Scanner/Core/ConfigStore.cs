@@ -107,6 +107,7 @@ public sealed class ConfigStore
         {
             try{acquired=gate.WaitOne(TimeSpan.FromSeconds(10));}catch(AbandonedMutexException){acquired=true;}
             if(!acquired)throw new IOException("Configuration is busy in another instance.");
+            Directory.CreateDirectory(BaseDirectory);
             var current=JsonSerializer.SerializeToNode(Config,JsonOptions)!.AsObject();var merged=(JsonObject)current.DeepClone();
             if(File.Exists(FilePath)&&LoadError is null)
             {

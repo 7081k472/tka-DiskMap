@@ -78,6 +78,10 @@ internal static class CarbonTheme
   new SolidColorBrush(Composite(Color.FromArgb(64,darker.R,darker.G,darker.B),Brush("SurfaceAltBrush").Color));
  neutral.Freeze();
  resources["DiagramNeutralBrush"]=neutral;
+ var details = SystemParameters.HighContrast ? neutral :
+  new SolidColorBrush(Composite(Color.FromArgb(dark ? (byte)6 : (byte)64, 255, 255, 255), neutral.Color));
+ details.Freeze();
+ resources["FolderDetailsBrush"]=details;
  resources["ToolGroupBrush"]=Brush("SurfaceAltBrush");
  resources["ToolHoverBrush"]=Brush("ActiveBrush");
  resources["ToolPressedBrush"]=Brush("BorderBrush");

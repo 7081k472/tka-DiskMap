@@ -1,22 +1,32 @@
 {
-  "de": [
-    "Die Fußzeile prüft auf neue stabile GitHub-Releases und zeigt verfügbare Updates neben der Versionsnummer an.",
-    "Das portable Update-ZIP wird nach SHA-256-Prüfung am gewählten Ort gespeichert."
-  ],
   "en": [
-    "The footer can check GitHub for newer stable releases and show available updates beside the build label.",
-    "The portable update ZIP is saved to the chosen location after SHA-256 verification."
+    "Reorganize the footer with Installed apps, Empty recycle bin and Cleanup collection. The collection is disabled until it has an entry.",
+    "Put Choose folder between Favorites and Drives, and add favorites with a star plus icon.",
+    "Lighten the details panel and align its top, bottom and right insets.",
+    "Install verified GitHub updates in the portable and installed editions while preserving preferences. Include the offline manual in both downloads."
+  ],
+  "de": [
+    "Installierte Apps, Papierkorb leeren und Aufräumsammlung stehen in der Fußzeile. Die Sammlung wird mit dem ersten Eintrag aktiv.",
+    "Die Ordnerauswahl steht zwischen Favoriten und Laufwerken. Ein Stern mit Plus fügt Favoriten hinzu.",
+    "Das Detailfeld ist etwas heller und hat oben, unten und rechts denselben Abstand.",
+    "Geprüfte GitHub-Updates lassen sich in der portablen und installierten Ausgabe einspielen. Einstellungen bleiben erhalten. Beide Downloads enthalten das Offline-Handbuch."
   ],
   "es": [
-    "La barra inferior busca versiones estables nuevas en GitHub y muestra las actualizaciones junto a la versión.",
-    "El ZIP de actualización se guarda tras comprobar su suma SHA-256."
+    "Las aplicaciones instaladas, la papelera y la colección de limpieza están en el pie. La colección se activa cuando contiene elementos.",
+    "El selector de carpetas está entre Favoritos y Unidades. Una estrella con un signo más añade favoritos.",
+    "El panel de detalles es más claro y tiene márgenes iguales arriba, abajo y a la derecha.",
+    "Las actualizaciones verificadas de GitHub conservan la configuración. Las dos descargas incluyen el manual sin conexión."
   ],
   "pt": [
-    "O rodapé procura versões estáveis no GitHub e mostra atualizações junto à versão.",
-    "O ZIP é guardado após verificar a soma SHA-256."
+    "As aplicações instaladas, a reciclagem e a coleção de limpeza estão no rodapé. A coleção fica ativa quando tem itens.",
+    "A seleção de pastas está entre Favoritos e Unidades. Uma estrela com um sinal de mais adiciona favoritos.",
+    "O painel de detalhes é mais claro e tem margens iguais em cima, em baixo e à direita.",
+    "As atualizações verificadas do GitHub preservam as definições. Ambas as transferências incluem o manual offline."
   ],
   "fr": [
-    "Le pied de page recherche les nouvelles versions stables sur GitHub et signale les mises à jour près de la version.",
-    "Le ZIP est enregistré après vérification de son empreinte SHA-256."
+    "Les applications installées, la corbeille et la collection de nettoyage figurent en bas de la fenêtre. La collection est active quand elle contient des éléments.",
+    "Le choix de dossier se trouve entre les favoris et les lecteurs. Une étoile avec un plus ajoute des favoris.",
+    "Le panneau de détails est plus clair et ses marges supérieure, inférieure et droite sont alignées.",
+    "Les mises à jour GitHub vérifiées conservent les réglages. Les deux téléchargements comprennent le manuel hors ligne."
   ]
 }

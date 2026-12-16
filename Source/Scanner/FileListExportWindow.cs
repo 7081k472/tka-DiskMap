@@ -37,7 +37,7 @@ internal sealed class FileListExportWindow:Window
         export.Content=Texts.T("Exportieren …");cancel.Content=Texts.T("Abbrechen");actions.Children.Add(export);actions.Children.Add(cancel);
         DockPanel.SetDock(status,Dock.Bottom);root.Children.Add(status);
         bodyScroll.Content=options;root.Children.Add(bodyScroll);options.Margin=new Thickness(0,0,4,0);
-        options.Children.Add(new TextBlock{Text=node.FullPath,TextWrapping=TextWrapping.Wrap,TextTrimming=TextTrimming.CharacterEllipsis,MaxHeight=36,FontWeight=FontWeights.SemiBold,Margin=new(0,0,0,8),ToolTip=node.FullPath});
+        options.Children.Add(new TextBlock{Text=App.DisplayPath(node.FullPath),TextWrapping=TextWrapping.Wrap,TextTrimming=TextTrimming.CharacterEllipsis,MaxHeight=36,FontWeight=FontWeights.SemiBold,Margin=new(0,0,0,8),ToolTip=node.FullPath});
         format.Items.Add("CSV (UTF-8)");format.Items.Add(Texts.T("Textdatei (UTF-8)"));Row("Format",format);
         foreach(string value in new[]{"Nur direkte Einträge","Alle Unterordner","Begrenzte Tiefe"})scope.Items.Add(Texts.T(value));Row("Umfang",scope);depthRow=Row("Maximale Tiefe",depth);scope.SelectionChanged+=(_,_)=>UpdateDepth();
         foreach(string value in new[]{"Basis: Pfad und Größe · sehr schnell","Standard: Endung und Änderungsdatum · schnell","Erweitert: Dateimetadaten · zusätzlicher Dateizugriff","Benutzerdefiniert"})preset.Items.Add(Texts.T(value));Row("Informationsumfang",preset);effort.SetResourceReference(TextBlock.ForegroundProperty,"MutedBrush");options.Children.Add(effort);

@@ -1,3 +1,4 @@
+using System.Collections.ObjectModel;
 using System.Globalization;
 using System.Windows;
 using System.Windows.Automation;
@@ -15,15 +16,15 @@ public partial class MainWindow
     private DateTimeOffset capturedAt=DateTimeOffset.Now;
     private bool scanExact;
     private readonly HashSet<ScanNode> expandedFolders=[];
-    private readonly List<ScanNode> collection=[];
+    private readonly ObservableCollection<ScanNode> collection=[];
     private readonly TextBox searchBox=new(){MinWidth=0,MinHeight=30,Height=30,Padding=new(6,0,6,0),VerticalContentAlignment=VerticalAlignment.Center};
     private readonly TextBox minimumBox=new(){MinWidth=0,MinHeight=30,Height=30,Padding=new(6,0,6,0),VerticalContentAlignment=VerticalAlignment.Center};
     private readonly Border searchPanel=new(){Margin=new(4,0,4,0),VerticalAlignment=VerticalAlignment.Center,Visibility=Visibility.Collapsed};
-    private readonly TextBlock collectionLabel=new();
+
     private readonly TextBlock snapshotLabel=new(){FontSize=12,TextWrapping=TextWrapping.Wrap};
     private readonly List<(Button Button,string Label)> explorationButtons=[];
     private readonly List<(TextBlock Text,Control Control,string Label)> filterLabels=[];
-    private Button radarButton=null!,mapButton=null!,mapRefresh=null!,collectionButton=null!,searchButton=null!;
+    private Button radarButton=null!,mapButton=null!,mapRefresh=null!,searchButton=null!;
     private SearchOptions CurrentSearch=>new(searchBox.Text,SearchOptions.TryMinimumMegabytes(minimumBox.Text,CultureInfo.CurrentCulture,out var bytes)?bytes:0);
     private Button searchReset=null!;
     private readonly ColumnDefinition minimumColumn=new();
@@ -38,7 +39,8 @@ public partial class MainWindow
     {
         radarButton=FeatureButton("Radaransicht","radar",()=>SetMapMode(false));mapButton=FeatureButton("Rechteckansicht","treemap",()=>SetMapMode(true));
         mapRefresh=FeatureButton("Aktuellen Ordner neu scannen (F5)","refresh",()=>_=RefreshCurrentAsync());mapRefresh.Visibility=Visibility.Collapsed;
-        collectionButton=FeatureButton("Aufräumsammlung","collection",ShowCollection,false);
+        collection.CollectionChanged += (_, _) => UpdateCollectionButton();
+        UpdateCollectionButton();
         searchButton=FeatureButton("Suche & Filter","search",()=>SetSearchVisible(searchPanel.Visibility!=Visibility.Visible));
         NavigationToolbar.Children.Insert(NavigationToolbar.Children.IndexOf(CancelButton),searchButton);
         mapRefresh.Opacity=.6;((LineIcon)mapRefresh.Content).SetResourceReference(LineIcon.StrokeProperty,"MutedBrush");
@@ -48,10 +50,7 @@ public partial class MainWindow
             ViewToolbar.Children.Add(button);
         }
         radarButton.Margin=new Thickness(0);
-        collectionButton.Style=(Style)FindResource("QuietButton");collectionButton.Margin=new Thickness(0,0,0,4);collectionButton.MinHeight=30;
-        var collectionContent=new StackPanel{Orientation=Orientation.Horizontal};
-        var collectionIcon=(LineIcon)collectionButton.Content;collectionButton.Content=null;collectionIcon.Margin=new Thickness(0,0,8,0);collectionContent.Children.Add(collectionIcon);collectionContent.Children.Add(collectionLabel);collectionButton.Content=collectionContent;
-        SidebarActions.Children.Insert(0,collectionButton);
+
         var filters=new Grid();filters.ColumnDefinitions.Add(new ColumnDefinition());filters.ColumnDefinitions.Add(minimumColumn);filters.ColumnDefinitions.Add(new ColumnDefinition{Width=GridLength.Auto});
         void Field(string label,TextBox control,int column)
         {
@@ -133,7 +132,7 @@ public partial class MainWindow
     {
         foreach(var (button,label) in explorationButtons){button.ToolTip=Texts.T(label);AutomationProperties.SetName(button,Texts.T(label));}
         foreach(var (text,control,label) in filterLabels){text.Text=Texts.T(label);control.ToolTip=Texts.T(label);AutomationProperties.SetName(control,Texts.T(label));}
-        collectionLabel.Text=Texts.T("Aufräumsammlung");
+        UpdateCollectionButton();
         UpdateSearchButton();UpdateSnapshotLabel();
     }
     private void UpdateSnapshotLabel()
@@ -179,14 +178,29 @@ public partial class MainWindow
     {
         if(archiveView||node.IsScanRoot||IsDriveRoot(node.FullPath))return;
         if(collection.Any(n=>IsSameOrBelow(node.FullPath,n.FullPath)))return;
-        collection.RemoveAll(n=>IsSameOrBelow(n.FullPath,node.FullPath));collection.Add(node);
-        collectionButton.ToolTip=Texts.F("Aufräumsammlung: {0:N0} Einträge",collection.Count);ScanStatus.Text=Texts.T("Zur Aufräumsammlung hinzugefügt");
+        foreach (var child in collection.Where(n => IsSameOrBelow(n.FullPath, node.FullPath)).ToArray())
+            collection.Remove(child);
+        collection.Add(node);
+        ScanStatus.Text=Texts.T("Zur Aufräumsammlung hinzugefügt");
     }
     private static bool IsSameOrBelow(string path,string parent)=>string.Equals(path,parent,StringComparison.OrdinalIgnoreCase)||path.StartsWith(Path.TrimEndingDirectorySeparator(parent)+Path.DirectorySeparatorChar,StringComparison.OrdinalIgnoreCase);
-    private void ShowCollection(){if(scanning)return;new CollectionWindow(this,collection,store.Config.SizeMetric,async()=>
+    private void UpdateCollectionButton()
     {
-        // Re-read only the active scan root after confirmed actions.
-        if(lastScanPath is not null)await StartScanAsync(lastScanPath);
-    }).ShowDialog();}
+        CollectionButton.IsEnabled = collection.Count > 0;
+        CollectionButton.ToolTip = collection.Count == 0
+            ? Texts.T("Aufräumsammlung")
+            : Texts.F("Aufräumsammlung: {0:N0} Einträge", collection.Count);
+        AutomationProperties.SetName(CollectionButton, Texts.T("Aufräumsammlung"));
+    }
+
+    private void Collection_Click(object sender, RoutedEventArgs e)
+    {
+        if (scanning || collection.Count == 0) return;
+        var dialog = new CollectionWindow(this, collection, store.Config.SizeMetric, async () =>
+        {
+            if (lastScanPath is not null) await StartScanAsync(lastScanPath);
+        });
+        dialog.ShowDialog();
+    }
     private void ShowFileDetails(ScanNode node)=>new FileDetailsWindow(this,node).ShowDialog();
 }

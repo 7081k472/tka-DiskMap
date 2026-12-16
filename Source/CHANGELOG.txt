@@ -1,0 +1,12 @@
+v0.11.15.0 2026-12-16 18:41 CET
+
+- Reorganize the footer with Installed apps, Empty recycle bin and Cleanup collection. The collection is disabled until it has an entry.
+- Put Choose folder between Favorites and Drives, and add favorites with a star plus icon.
+- Lighten the details panel and align its top, bottom and right insets.
+- Install verified GitHub updates in the portable and installed editions while preserving preferences. Include the offline manual in both downloads.
+
+
+v0.11.13.1 2026-12-12 11:10 CET
+
+- The footer can check GitHub for newer stable releases and show available updates beside the build label.
+- The portable update ZIP is saved to the chosen location after SHA-256 verification.

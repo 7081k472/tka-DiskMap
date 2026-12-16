@@ -1,59 +1,47 @@
+<img src="Source/Design/tka/assets/logos/classic/tka-DiskMap.svg" alt="" width="44" align="left">
+
 # tka-DiskMap
 
-A portable disk usage analyzer for Windows x64. See which folders take up the most space, then drill down in a radar chart or treemap.
+A portable disk usage analyzer for Windows. See which folders take up space and explore them in a radar chart or treemap.
 
-**[Download the latest Windows x64 release](https://github.com/7081k472/tka-DiskMap/releases/latest)**
+[![Latest release](https://img.shields.io/github/v/release/7081k472/tka-DiskMap)](https://github.com/7081k472/tka-DiskMap/releases/latest)
+![Platform: Windows x64](https://img.shields.io/badge/Windows-x64-blue)
+[![MIT license](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-## Screenshots
+![Radar overview in light mode](Source/ManualFallback/images/main-light.png)
 
-**Radar view in light mode**
+## Download
 
-![Radar chart showing folder sizes and a ranked list of subfolders](docs/radar.png)
+| Windows x64 download | How to use it |
+| --- | --- |
+| `tka-DiskMap-v<version>-Setup-x64.exe` | Recommended. Installs the app for all users and adds a Start menu entry. |
+| `tka-DiskMap-v<version>-Portable-x64.zip` | Extract to a writable folder and run `Portable/tka-DiskMap.exe`. Move the entire Portable folder to carry your settings and manual. |
 
-<details>
-<summary>Treemap in dark mode</summary>
-
-![Treemap showing folder sizes as nested rectangles in dark mode](Source/ManualFallback/images/treemap-dark.png)
-
-</details>
-
-Screenshots use sample folders and files.
+Use [the latest stable release](https://github.com/7081k472/tka-DiskMap/releases/latest). The application includes the .NET runtime. The installer and program are unsigned. Windows SmartScreen may show a warning when you first run either download.
 
 ## Features
 
-- Scan a drive or folder and see its largest subfolders at a glance.
-- Switch between radar and treemap views, or search and filter the scanned results.
-- Export file lists as CSV or plain text with optional metadata and checksums.
-- Click the app logo to open the offline manual.
+- Scan a local folder or drive and sort its largest contents.
+- Switch between radar and treemap views. Select a folder to see its immediate children.
+- Search scanned entries, preview supported files, and export file lists as CSV or text with optional metadata and hashes.
+- Review your cleanup collection before moving items to the Recycle Bin.
+- Check for updates in the footer. DiskMap verifies the download and preserves settings when installing it.
+- Click the app logo to open the [offline manual](Source/ManualFallback/index.html).
 
-## Run
-
-For a per-user installation, run the x64 Setup EXE from the release. It adds a Start menu shortcut and a Windows uninstall entry. Uninstall preserves your DiskMap settings. To run portably, extract the ZIP to a writable folder and run `tka-DiskMap.exe`. The app includes the .NET runtime. Keep `tka-DiskMap.json` next to the executable if you want to move your settings and relative favorites with the app.
-
-The app scans locally. Cleanup actions require your confirmation.
-
-## Build from source
-
-On Windows x64, open PowerShell 7 and run `pwsh -NoProfile -File ./Build.ps1`. The build downloads and checks the pinned .NET SDK if needed. It creates a self-contained executable and default configuration under `artifacts/`. The source includes the vector icons and embedded manual assets used by the app.
-
-## GitHub updates
-
-The check in the footer looks for the newest stable release. Downloading an available update saves the portable ZIP after verifying the SHA-256 digest published by GitHub. It leaves the running executable and settings alone.
-
-For a release build, run `pwsh -NoProfile -File ./Build.ps1 -GitHubRepository 7081k472/tka-DiskMap -Package` with the actual public repository. Tag releases as `v<version>` using all four version components. Attach one Windows x64 portable asset named `tka-DiskMap-v<version>-yyyyMMdd-HHmm-CET-win-x64.zip` or use `CEST` when applicable. The app uses the digest from GitHub release metadata.
-
-## Public release files
-
-The [public file inventory](Source/Release/public-files.txt) lists every path in the public Git tree. It includes buildable application source, documentation and example screenshots, licensing, and the scripts needed to build or check a release. The portable ZIP contains the app, empty default settings, and licensing notices. The optional x64 setup installs the same app.
-
-Always review changes in the clean public checkout before pushing. Run `git config core.hooksPath .github/hooks` once per checkout to enable the pre-push file check for `origin`. Review new paths and public assets before updating the inventory. Check the release ZIP before upload with `pwsh -NoProfile -File ./Source/Release/Test-PublicRelease.ps1 -PortableZip <zip>`. Keep the private project, user settings, scans, exports, and development notes outside the public checkout.
-
-Use Inno Setup 7.1.1 to build the installer from a verified `Build.ps1` output. Run `pwsh -NoProfile -File ./Source/Release/Build-Installer.ps1 -AppDirectory <build-dir> -CompilerPath <ISCC.exe> -OutputDirectory <dir>`.
+| Screen | Screen |
+| --- | --- |
+| ![Radar in dark mode](Source/ManualFallback/images/main-dark.png) · Radar in dark mode | ![Treemap in dark mode](Source/ManualFallback/images/treemap-dark.png) · Treemap in dark mode |
+| ![Search results](Source/ManualFallback/images/search-results.png) · Search results | ![Export options](Source/ManualFallback/images/export-options.png) · Export options |
+| ![Appearance settings](Source/ManualFallback/images/settings.png) · Settings | ![File preview](Source/ManualFallback/images/file-preview.png) · File preview |
 
 ## Privacy
 
-Scans and settings stay on the device. Checking for updates contacts GitHub for public release information. The update request does not include scanned paths or files.
+Scans, previews, favorites and settings stay on the device. Checking for updates contacts GitHub for public release information. The update request does not include scanned paths or files.
+
+## Build from source
+
+On Windows x64 with PowerShell 7, run `pwsh -NoProfile -File ./Source/Build.ps1`. The build restores the pinned .NET SDK and builds the application. Review recent changes in the [changelog](Source/CHANGELOG.txt).
 
 ## License
 
-See [LICENSE](LICENSE) for DiskMap and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for bundled components.
+[MIT](LICENSE) · [Bundled component notices](Source/THIRD-PARTY-NOTICES.md)

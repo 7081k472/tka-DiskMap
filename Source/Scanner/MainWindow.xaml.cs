@@ -64,7 +64,7 @@ public partial class MainWindow : Window
         };
         SourceInitialized += (_, _) => SetNativeTheme();
         Closing += Window_Closing;
-        FooterRow.SizeChanged+=(_,_)=>UpdateFooterLayout();UpdateFooterTools.SizeChanged+=(_,_)=>UpdateFooterLayout();IssuesButton.SizeChanged+=(_,_)=>UpdateFooterLayout();IssuesButton.IsVisibleChanged+=(_,_)=>UpdateFooterLayout();
+        FooterRow.SizeChanged+=(_,_)=>UpdateFooterLayout();StatusInfoGroup.SizeChanged+=(_,_)=>UpdateFooterLayout();UpdateFooterTools.SizeChanged+=(_,_)=>UpdateFooterLayout();IssuesButton.SizeChanged+=(_,_)=>UpdateFooterLayout();IssuesButton.IsVisibleChanged+=(_,_)=>UpdateFooterLayout();
         Loaded += async (_, _) =>
         {
             ApplyStartupLayout();
@@ -78,7 +78,9 @@ public partial class MainWindow : Window
     internal string? CurrentScanPath=>result?.Root.FullPath;
     private async Task LoadDrivesAsync()
     {
-        drives = await Task.Run(() => DriveInfo.GetDrives().Select(d =>
+        drives = App.Current is App { DemoScreenshots: true }
+            ? [new DriveChoice(@"C:\", "C: (Example drive)", 512L << 30, 280L << 30, DriveType.Fixed)]
+            : await Task.Run(() => DriveInfo.GetDrives().Select(d =>
         {
             try { return d.IsReady ? new DriveChoice(d.RootDirectory.FullName, string.IsNullOrWhiteSpace(d.VolumeLabel) ? d.Name.TrimEnd('\\') : $"{d.Name.TrimEnd('\\')} ({d.VolumeLabel})", d.TotalSize, d.AvailableFreeSpace, d.DriveType) : null; }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { return null; }
@@ -234,10 +236,10 @@ public partial class MainWindow : Window
     {
         if(FooterRow is null||FooterRow.ActualWidth<=0)return;
         double width=FooterRow.ActualWidth;
-        UpdateFooterTools.MaxWidth=Math.Max(1,width-InterfaceDensity.Space(22));
+        UpdateFooterTools.MaxWidth=Math.Max(1,width-FooterActions.ActualWidth-InterfaceDensity.Space(36));
         VersionLabel.MaxWidth=Math.Max(100,width*.45);InformationLabel.MaxWidth=Math.Max(70,width*.3);
         double info=IssuesButton.Visibility==Visibility.Visible?IssuesButton.ActualWidth:0;
-        ScanStatus.MaxWidth=Math.Max(0,width-UpdateFooterTools.ActualWidth-info-InterfaceDensity.Space(32));
+        ScanStatus.MaxWidth=Math.Max(0,FooterStatusColumn.ActualWidth-info-InterfaceDensity.Space(32));
         VersionButton.ToolTip=BuildInfo.Display+"\n"+Texts.T("Changelog anzeigen");
     }
     private void SystemPreferenceChanged(object sender, UserPreferenceChangedEventArgs e) => Dispatcher.BeginInvoke(()=> {if(!closed)ApplyTheme();});
@@ -603,7 +605,11 @@ public partial class MainWindow : Window
                 {
                     var peer=System.Windows.Automation.Peers.UIElementAutomationPeer.CreatePeerForElement(firstRow);
                     if(peer is null||peer.GetName()!=rows[0].AccessibleName)throw new InvalidOperationException("Folder row automation name failed");
-                    if(rows.Any(row=>row.Fill!=CarbonTheme.Brush(Chart.ColorKey(row.Node))||Math.Abs(row.SharePercent-row.Node.Bytes(store.Config.SizeMetric)*100d/result.Root.Bytes(store.Config.SizeMetric))>1e-8))throw new InvalidOperationException("List colors/size bars do not match diagram data");
+                    var displayedRows = FolderDetailsList.Items.Cast<FolderDetail>().ToArray();
+                    if (displayedRows.Any(row => row.Fill is not SolidColorBrush fill ||
+                        fill.Color != CarbonTheme.Brush(Chart.ColorKey(row.Node)).Color ||
+                        Math.Abs(row.SharePercent - row.Node.Bytes(store.Config.SizeMetric) * 100d / result.Root.Bytes(store.Config.SizeMetric)) > 1e-8))
+                        throw new InvalidOperationException("List colors/size bars do not match diagram data");
                     var context=detailsNode;var source=FolderDetailsList.ItemsSource;
                     firstRow.RaiseEvent(new MouseEventArgs(Mouse.PrimaryDevice,0){RoutedEvent=UIElement.MouseEnterEvent});
                     if(Chart.LinkedHighlightedNode!=rows[0].Node||detailsNode!=context||FolderDetailsList.ItemsSource!=source)throw new InvalidOperationException("List hover failed or changed folder context");
@@ -743,7 +749,7 @@ public partial class MainWindow : Window
                 preview.ShowPageForTest(4);
                 preview.ScrollSettingsToEnd();await Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ApplicationIdle);
                 SaveVisual((FrameworkElement)preview.Content,Path.Combine(output,"settings-about-"+theme+".png"));
-                if(!Changelog.Text.Contains("PRECISION CARBON FLAT V2"))throw new InvalidOperationException("Changelog resource missing");
+                if(!Changelog.Text.Contains("v0.11.13.1 ",StringComparison.Ordinal) || Changelog.Text.Contains("PRECISION CARBON FLAT V2",StringComparison.Ordinal))throw new InvalidOperationException("Changelog contains incorrect release history");
                 var changes=preview.CreateChangelogWindow();changes.Show();
                 await Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ApplicationIdle);
                 SaveVisual((FrameworkElement)changes.Content,Path.Combine(output,"changelog-"+theme+".png"));changes.Close();preview.Close();
@@ -808,7 +814,7 @@ public partial class MainWindow : Window
             store.Config.ColorScheme="classic";ApplyTheme();
             await TestExplorationAsync(output);
             await TestTypographyAsync(output);
-            if(FolderDetails.BorderThickness!=new Thickness(0)||FolderDetails.Background!=Chart.NeutralFill||Chart.NeutralFill!=CarbonTheme.Brush("DiagramNeutralBrush"))throw new InvalidOperationException("Detail column gray surface or border failed");
+            if(FolderDetails.BorderThickness!=new Thickness(0)||FolderDetails.Background!=CarbonTheme.Brush("FolderDetailsBrush")||Chart.NeutralFill!=CarbonTheme.Brush("DiagramNeutralBrush"))throw new InvalidOperationException("Detail column gray surface or border failed");
             File.WriteAllText(Path.Combine(output,"ui-result.json"),System.Text.Json.JsonSerializer.Serialize(new{passed=true,singleRowFooter=true,twoLineFavoritePaths=true,redundantPathRowRemoved=true,treemapRefreshAdjacent=true,appWideFontProfiles=true,unifiedTypography=true,bilingualTaskManual=true,treemap=true,expandableFolders=true,scanSearch=true,scanArchive=true,scanArchiveActionsRemoved=true,collection=true,textPreview=true,portableCache=true,renamedProduct=true,scanRoot=result.Root.FullPath,files=result.Root.FileCount,folders=result.Root.FolderCount,issues=result.Issues.Count,favorites=reload.Config.Favorites.Count,drives=drives.Count,navigation=true,currentFolderRescan=true,metrics=true,hoverFolderDetails=true,detailsSortedBySize=true,schemesPreserveScan=true,folderOnlyRings=true,leafFileList=true,responsiveChartSizing=true,schemeSettingsPersistence=true,keyboardFolderNavigation=true,textScaling200=true,narrowDetails=true,hoverPopup=true,tooltipsBothThemes=true,carbonTokensBothThemes=true,changelogBothThemes=true,settingsRendered=true,settingsSaved=true,languages=Texts.Languages,languageSwitchAndPersistence=true,headerDimensions=true,headerAccessibility=true,centerRescan=true,subtleReloadWatermark=true,compactScanInformation=true,startupWidth, startupHeight=originalHeight,startupSidebarWidth=sidebar,startupDetailsWidth=originalDetailsWidth,splitterDrag=true,resizeKeepsSidebar=true,restartResetsWidths=true,informationInVersionRow=true,versionClickChangelog=true,centeredChart=true,linkedListHighlight=true,proportionalBars=true,directFileSummary=true,chartColorCount=9,orderedTonalPalette=true,inheritedBranchColors=true,iconSize=20,iconButtonSize=28,iconBorder=0,nativeManual=true,embeddedManual=true,manualSources,svgPalette=true,nativeCaption=captionChecks,vectorLogoDpi=new[]{96,144,192},version=BuildInfo.Display},ConfigStore.JsonOptions));
         }
         catch(Exception ex){File.WriteAllText(Path.Combine(output,"ui-result.json"),System.Text.Json.JsonSerializer.Serialize(new{passed=false,error=ex.ToString()},ConfigStore.JsonOptions));Environment.ExitCode=1;}

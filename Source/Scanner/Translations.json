@@ -1939,5 +1939,10 @@
     "Error de descarga. Compruebe la conexión y el destino.",
     "Falha na transferência. Verifique a ligação e o destino.",
     "Téléchargement impossible. Vérifiez la connexion et le dossier de destination."
-  ]
+  ],
+  "Herunterladen und installieren …": ["Download and install…","Descargar e instalar…","Transferir e instalar…","Télécharger et installer…"],
+  "Schließe zuerst alle anderen DiskMap-Fenster.": ["Close all other DiskMap windows first.","Cierra primero las demás ventanas de DiskMap.","Fecha primeiro as outras janelas do DiskMap.","Fermez d’abord les autres fenêtres de DiskMap."],
+  "DiskMap wird für das Update geschlossen und anschließend neu geöffnet.": ["DiskMap will close for the update and reopen afterward.","DiskMap se cerrará para actualizarse y volverá a abrirse.","O DiskMap será fechado para atualizar e voltará a abrir.","DiskMap se fermera pour la mise à jour puis se rouvrira."],
+  "Das Update konnte nicht installiert werden.": ["The update could not be installed.","No se pudo instalar la actualización.","Não foi possível instalar a atualização.","La mise à jour n’a pas pu être installée."],
+  "Die Download-Datei stimmt nicht mit der Prüfsumme oder Größe überein.": ["The download did not match its checksum or size.","La descarga no coincide con su suma de verificación o tamaño.","A transferência não corresponde à soma de verificação ou ao tamanho.","Le téléchargement ne correspond pas à sa somme de contrôle ou à sa taille."]
 }

@@ -14,7 +14,25 @@ public partial class MainWindow
     {
         if(result is null)throw new InvalidOperationException("Missing scan fixture");
         store.Config.Language="en";store.Config.Theme="Light";RefreshLanguageUi();
-        if(searchPanel.Visibility!=Visibility.Collapsed||NavigationToolbar.Children.OfType<Button>().Count(b=>b.Visibility==Visibility.Visible)!=3||ViewToolbar.Children.Count!=3||collectionButton.Parent!=SidebarActions||SidebarActions.Children[0]!=collectionButton||SidebarActions.Children.Count!=3)throw new InvalidOperationException("Compact toolbar placement failed");
+        if(searchPanel.Visibility!=Visibility.Collapsed||NavigationToolbar.Children.OfType<Button>().Count(b=>b.Visibility==Visibility.Visible)!=3||ViewToolbar.Children.Count!=3)throw new InvalidOperationException("Compact toolbar placement failed");
+        if (!FooterActions.Children.Cast<Button>().SequenceEqual(new[] { InstalledAppsButton, EmptyRecycleButton, CollectionButton }) ||
+            CollectionButton.IsEnabled || CheckUpdatesButton.Parent != UpdateFooterTools || UpdateFooterTools.Parent != FooterRow)
+            throw new InvalidOperationException("Footer action placement or empty collection state failed");
+        if (!(FavoritesList.TranslatePoint(new Point(), SidebarScroll).Y < BrowseButton.TranslatePoint(new Point(), SidebarScroll).Y &&
+            BrowseButton.TranslatePoint(new Point(), SidebarScroll).Y < DrivesList.TranslatePoint(new Point(), SidebarScroll).Y))
+            throw new InvalidOperationException("Choose folder must be between Favorites and Drives");
+        if (Grid.GetColumn(FolderDetails) == 2)
+        {
+            var topLeft = FolderDetails.TranslatePoint(new Point(), DiagramFrame);
+            double right = DiagramFrame.ActualWidth - topLeft.X - FolderDetails.ActualWidth;
+            double bottom = DiagramFrame.ActualHeight - topLeft.Y - FolderDetails.ActualHeight;
+            if (Math.Abs(topLeft.Y - right) > 1 || Math.Abs(bottom - right) > 1)
+                throw new InvalidOperationException("The details pane must have equal top, bottom and right insets");
+        }
+        if (!SystemParameters.HighContrast &&
+            FolderDetails.Background is SolidColorBrush detailsFill && Chart.NeutralFill is SolidColorBrush neutralFill &&
+            detailsFill.Color.R <= neutralFill.Color.R)
+            throw new InvalidOperationException("The details pane must be lighter than the diagram remainder");
         if(explorationButtons.Any(b=>new[]{"Scan speichern","Scan öffnen","Scans vergleichen"}.Contains(b.Label)))throw new InvalidOperationException("Retired archive actions still present");
         searchButton.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));if(searchPanel.Visibility!=Visibility.Visible)throw new InvalidOperationException("Search icon did not open filters");searchButton.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));if(searchPanel.Visibility!=Visibility.Collapsed)throw new InvalidOperationException("Search icon did not close filters");
         if(ExplorationPanel.Children.Count!=1||searchPanel.Parent!=DiagramToolbar||Grid.GetColumn(searchPanel)!=1||ScanFooter.Children.Count!=1)throw new InvalidOperationException("Redundant path/footer row remains");
@@ -65,8 +83,9 @@ public partial class MainWindow
         await SnapshotAsync(Path.Combine(output,"saved-scan.png"));
         await StartScanAsync(original.Root.FullPath);if(archiveView)throw new InvalidOperationException("Fresh scan still read-only");
         branch=result!.Root.Children.First(n=>n.Name=="Projects");var nested=branch.Children.First(n=>n.IsDirectory);AddToCollection(nested);AddToCollection(branch);AddToCollection(nested);
-        if(collection.Count!=1||collection[0]!=branch)throw new InvalidOperationException("Collector double counted nested entries");
+        if(collection.Count!=1||collection[0]!=branch||!CollectionButton.IsEnabled)throw new InvalidOperationException("Collector double counted nested entries");
         var collector=new CollectionWindow(this,collection,store.Config.SizeMetric,()=>Task.CompletedTask);collector.Show();await Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ApplicationIdle);SaveVisual((FrameworkElement)collector.Content,Path.Combine(output,"collection.png"));collector.Close();collection.Clear();
+        if(CollectionButton.IsEnabled)throw new InvalidOperationException("Empty cleanup collection remained enabled");
         try{CollectionWindow.Validate(result.Root);throw new InvalidOperationException("Root delete accepted");}catch(IOException){}
         var file=result.Root.Descendants().First(n=>n.Name=="Notes.txt");var preview=new FileDetailsWindow(this,file);preview.Show();await Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ApplicationIdle);if(preview.PreviewKind!="text")throw new InvalidOperationException("Text preview failed");SaveVisual((FrameworkElement)preview.Content,Path.Combine(output,"file-preview.png"));preview.Close();
         var png=Path.Combine(output,"preview-input.png");var bitmap=new System.Windows.Media.Imaging.RenderTargetBitmap(160,100,96,96,System.Windows.Media.PixelFormats.Pbgra32);var visual=new DrawingVisual();using(var dc=visual.RenderOpen())dc.DrawRectangle(CarbonTheme.Brush("AccentBrush"),null,new Rect(0,0,160,100));bitmap.Render(visual);var encoder=new System.Windows.Media.Imaging.PngBitmapEncoder();encoder.Frames.Add(System.Windows.Media.Imaging.BitmapFrame.Create(bitmap));using(var image=File.Create(png))encoder.Save(image);var imageNode=new ScanNode("preview-input.png",false,path:png);var imagePreview=new FileDetailsWindow(this,imageNode);imagePreview.Show();if(imagePreview.PreviewKind!="image")throw new InvalidOperationException("Image preview failed");imagePreview.Close();

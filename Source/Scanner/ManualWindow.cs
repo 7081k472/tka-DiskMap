@@ -56,7 +56,7 @@ public sealed class ManualWindow : Window
         string? html=null;
         if(!embeddedOnly)
         {
-            var root=Path.GetFullPath(Path.Combine(AppContext.BaseDirectory,"..","Description und Manual"));
+            var root=Path.GetFullPath(Path.Combine(AppContext.BaseDirectory,"Manual"));
             try
             {
                 var candidate=File.ReadAllText(Path.Combine(root,fileName));
